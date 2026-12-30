@@ -1,0 +1,13 @@
+voices: Mark=GBM1, Victoria=GBF1
+Mark: So Victoria, what do you actually do in your free time?
+Victoria: Photography, mostly. I've got a proper camera now, and I take it seriously, I'll go on long walks just to get the right shot. I wouldn't join a club for it though, I like doing it on my own terms.
+Mark: Not a runner, then?
+Victoria: No, running really isn't for me, I find it boring. I'd rather just walk, to be honest, there's no rush to it.
+Mark: What about the arts, film and drama maybe?
+Victoria: Not really my thing, I've never been drawn to that side of things.
+Mark: Do you do any cycling?
+Victoria: Not at all, I'm not keen on cycling either, I'd always choose to walk instead.
+Mark: I know the yoga club meets near you. Do you go?
+Victoria: Yes, I love yoga, I've been doing it on and off for years, it's never too expensive to give up. Funnily enough, loads of people join at the start of term and then drop out after a few weeks, so the class stays quite small, but I always come back to it.
+Mark: And dance? I think there's a contemporary dance class too.
+Victoria: I've genuinely never tried contemporary dance, even though it's cheap, only ten pounds a term. But put on some jazz or tap, and I'm straight there, I really enjoy that kind of dancing.

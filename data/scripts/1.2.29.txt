@@ -1,0 +1,18 @@
+voices: Narrator=GBF1
+Narrator: Finally, let's turn to clothes, and what you can expect to pay for them here.
+Narrator: A plain shirt will typically cost you around £12.
+[pause 2]
+Narrator: while a jacket is a bigger investment, at about £45.
+[pause 2]
+Narrator: A pair of jeans comes in at roughly £25.
+[pause 2]
+Narrator: and a pair of running shoes a little more, at around £35.
+[pause 2]
+Narrator: If you need a warm coat for the winter, expect to pay around £50.
+[pause 2]
+Narrator: whereas a lighter raincoat is cheaper, at about £39.
+[pause 2]
+Narrator: For women's wear, a skirt averages around £23.
+[pause 2]
+Narrator: and a day dress typically costs about £49.
+[pause 4]

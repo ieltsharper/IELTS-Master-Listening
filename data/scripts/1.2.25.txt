@@ -1,0 +1,26 @@
+voices: Narrator=GBF1
+Narrator: Now, the report on consumers' expenditure, comparing nineteen eighty-three with nineteen ninety-three, at market prices.
+Narrator: Spending on food took up 15.1% of the household budget in 1983.
+[pause 2]
+Narrator: falling to 11.4% by 1993, as people spent relatively less on groceries.
+[pause 2]
+Narrator: Alcoholic drink accounted for 7.1% back in 1983.
+[pause 2]
+Narrator: dropping slightly to 6% in 1993.
+[pause 2]
+Narrator: Tobacco took up 3.3% of spending in 1983.
+[pause 2]
+Narrator: and fell further still, to only 2.7%, in 1993.
+[pause 2]
+Narrator: Housing, by contrast, rose a little: it was 15.1% in 1983.
+[pause 2]
+Narrator: and crept up to 15.4% ten years later.
+[pause 2]
+Narrator: Recreation, entertainment and education made up 9.2% of spending in 1983.
+[pause 2]
+Narrator: climbing to 10.1% by 1993.
+[pause 2]
+Narrator: Finally, other goods and services took the biggest jump: from 13.5% in 1983.
+[pause 2]
+Narrator: all the way up to 19.4% in 1993.
+[pause 4]

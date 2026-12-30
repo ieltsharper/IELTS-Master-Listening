@@ -1,0 +1,6 @@
+voices: Jody=GBF1
+Jody: Welcome to the Amersham Theatre, everyone. This building's lovely, but it's old, and right now we're in the middle of a big refurbishment, so let me explain what's actually changed so far, and what hasn't.
+Jody: We were hoping to have a new lift installed by now, to help people reach the upper circle, but the project ran over budget, so that's been put on hold for the time being, it simply hasn't happened yet.
+Jody: The outside of the building still badly needs attention, all the stonework and paintwork, but that work hasn't started either, we're told it's scheduled for later in the year.
+Jody: What we have already done is replace every single seat in the auditorium. The old ones were tiny and packed in close together, from a time when people were smaller, so the new seats are larger and give everyone much more legroom, even though that actually means fewer seats overall, not more.
+Jody: We've also converted a couple of the old storerooms backstage into proper meeting rooms, so some spaces in the building are now being used quite differently from before.

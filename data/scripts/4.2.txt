@@ -1,0 +1,6 @@
+voices: Simon=GBM1
+Simon: Let me tell you how our little family business is run these days. I'm Simon, and people assume I deal with the money side, but actually my only job is keeping the trains themselves running - I'm the one with the oil can, not the one at the till.
+Simon: My wife Liz used to help with the advertising when we first opened, but these days she's moved completely into staffing - finding and looking after the whole team of part-timers we now rely on.
+Simon: Our daughter Sarah came back after university hoping to work with the animals, but instead she ended up running the food and drink side, making sure every visitor gets fed.
+Simon: My brother Duncan has been here ten years. People often think he looks after the animals too, but his real job is building - he's in charge of every construction project on site.
+Simon: And Duncan's wife Judith joined us last year. She was meant to set up links with local schools, but in the end she took over sales instead, running the souvenir shop by the gate.

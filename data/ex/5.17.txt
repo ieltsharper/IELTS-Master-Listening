@@ -1,0 +1,14 @@
+@@ 1-3
+> Choose the correct letter, A, B or C.
+1. The speaker says that owning a car
+A can be stressful.
+B incurs high running costs.
+C is seen as a necessity.
+2. During the earlier history of autonomous vehicles
+A the first one was operated by a robot.
+B the European commission started up a fund in the 1980s.
+C the American army vehicles were built solely for off-road purposes.
+3. A preliminary requirement of an autonomous car is
+A the installation of additional road infrastructure.
+B stringent testing of both hardware and software.
+C a navigational system which includes sensor noise.

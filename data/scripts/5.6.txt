@@ -1,0 +1,5 @@
+voices: Officer=GBM1
+Officer: Let me run through how campus security can help you get home safely. In the winter it gets dark by four, and there are still plenty of people around then and all through the evening, so you won't need us at that time. But if you've been working in the library until closing and you're going back late at night, you can ask one of our officers to walk home with you.
+Officer: If that happens and you're on your own, feeling a little nervous about the walk, don't just set off alone and hope for the best. Ring campus security straight away on three three three three, and we'll send someone over to walk with you.
+Officer: Now, people often assume the national emergency number and our campus number are the same thing, but they're not. Nationally you'd dial nine nine nine, while here on campus the number you want is three three three three.
+Officer: The reason we ask you to use our number rather than the national one is speed. Calling us directly means we can reach you far faster than waiting for an outside service to find its way onto campus.

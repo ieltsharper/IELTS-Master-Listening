@@ -1,0 +1,25 @@
+voices: Clerk=GBF1, Brian=GBM1
+Clerk: Good afternoon, Intercity Flowers, how can I help?
+Brian: Hi, I'd like to order a dozen red roses, delivered first thing tomorrow morning, please.
+Clerk: Of course. Could I take your name?
+Brian: It's Brian Trelawney - that's T, R, E, L, A, W, N, E, Y.
+[pause 3]
+Clerk: Thank you. Are you an existing customer with us?
+Brian: Yes, my customer number is I, F, 5, 1, 2, W, J, 3.
+[pause 3]
+Clerk: Let me just check... and your address, to confirm delivery?
+Brian: It's 31A Molefield Road, Bragton - that's 31A, not 31E, and Molefield is M, O, L, E, F, I, E, L, D.
+[pause 3]
+Clerk: Got it, 31A. And a contact number, in case the driver can't find you?
+Brian: It's 0, 7, 7, 4, 1, 6, 6, 9, 8, 6, 1 - sorry, that's double seven, not a single seven.
+[pause 3]
+Clerk: Understood, double seven. And an email address, for the confirmation?
+Brian: It's topgun@grab.com, all one word.
+[pause 3]
+Clerk: Lovely. And if nobody's home when the driver calls?
+Brian: Just leave them with a neighbour, that's fine.
+[pause 3]
+Clerk: No problem. That comes to £43.50 for the dozen roses.
+Brian: Oh, I thought it was £34.50?
+Clerk: That was our special Valentine's offer, I'm afraid - the normal price is £43.50.
+[pause 4]

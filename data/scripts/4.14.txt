@@ -1,0 +1,9 @@
+voices: Customer=GBM2, Assistant=GBF2
+Customer: I'm looking for a French dictionary for my daughter. She actually did German for three years at school first, but French is her real language - she's been learning that for five years now, so she's pretty advanced.
+Assistant: Five years, lovely. Has she had much chance to practise out there?
+Customer: Yes, she's done three separate exchange trips to the south of France, a month at a time, so three months altogether living with a family.
+Assistant: Good experience. Honestly, at her level I'd recommend a proper book dictionary rather than an electronic one - she needs depth now, not just a pocket gadget.
+Customer: She was actually hoping for an electronic one, something small to carry around.
+Assistant: I understand, but the screen on an electronic dictionary can only show a handful of examples at once - you end up with fewer examples visible than a printed page gives you, which shows far more in one go.
+Customer: Wouldn't a book be a lot slower to use, though?
+Assistant: Only at the very start. Electronic ones feel faster while you're a complete beginner, but once you're confident, flicking through a book is quicker - so for an advanced learner like your daughter, the electronic version actually ends up slower in practice.

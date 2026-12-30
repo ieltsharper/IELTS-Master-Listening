@@ -1,0 +1,13 @@
+@@ 1-5
+> Which dolphin does Alice make each of the following comments about? Write the correct letter, A, B, C or D, next to questions 1-5.
+## Dolphins
+A Moondancer
+B Echo
+C Kiwi
+D Samson
+## Comments
+1. It has not been seen this year.
+2. It is photographed more than the others.
+3. It is always very energetic.
+4. It is the newest one in the scheme.
+5. It has an unusual shape

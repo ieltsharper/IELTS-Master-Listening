@@ -1,0 +1,29 @@
+@@ 1-8
+> (Phone): Listen to the following conversations and fill in the missing information in the spaces below.
+
+## Conversation 1
+Operator: Can I help you?
+Inquirer: Yes. Could you give me Hilton Hotel's telephone number, please?
+Operator: {1}
+Inquirer: Thanks.
+
+## Conversation 2
+Operator: Can I help you?
+Inquirer: Yes. Could you tell me British Rail's telephone number, please?
+Operator: {2}
+Inquirer: Thank you very much.
+
+## Conversation 3
+Inquirer: Is that {3}?
+Operator: Yes. Can I help you?
+Inquirer: I'd like to speak to {4}, please.
+
+## Conversation 4
+Inquirer: Is that {5}?
+Operator: Yes. Who do you want to speak to?
+Inquirer: Doctor {6}, please.
+
+## Conversation 5
+Inquirer: Is that {7}?
+Operator: Yes. Who do you wish to speak to?
+Inquirer: {8}, please.

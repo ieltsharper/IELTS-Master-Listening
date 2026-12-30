@@ -1,0 +1,10 @@
+voices: Sally=GBF1, Father=GBM1
+Father: So how's the maths course going, Sally?
+Sally: Really well, actually. I was worried it'd be tough, but honestly it's not that difficult so far.
+Father: That's good to hear. What are the tutors like?
+Sally: There are four of them, and they're all highly knowledgeable, but I especially like Professor Jones, his teaching style just suits me better than the others.
+Father: Lots of group work, I imagine?
+Sally: Loads, actually, but if I'm honest I prefer to study alone, I get more done that way.
+Father: Fair enough. Anything you're worried about?
+Sally: Yes, actually, statistics. It's so much harder than the other modules, I'm genuinely scared I might not pass it.
+Father: Well, let me know if you need any help, I did a bit of statistics myself years ago.

@@ -1,0 +1,19 @@
+@@ 1-6
+> Listen to the recording and label the diagram using the letters (A-I). Do not write the whole word in the space provided.
+!img 6.4.png
+1. {1}
+2. {2}
+3. {3}
+4. {4}
+5. {5}
+6. {6}
+# Key
+A. Crocodile Pit
+B. Giraffes
+C. Monkeys
+D. Ticket Office
+E. Picnic Area
+F. Rides
+G. Cafe
+H. Small Animals
+I. Zebras

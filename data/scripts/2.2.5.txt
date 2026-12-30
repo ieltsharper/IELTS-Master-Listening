@@ -1,0 +1,9 @@
+voices: Judy=GBF1, Gary=GBM1
+Judy: Gary, I'm getting nervous about keeping up with notes once term starts. Would it work if I just recorded lectures on my phone?
+Gary: Not really, in a big hall the sound comes out muffled. What you actually want is a mini tape recorder, the kind journalists use. The university shop sells them for twenty or twenty-five pounds.
+Judy: Right, I'll pick one up this week.
+Gary: While you're there, remember you'll need to buy your own stationery too, on top of the course books.
+Judy: Good thing you mentioned it, I've got pens and notebooks left over from college, but nothing else yet.
+Gary: My very first lecture is Monday at nine, and it's called The Influence of Globalisation on World Trade.
+Judy: Mine isn't until Tuesday, mid-morning, 10.30 am, The History of Archaeology.
+Gary: Lucky you, a late start.

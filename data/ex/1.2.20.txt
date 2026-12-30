@@ -1,0 +1,11 @@
+@@ 1-8
+> Listen to the recording and write down the numbers in the correct rows.
+| Name | Circulation (Feb – July 1994) |
+| The Observer | {1} |
+| The Independent | {2} |
+| The Guardian | {3} |
+| Financial Times | {4} |
+| Sunday Express | {5} |
+| Daily Express | {6} |
+| The Sun | {7} |
+| Daily Mirror | {8} |

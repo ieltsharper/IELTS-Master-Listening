@@ -1,0 +1,11 @@
+@@ 1-5
+> Complete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.
+# ITALIANBREAKS
+Example
+Destination: Venice
+Name: John {1}
+Mobile number: {2}
+Number of people: {3}
+Holiday length: {4}
+Hotel standard: {5} star
+?? page prints "Hotel scotland" (doesn't fit the Venice holiday context); transcribed as the obvious typing slip "Hotel standard"

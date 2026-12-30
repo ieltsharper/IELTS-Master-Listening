@@ -1,0 +1,23 @@
+voices: Operator=GBF1, Inquirer=GBM1
+Operator: Directory enquiries, can I help you?
+Inquirer: Yes. Could you give me the Hilton Hotel's telephone number, please?
+Operator: Of course. That's 7, 4, 5, 5, 7, 5, 7.
+Inquirer: Thanks.
+[pause 4]
+Operator: Directory enquiries, can I help you?
+Inquirer: Yes. Could you tell me British Rail's telephone number, please?
+Operator: Certainly. It's 7, 2, 3, 9, 8, 6, 1.
+Inquirer: Thank you very much.
+[pause 4]
+Inquirer: Hello, is that 8, 2, 3, 0, 3, 5, 4, 1?
+Operator: Yes, that's right. Can I help you?
+Inquirer: I'd like to speak to Miss Green, please.
+[pause 4]
+Inquirer: Hello, is that 6, 2, 3, 1, 7, 7, 9, 9?
+Operator: Yes. Who do you want to speak to?
+Inquirer: Doctor Peter White, please.
+[pause 4]
+Inquirer: Hello, is that 6, 4, 0, 1, 6, 5, 8, 9?
+Operator: Yes. Who do you wish to speak to?
+Inquirer: Sally Smith, please.
+[pause 4]

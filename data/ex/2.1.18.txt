@@ -1,0 +1,11 @@
+@@ 1-5
+> Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.
+Example
+Name: Roger Brown
+Age: 18
+Currently staying in a {1} during the week
+Postal address: 17 {2} Street, Stamford, Lines
+Postcode: {3}
+Occupation: student and part-time job as a {4}
+Studying {5} (major subject) and history (minor subject)
+?? page prints "Lines" after "Stamford," (possibly meant to be "Lincs", the abbreviation for Lincolnshire); transcribed as printed

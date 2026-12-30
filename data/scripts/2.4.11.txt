@@ -1,0 +1,6 @@
+voices: Linda=GBF2
+Linda: Right, let's take a look at this display, it's our database on the planet Mars, based on everything the rovers have sent back so far.
+Linda: As you'll notice, Mars is dusty, barren, and completely inhospitable, partly because it has an extremely thin atmosphere, far too weak to support life on the surface.
+Linda: And yet, if you look closely at these markings, you can see clear water erosion features, strong evidence that rivers and seas once existed here millions of years ago.
+Linda: Humans have actually been sending expeditions out to Mars for more than 30 years now, sending a whole series of rovers to explore the surface directly.
+Linda: Sadly, conditions up there are brutal for the equipment, dust storms, extreme climate, these really do take a toll on how well the rovers can perform.

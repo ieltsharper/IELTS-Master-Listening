@@ -1,0 +1,30 @@
+@@ 1-7
+> In this section you will have to circle the letter of the answer that you hear and then fill in a table. Look at questions 1 — 7.
+
+1. How many students have an account with the bank? (The proportion of students is in the darker shade.)
+A [img 1.2.22-a.png]
+B [img 1.2.22-b.png]
+C [img 1.2.22-c.png]
+?? option A's letter is printed inside a circle in the source (B and C are not); this may just be a print style and not a marked answer
+
+2. The maximum amount the student can borrow without paying interest is
+B £250
+C £215
+D £520
+?? option A is missing from the source for this question; the printed options start at B
+
+3. There is a minimum yearly interest payment of
+B 5%
+C 0.9%
+D 0.5%
+?? option A is missing from the source for this question; the printed options start at B
+
+4. If the student borrows more than £1,000, the interest rises to
+A 5%
+B 1.6%
+C 0.6%
+
+| Saver Accounts | Annual Percentage | Duration |
+| Short Term Saver | 2.75% | {5} |
+| Medium Term Saver | {6} | 2 years |
+| Long Term Saver | {7} | 5 years |

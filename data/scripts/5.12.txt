@@ -1,0 +1,11 @@
+voices: Tutor=GBF1, Laila=GBF2, Anne-Marie=AUF, Harry=GBM1
+Tutor: Right, talk me through your presentation plan. You're covering how people use their mobile phones day to day, is that right?
+Laila: Actually, that's not quite it. Our topic is the dangers of using mobile phones, not just how people use them.
+Tutor: Ah, good, thanks for correcting me. How are you opening it?
+Anne-Marie: Our introduction explains why it's so important for people to actually understand those dangers in the first place, before we get into anything specific.
+Harry: My plan for the second slide was just to say straight out that phones can be dangerous, and leave it there.
+Tutor: I'd go further than that on slide two.
+Laila: We were actually planning to list the different kinds of risk there, like distraction while driving, or strain on your eyes, rather than just saying they're dangerous.
+Tutor: Good, that's much clearer for the audience. One more thing, don't only focus on the negative side throughout the whole talk.
+Anne-Marie: So you mean we should argue against using phones altogether?
+Tutor: No, not an argument, just balance. In your introduction, mention some of the genuine benefits of mobile phones first, before you move into the dangers, so it doesn't feel one-sided.

@@ -1,0 +1,9 @@
+voices: Narrator=GBF1
+Narrator: Global Village, the award-winning new playground, finally opens its gates on the tenth of July, and it's built around six continents, each with its own play area.
+Narrator: First, Asia. Instead of generic slides, designers modelled the climbing frames on local creatures - you'll find rides shaped like snakes, orang-utans and tigers scattered through the trees.
+Narrator: Antarctica could easily have become an ice rink, but the planners thought that was too obvious. Instead, children scramble over giant concrete blocks carved to look like jagged mountain peaks.
+Narrator: South America takes its cue from the old legend of El Dorado - there's a maze of tunnels and pretend mines where kids search for hidden gemstones.
+Narrator: For North America, the committee toyed with a corner celebrating cinema and jazz, but in the end they went further than that: a launch pad and a model of the space station let children imagine blasting off into orbit.
+Narrator: Europe keeps things traditional, with a climbable castle complete with turrets and a drawbridge, echoing the fortresses scattered across the continent.
+Narrator: And finally Africa - rather than animals again, this corner is covered in mosaic trails tracing the paths of the continent's great rivers down to the sea.
+Narrator: The whole park is already proving popular with local families.

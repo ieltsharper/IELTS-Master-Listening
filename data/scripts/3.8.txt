@@ -1,0 +1,4 @@
+voices: Presenter=GBM1
+Presenter: If you're travelling abroad for the first time, seasoned travellers tend to give the same handful of pieces of advice, and they're worth repeating here. First, don't wear expensive jewellery out in the street, even if it feels like a special occasion - it only draws attention from the wrong people and makes you an easy target.
+Presenter: Second, avoid lonely places after dark, especially somewhere unfamiliar where you don't know the area well or can't easily ask for help if something goes wrong.
+Presenter: And in parts of Latin America particularly, be extra careful at cash machines - thieves there often stand right behind you in the queue and snatch the money the moment it comes out of the machine, before you've even had a chance to react.

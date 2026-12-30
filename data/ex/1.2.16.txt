@@ -1,0 +1,12 @@
+@@ 1-10
+> (Money): Listen to the recording and write down the prices (in figures) in the spaces provided.
+How much does this cost, please? {1}
+What's the price of that book, please? {2}
+How much are those shoes, please? {3}
+How much is that, please? {4}
+How much is the bill, please? {5}
+Can you tell me how much is left in my bank account, please? {6}
+How much will it cost to send this letter to France? {7}
+What's the price of that bike over there? {8}
+How much is the return ticket to Edinburgh? {9}
+How much does this cost, please? {10}

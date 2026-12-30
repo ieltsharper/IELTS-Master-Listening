@@ -1,0 +1,47 @@
+voices: Narrator=GBF1
+Narrator: Now let's practise ordinal numbers. Write each one down in words.
+Narrator: Number 1.
+Narrator: The fourth.
+[pause 4]
+Narrator: Number 2.
+Narrator: The first.
+[pause 4]
+Narrator: Number 3.
+Narrator: The fifth.
+[pause 4]
+Narrator: Number 4.
+Narrator: The third.
+[pause 4]
+Narrator: Number 5.
+Narrator: The ninth.
+[pause 4]
+Narrator: Number 6.
+Narrator: The seventh.
+[pause 4]
+Narrator: Number 7.
+Narrator: The eighteenth.
+[pause 4]
+Narrator: Number 8.
+Narrator: The fortieth.
+[pause 4]
+Narrator: Number 9.
+Narrator: The fiftieth.
+[pause 4]
+Narrator: Number 10.
+Narrator: The ninetieth.
+[pause 4]
+Narrator: Number 11.
+Narrator: The twentieth.
+[pause 4]
+Narrator: Number 12.
+Narrator: The thirty-second.
+[pause 4]
+Narrator: Number 13.
+Narrator: The forty-fourth.
+[pause 4]
+Narrator: Number 14.
+Narrator: The fifty-third.
+[pause 4]
+Narrator: Number 15.
+Narrator: The one hundredth.
+[pause 4]

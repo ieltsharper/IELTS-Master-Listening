@@ -1,0 +1,16 @@
+voices: Sophie=GBF1, Jane=GBF2
+Jane: I only moved here last week, and I'm still getting lost. What is there for students to do in town?
+Sophie: Loads, actually. Have you got a map? Right, start from campus and come over the bridge across the river. If you turn left there, you only get to the garage, so turn right instead. The first building on your right, on the river side of the road, is the bowling alley. It's packed at weekends, but there's a student discount on Fridays.
+[pause 2]
+Jane: Great. And what if I want some fresh air?
+Sophie: Then take the road opposite the bowling alley, the one that goes up past the back of the post office. Take the first right, and at the end of that street you come to the park. It's huge, and there's a lake where the university rowing team trains.
+[pause 2]
+Jane: Lovely. Is there anywhere good for coffee?
+Sophie: Yes, the Elm Tree Cafe. Everyone goes there. From the bridge, go straight up the main road between the supermarket and the post office, away from the river. Keep going until the road divides into two, and the cafe's right there, in the middle of the fork.
+[pause 2]
+Jane: And what about sport? I'd love to go swimming.
+Sophie: The swimming baths are past the supermarket. Take the road on the far side of the supermarket, go up over the junction, and they're the small building on your right.
+[pause 2]
+Jane: Is there a gym there as well?
+Sophie: No, for that you want the leisure centre. It's on the same road, but before you get to the junction. It's directly across the street from the supermarket.
+Jane: Perfect. That should keep me busy.

@@ -1,0 +1,29 @@
+voices: Narrator=GBF1
+Narrator: These numbers are a bit bigger. Write down each one as you hear it.
+Narrator: Number 1.
+Narrator: Two thousand, three hundred and fifty.
+[pause 4]
+Narrator: Number 2.
+Narrator: Six thousand, seven hundred and nineteen.
+[pause 4]
+Narrator: Number 3.
+Narrator: Ten thousand, three hundred.
+[pause 4]
+Narrator: Number 4.
+Narrator: Eighty thousand, five hundred.
+[pause 4]
+Narrator: Number 5.
+Narrator: Sixty-five thousand.
+[pause 4]
+Narrator: Number 6.
+Narrator: Twelve thousand, four hundred and fifty.
+[pause 4]
+Narrator: Number 7.
+Narrator: Fifteen thousand.
+[pause 4]
+Narrator: Number 8.
+Narrator: Twenty-eight thousand, five hundred and sixty.
+[pause 4]
+Narrator: Number 9.
+Narrator: Nine hundred and ninety thousand, nine hundred and ninety-nine.
+[pause 4]

@@ -1,0 +1,10 @@
+voices: Anna=GBF1, Ben=GBM1
+Anna: So, for our last presentation we covered street carnivals around the world. What should we dig into next for this one?
+Ben: I think we should look into water festivals - they happen in so many different places and nobody else in the class has picked that topic yet.
+Anna: Good idea, I like that. I already found references in several Asian countries - Burma, Thailand, Vietnam, China and Japan - and surprisingly one in Mexico too, so that's six countries altogether with some kind of water festival.
+Ben: Interesting. What does the water actually represent in these different celebrations, do you know?
+Anna: It varies a lot by culture - depending where you look, water can stand for life, for wealth, or sometimes just for plain luck.
+Ben: And is there a common occasion they tend to mark?
+Anna: Most of them celebrate the new year somehow, marking a kind of fresh start for the community.
+Ben: That actually reminds me of Carnival back home too.
+Anna: Exactly - Carnival and the changing of the seasons are linked in the same way: both go back to ancient traditions.

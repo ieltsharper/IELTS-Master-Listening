@@ -1,0 +1,9 @@
+@@ 1-12
+> Now listen to the report on consumers' expenditure in 1983 and 1993 at market prices and write down the percentages in the correct columns.
+| Consumers' Expenditure | 1983 (%) | 1993 (%) |
+| Food | {1} | {2} |
+| Alcoholic drink | {3} | {4} |
+| Tobacco | {5} | {6} |
+| Housing | {7} | {8} |
+| Recreation, entertainment and education | {9} | {10} |
+| Other goods and services | {11} | {12} |

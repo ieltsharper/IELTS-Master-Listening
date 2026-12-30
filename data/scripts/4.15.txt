@@ -1,0 +1,17 @@
+voices: Customer=GBM2, Assistant=GBF2
+Customer: So which one's the Webster's again?
+Assistant: The black and green one - that's the Webster's. The red and blue one next to it is the Branston's.
+Customer: What makes the Webster's special?
+Assistant: It actually comes with a CD that has a pronunciation guide built in. It's a bit of a gimmick, but it's included in the price, so no harm done.
+Customer: And is it easy to follow?
+Assistant: Very - the Webster's gives much clearer definitions, in plainer English and French, which a lot of people find easier going.
+Customer: Does it cover a good range of words?
+Assistant: It does - the Webster's shows more up-to-date examples, pulled from recent writing, though some readers find there's almost too much detail on each page.
+Customer: What about the Branston's, then?
+Assistant: Since it's in a ring binder, you can take pages out and add new ones, and if you register online you get free updates every single year - that's a really good feature.
+Customer: It looks a bit less serious than the Webster's, being in a binder like that.
+Assistant: It looks that way, but actually the opposite is true - the Branston's has a much more academic tone once you start reading it.
+Customer: Does it have as many word forms listed?
+Assistant: Even more, actually - the Branston's gives a wider range of word forms than the Webster's does.
+Customer: Sounds like both have their strengths. I think I'll go with the Branston's for my daughter, since she's quite advanced now.
+Assistant: Good choice - it'll suit her level nicely.

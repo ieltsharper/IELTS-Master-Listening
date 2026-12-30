@@ -1,0 +1,6 @@
+@@ 1-7
+> Listen to the conversation and fill in the missing information in the notes below.
+Ellen has got a {1}. Her nose is {2} and she has a sore throat.
+Here is some advice. She should take some {3} and it's a good idea for her to drink lots of {4}.
+She'd better see a doctor first, and then go {5} for a rest.
+It's helpful to cook {6} with some garlic in it, and drink a {7} every half an hour. It really works.

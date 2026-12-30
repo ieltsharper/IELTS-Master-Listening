@@ -1,0 +1,7 @@
+@@ 1-4
+> Write no more than THREE words and/or a number for each answer.
+!img 6.5.png
+1. {1}
+2. {2}
+3. {3}
+4. {4}

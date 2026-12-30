@@ -1,0 +1,9 @@
+voices: Narrator=GBF1
+Narrator: In Britain, houses start getting decorated for Christmas a week or two before the twenty-fifth of December.
+Narrator: Of all the traditions, the one people care about most is the giving of presents.
+Narrator: Family members wrap their gifts and place them at the bottom of the Christmas tree, ready for the big day.
+Narrator: Children hang a long sock or stocking at the end of their bed on Christmas Eve, hoping Father Christmas will have been and gone by the time they open their presents on Christmas morning.
+Narrator: He's said to come down the chimney during the night, leaving small gifts and treats behind.
+Narrator: On the day itself, families usually sit down together for a big turkey dinner, followed by Christmas pudding.
+Narrator: Later in the afternoon, many watch the Queen deliver her traditional message to the United Kingdom and the Commonwealth.
+Narrator: Then on Boxing Day, the twenty-sixth, people often visit friends and relatives, or simply stay in and watch football.

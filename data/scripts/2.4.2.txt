@@ -1,0 +1,13 @@
+voices: Assistant=GBM1, Customer=GBF2
+Customer: Hi, I'm after a camera, but I should warn you, I've never taken a proper photograph in my life.
+Assistant: No problem at all. What matters most to you, price, features, something else?
+Customer: Mainly that it's cheap, and that it's easy to handle, since I really don't know what I'm doing.
+Assistant: In that case, let me show you this model here. It's fully automatic, so there's really just one button to press, and it comes with a genuinely excellent lens for the price.
+Customer: That already sounds promising. What's it going to cost me?
+Assistant: It's priced at £45, which is one of the best deals we have in the shop at the moment.
+Customer: That's within my budget, definitely. The only thing is, I'm honestly not keen on the colour. That dark green isn't really to my taste.
+Assistant: That's easily solved, we actually carry the exact same model in yellow, same specification, same price.
+Customer: Oh, that's much nicer. Does it come with a case or any batteries?
+Assistant: Yes, a carrying case and a set of batteries are both included in that price, so you're ready to use it straight away.
+Customer: Perfect. In that case, I'll take the yellow one instead, please.
+Assistant: Excellent choice, I'll get that wrapped up for you at the till right now.

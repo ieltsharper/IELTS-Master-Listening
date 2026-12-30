@@ -1,0 +1,18 @@
+voices: A=GBF1, B=GBM1
+A: What's Joseph's last name, do you know?
+B: Yes, his last name is Miller. That's M, I, L, L, E, R.
+[pause 4]
+A: Sony, what's your name again? I keep forgetting it.
+B: OK, my first name is Maria, and my last name is spelled T, A, N, A, K, A.
+[pause 4]
+A: Excuse me, what's her name? The woman by the window.
+B: Sarah, and her last name is spelled G, R, E, E, N.
+[pause 4]
+A: What is Ms Smith's first name? Nobody ever tells me.
+B: It's Elena. That's spelled E, L, E, N, A.
+[pause 4]
+A: Who is the man in the middle of that photo?
+B: He's my friend, Paulo. That's P, A, U, L, O.
+A: Oh, where is he from? Mexico?
+B: No, actually he's from Brazil. B, R, A, Z, I, L.
+[pause 4]

@@ -1,0 +1,20 @@
+voices: Narrator=GBF1
+Narrator: Now for the second part of the talk - the cost of living in London.
+Narrator: Let's start with housing. Renting a single room will cost you around £40 a week.
+[pause 2]
+Narrator: while a one-bedroom flat to yourself works out at about £200 a week.
+[pause 2]
+Narrator: As for everyday costs, a local phone call, to another London number, costs about 50p.
+[pause 2]
+Narrator: and posting a letter - like a loaf of bread, funnily enough - costs 40p.
+[pause 2]
+Narrator: If you fancy a drink, a bottle of beer will set you back around £1.50.
+[pause 2]
+Narrator: Now, laundry at the launderette: a large washing machine costs £2.50 a load.
+[pause 2]
+Narrator: while a small washing machine is cheaper, at £1.80.
+[pause 2]
+Narrator: Drying your clothes in the tumble drier costs £1.50.
+[pause 2]
+Narrator: and a medium-sized packet of washing powder will cost you £2.40.
+[pause 4]

@@ -1,0 +1,11 @@
+voices: Guide=GBM1
+Guide: Good morning, and welcome to the museum. All the exhibitions are upstairs, but the visitor facilities are down in the basement. Please look at your plan. At the bottom you can see the stairs, and in front of them there's a sitting area with sofas and chairs.
+Guide: If you'd like a full meal, go to the restaurant. From the bottom of the stairs, walk straight ahead to the far side of the sitting area, then turn right into the corridor. You'll see the restaurant door facing you, at the end of the corridor.
+[pause 2]
+Guide: If you only want a snack, or you have young children with you, try the cafe. Go the same way: straight ahead from the stairs, and right into the corridor. The cafe is immediately on your right.
+[pause 2]
+Guide: We also have baby-changing facilities. This time, don't turn right. Cross the sitting area and continue straight ahead into the other corridor, the narrow one. The baby-changing room is inside that corridor, on your left-hand side.
+[pause 2]
+Guide: You can't take large bags or umbrellas into the exhibitions, so please leave them in the cloakroom. It's on the left-hand side of the sitting area. There are several doors along that side, and the cloakroom is the last one, just before you get to the narrow corridor.
+[pause 2]
+Guide: There are toilets on every floor. Down here, they're the first door on the left when you come down the stairs.

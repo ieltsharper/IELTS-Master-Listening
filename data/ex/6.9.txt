@@ -1,0 +1,8 @@
+@@ 1-5
+> Look at the map again. You are going to hear two young people discussing what there is for university students to do in their town. Listen and write the names of the places 1-5 from the map:
+!img 6.9.png
+1. {1}
+2. {2}
+3. {3}
+4. {4}
+5. {5}

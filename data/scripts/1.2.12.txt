@@ -1,0 +1,14 @@
+voices: Narrator=GBF1
+Narrator: Listen to the sentences and write down the dates that you hear.
+Narrator: Number 1.
+Narrator: My date of birth is the tenth of July, nineteen eighty-five.
+[pause 4]
+Narrator: Number 2.
+Narrator: According to the briefing, exams finish on the fourteenth of February.
+[pause 4]
+Narrator: Number 3.
+Narrator: My wedding day, the eighth of March, two thousand and one, was the happiest day of my life.
+[pause 4]
+Narrator: Number 4.
+Narrator: The building is expected to finish in about three years' time, in December twenty fourteen.
+[pause 4]

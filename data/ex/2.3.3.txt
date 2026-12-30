@@ -1,0 +1,8 @@
+@@ 1-4
+> Complete the table below.
+> Write ONE WORD ONLY for each answer.
+# Health Centres
+| Name of centre | Doctor's name | Advantage |
+| The Harvey Clinic | Example: Dr Green | especially good with {1} |
+| The {2} Health Practice | Dr Fuller | Offers {3} appointments |
+| The Shore Lane Health Centre | Dr {4} | |

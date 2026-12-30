@@ -1,0 +1,7 @@
+@@ 1-7
+> Complete the table below.
+> Write ONE WORD AND/OR A NUMBER for each answer.
+| Event | Cost | Venue | Notes |
+| Jazz band | Example: Tickets available for £15 | The {1} school | Also appearing: Carolyn Hart (plays the {2}) |
+| Duck races | £1 per duck | Start behind the {3} | Prize: tickets for {4} held at the end of the festival. Ducks can be bought in the {5} |
+| Flower show | Free | {6} Hall | Prizes presented at 5 pm by a well-known {7} |

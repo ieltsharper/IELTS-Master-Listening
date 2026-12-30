@@ -1,0 +1,10 @@
+voices: John=GBM1, Sam=GBM2
+Sam: John, a few of us are booking the dinner cruise around the harbour for tomorrow night. Are you coming?
+John: I don't think so, Sam.
+Sam: Why not? You're not still worn out from tonight, are you? We've got theatre tickets for this evening, but that's nothing to do with tomorrow's boat.
+John: No, it isn't that, and before you ask, I'm not feeling unwell either. Honestly, I feel completely fine.
+Sam: Then what's stopping you?
+John: It's the boat itself. Once we're out past the harbour wall and the deck starts moving under my feet, I get properly nervous. If the sea's at all rough, I just can't relax out there.
+Sam: Fair enough. There's a bus tour round the main sights tomorrow evening instead, much cheaper too.
+John: That sounds far more like it. No open water, no rocking about underneath me. Count me in for that one instead.
+Sam: Good, I'll tell the others you'll skip the cruise and join the bus tour with me.

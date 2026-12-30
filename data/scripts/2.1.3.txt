@@ -1,0 +1,11 @@
+voices: Woman=AUF, Man=AUM
+Woman: I heard you and the family have just moved house, is that right?
+Man: Yes, we're finally settled. The new place is actually called Whyalla Lodge.
+Woman: Whyalla, how do you spell that?
+Man: W, H, Y, A, L, L, A.
+Woman: Nice name. And what street is it on?
+Man: It's on Cairns Drive, over in Stepton, here in Brisbane. That's spelled C, A, I, R, N, S.
+Woman: Lovely area, I know it well. Could you give me the postcode too, for my address book?
+Man: Sure, it's B, R, S, 3, 2, 9.
+Woman: Got it, thanks. I'll come and see the new place soon, once you're unpacked.
+Man: Please do, we'd love to have you over.

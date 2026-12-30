@@ -1,0 +1,10 @@
+voices: Linda=GBF2
+Linda: Now let's move from the database itself to the actual history of Mars exploration, in chronological order.
+Linda: Right at the start of the 1970s, it was the Russians who sent the first two landers, called Mars Two and Mars Three.
+Linda: Mars Two crashed on impact unfortunately, and Mars Three actually failed to operate almost as soon as it touched down on the surface.
+Linda: Things improved considerably by 1976, when the Americans sent their own rovers, Viking One and Viking Two, both of which landed successfully.
+Linda: Viking Two in particular was a real success story, continuing to function and send back data for a total of 1,281 days.
+Linda: Then, in the 1997 launch, a small rover called Sojourner was carried to the surface by the Mars Pathfinder mission.
+Linda: That mission only achieved limited success overall, though it did bring some real advances in the technology used.
+Linda: Finally, the American rover known as the Opportunity has genuinely outlasted every single one of the others, it launched back in 2004 and was still working as of October 2011.
+Linda: It's a story that really shows how far the technology has come in just a few decades.

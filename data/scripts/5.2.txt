@@ -1,0 +1,11 @@
+voices: John=GBM1, Sam=GBM2
+Sam: So where shall we eat tonight, John?
+John: Didn't the receptionist mention the Captain's Table?
+Sam: She did, but she also said the kitchen's been really slow lately, people waiting ages between courses. I'd rather not risk that on our one night out.
+John: Fair point. What about Joe's Café?
+Sam: It's pleasant enough, but it's a plain little place with no real view. Actually, I'd go for Mangan's instead, it's a touch pricier, sure, but the view over the bay is fantastic, and we are on holiday after all.
+John: Mangan's it is, then. Should we ring ahead?
+Sam: Probably wise on a Friday. Can you call them?
+John: I left my phone charging back at the hotel.
+Sam: No matter, let's just ask the receptionist at the front desk to book the table for us when we pass through the lobby.
+John: Perfect, she can sort it while we get changed.

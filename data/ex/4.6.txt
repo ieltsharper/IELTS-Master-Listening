@@ -1,0 +1,11 @@
+@@ 1-4
+> Listen to the conversation between a customer and a travel agent. Match the hotels to the facilities they offer. Write a-d next to questions 1-4.
+1. Hotel Sunshine
+2. The Highland Hotel
+3. Hotel Carminia
+4. The Royal
+A fitness facilities
+B business facilities
+C training courses for water sports
+D entertainment facilities
+?? printed "The RoyaL" (stray capital L); transcribed as "The Royal".

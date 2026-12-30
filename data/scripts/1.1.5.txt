@@ -1,0 +1,25 @@
+voices: Narrator=GBF1
+Narrator: These next words are quite tricky, so I'll spell each one out for you. Write down what you hear.
+Narrator: Number 1.
+Narrator: That's O, N, O, M, A, T, O, P, O, E, I, A.
+[pause 4]
+Narrator: Number 2.
+Narrator: That's E, V, A, N, G, E, L, I, S, T, I, C.
+[pause 4]
+Narrator: Number 3.
+Narrator: That's B, A, I, R, N, S, D, A, L, E.
+[pause 4]
+Narrator: Number 4.
+Narrator: That's I, N, F, I, N, I, T, E, S, I, M, A, L.
+[pause 4]
+Narrator: Number 5.
+Narrator: That's A, M, E, L, I, O, R, A, T, I, O, N.
+[pause 4]
+Narrator: Number 6.
+Narrator: That's P, R, E, J, U, D, I, C, I, A, L, L, Y.
+[pause 4]
+Narrator: Number 7. This one is three words.
+Narrator: First word: I, N, V, E, R, N, E, S, S.
+Narrator: Second word: C, A, L, E, D, O, N, I, A, N.
+Narrator: Third word: T, H, I, S, T, L, E.
+[pause 4]

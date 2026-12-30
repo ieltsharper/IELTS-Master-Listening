@@ -1,0 +1,9 @@
+voices: Lecturer=GBM1
+Lecturer: Let's compare three turbine designs. The traditional horizontal-axis turbine, or HAWT, sits on a steel tower anywhere from sixty to ninety metres tall, with three huge blades turning in the wind.
+Lecturer: Because each HAWT needs so much open land around it, these towers often have to be spaced as much as a mile apart from their neighbours.
+Lecturer: Even so, for a single machine, nothing beats a HAWT for raw output - it still produces more energy per turbine than either of the vertical designs we'll look at next.
+Lecturer: The first vertical alternative was developed by a researcher called Dabiri, who based the blade arrangement on the way fish move together in a shoal, positioning each turbine to catch the turbulence from the one beside it.
+Lecturer: The second vertical design, the qr5, was engineered and is now sold by a company here in Britain.
+Lecturer: Unlike the noisy HAWT, the qr5 runs almost silently, with barely any vibration you'd notice standing next to it.
+Lecturer: And because it's so compact and quiet, the qr5 is the one you can actually bolt onto a building in a city centre, whereas the other two need far more open space.
+Lecturer: So while the HAWT remains the power champion, it's the qr5 that's winning over city planners.

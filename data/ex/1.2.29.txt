@@ -1,0 +1,11 @@
+@@ 1-8
+> Listen to the last part of the talk and write down the prices in the boxes provided.
+| Clothes | Price |
+| A shirt | {1} |
+| A jacket | {2} |
+| A pair of jeans | {3} |
+| A pair of running shoes | {4} |
+| A warm coat | {5} |
+| A light raincoat | {6} |
+| A skirt | {7} |
+| A day dress | {8} |

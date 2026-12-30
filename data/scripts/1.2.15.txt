@@ -1,0 +1,19 @@
+voices: A=GBF1, B=GBM1
+A: How much is this CD player, please?
+B: That one's a hundred and twenty pounds.
+[pause 4]
+A: And what about the bicycle over there?
+B: The bicycle is ninety pounds.
+[pause 4]
+A: This TV looks nice. What's the price?
+B: That TV set is two hundred and sixty-nine pounds.
+[pause 4]
+A: I'm interested in the camera. How much is it?
+B: The camera's one hundred and ninety-nine pounds.
+[pause 4]
+A: Is the radio expensive?
+B: Not at all, it's only forty-nine pounds.
+[pause 4]
+A: Last one - how much are the binoculars?
+B: The binoculars are sixty-nine pounds.
+[pause 4]

@@ -1,0 +1,17 @@
+voices: Narrator=GBF1
+Narrator: Let's practise listening for letters. I'll spell out five surnames. Write down what you hear.
+Narrator: Number 1.
+Narrator: That's R, O, M, N, E, Y.
+[pause 4]
+Narrator: Number 2.
+Narrator: That's C, A, E, R, N, S.
+[pause 4]
+Narrator: Number 3.
+Narrator: That's B, R, A, G, G.
+[pause 4]
+Narrator: Number 4.
+Narrator: That's J, I, C, K, E, L, L.
+[pause 4]
+Narrator: Number 5.
+Narrator: That's F, A, W, C, E, T, T.
+[pause 4]

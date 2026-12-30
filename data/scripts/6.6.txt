@@ -1,0 +1,9 @@
+voices: Narrator=GBF1
+Narrator: Picture the carbon-silicate cycle as something that never really stops turning.
+Narrator: It starts up in the clouds, where water vapour takes in carbon dioxide straight from the atmosphere.
+Narrator: That mixture then falls back down to earth as rain - we call that precipitation.
+Narrator: As it lands, the chemicals carried in that rain begin to erode carbonate and silicate rocks wherever it touches them.
+Narrator: Everything washed off those rocks ends up in natural water bodies, in other words rivers and oceans, carried there by the rain.
+Narrator: Sea organisms then absorb those minerals, and when they die their shells sink down and form calcium carbonate on the sea bed.
+Narrator: Deep below, where the plates of the earth's crust grind together, that calcium carbonate reacts with silicate material in the molten mantle.
+Narrator: And finally, carbon dioxide is produced all over again and released back into the air through volcanic eruptions, which brings the whole cycle back to where we started.

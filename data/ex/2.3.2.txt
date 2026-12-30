@@ -1,0 +1,6 @@
+@@ 1-4
+> Complete the table below.
+> Write ONE WORD AND/OR A NUMBER for each answer.
+| | Number of days | Total distance | Price (per person) | Includes |
+| Trip One | 12 days | {1} km | £525 | - accommodation <br> - car <br> - one {2} |
+| Trip Two | 9 days | 980 km | £{3} | - accommodation <br> - car <br> - {4} |

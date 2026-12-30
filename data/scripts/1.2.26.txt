@@ -1,0 +1,30 @@
+voices: Narrator=GBM1
+Narrator: Let's look at migration figures for Britain in nineteen ninety-three, starting with emigration - people leaving to live abroad.
+Narrator: In total, 227,000 people left Britain that year.
+[pause 2]
+Narrator: Of those, 25% went to other EU countries.
+[pause 2]
+Narrator: 19% chose Australia, Canada or New Zealand.
+[pause 2]
+Narrator: 16% headed for the United States.
+[pause 2]
+Narrator: 13% went to other Commonwealth countries.
+[pause 2]
+Narrator: 6% went to the Middle East.
+[pause 2]
+Narrator: and a further 2% went to South Africa.
+[pause 2]
+Narrator: Now, turning to immigration - people arriving to live in Britain. The total was 215,900 new residents.
+[pause 2]
+Narrator: Of these, the largest group, 32%, came from other EU countries.
+[pause 2]
+Narrator: 16% arrived from Australia or New Zealand.
+[pause 2]
+Narrator: 8% came from the United States.
+[pause 2]
+Narrator: 22% came from other Commonwealth countries - in fact a bigger share than the Americans.
+[pause 2]
+Narrator: 3% arrived from the Middle East.
+[pause 2]
+Narrator: and the final 3% came from South Africa.
+[pause 4]

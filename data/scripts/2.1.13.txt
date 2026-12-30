@@ -1,0 +1,14 @@
+voices: Officer=GBM2, Anna=GBF1
+Officer: London Police Department, how can I help?
+Anna: I need to report a robbery, please.
+Officer: Of course. Could I take your name first?
+Anna: It's Anna Grieg. That's spelled G, R, I, E, G, not Greg.
+Officer: Thanks for clarifying. And your date of birth?
+Anna: The fifteenth of March.
+Officer: And your address?
+Anna: Four Ellendale Street. Ellendale is spelled E, L, L, E, N, D, A, L, E.
+Officer: And the postcode there?
+Anna: W, S, 2, A, T.
+Officer: Lastly, what's your nationality, for the report?
+Anna: I'm Grenadian, though I've lived in the States most of my life.
+Officer: Understood, thank you. Now, can you tell me exactly what was taken?

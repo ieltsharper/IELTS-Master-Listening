@@ -1,0 +1,11 @@
+voices: Caller=GBM1, Staff=GBF1
+Caller: Hello, I'm hoping to enrol at Preston Technical College next term. Could you confirm your postal address for me?
+Staff: Of course. We're on Cloughborough Road, in Preston.
+Caller: Sorry, could you spell that road name? I want to write it down correctly.
+Staff: Yes, it's C, L, O, U, G, H, B, O, R, O, U, G, H.
+Caller: Got it, thank you. And what postcode should I use for the envelope?
+Staff: The postcode here is C, 2, 3, X, A, E.
+Caller: Perfect. One more thing, who's currently in charge of the Admissions Department? I may need to write to them directly about a late application.
+Staff: That would be Priscilla Winters. Her first name is spelled P, R, I, S, C, I, L, L, A.
+Caller: Thanks very much, that's everything I needed.
+Staff: You're welcome, good luck with your application.

@@ -1,0 +1,18 @@
+voices: Surveyor=GBF1, Student=GBM1
+Surveyor: Hi, we're doing a quick survey about campus facilities, have you got a minute?
+Student: Sure, go ahead.
+Surveyor: Do you use the library much?
+Student: Honestly, hardly at all. There are plenty of books, but I never got the hang of the search system, so I just gave up on it.
+Surveyor: That's useful feedback. Would a better database help?
+Student: Definitely, something with clearer instructions would make a real difference.
+Surveyor: What about the gym?
+Student: I don't really use it, I play sport on the outdoor pitches instead, which are always in great condition. There's always someone around to help if you need it, though.
+Surveyor: And the cafeteria?
+Student: I eat there a lot actually, it's cheap and the food's nice. My only complaint is there isn't much variety, I've had burgers twice this week already.
+Surveyor: Any suggestions?
+Student: Maybe just rethink the menu a bit. I'd go into town otherwise, but it's too time-consuming and expensive, so the cafeteria wins, plus the staff are friendly and it's always clean.
+Surveyor: Last question, how do you find parking?
+Student: Rough, honestly, there's no parking left at all after nine o'clock, I end up having to park right behind campus.
+Surveyor: Does that add much time to your journey?
+Student: It takes me five to ten minutes just to walk to the entrance from there.
+Surveyor: Thanks so much, that's really helpful.

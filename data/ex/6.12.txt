@@ -1,0 +1,9 @@
+@@ 1-5
+> You are going to hear a group of students discussing their presentation on the languages of the different regions of Spain. Listen and Label the map.
+!img 6.12.png
+1. {1}
+2. {2}
+3. {3}
+4. {4}
+5. {5}
+?? picture numbers: printed 2 = question 1, printed 3 = question 2, printed 4 = question 3, printed 1 = question 4, printed 5 = question 5 (there is no separate answer list, so numbers were renumbered in reading order, top-to-bottom / left-to-right)

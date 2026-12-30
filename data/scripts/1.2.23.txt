@@ -1,0 +1,18 @@
+voices: Clerk=GBF1, Customer=GBM1
+Clerk: Good morning. I just need a few background details before we open your student account. Do you have your National Insurance number handy?
+Customer: Yes, it's P, L, 3, 4, 8, 6, 0, 0, H. That's P for Peter, L for London.
+[pause 2]
+Clerk: Thank you. And I notice you haven't brought a driving licence.
+Customer: No, I don't drive, so that box can stay blank.
+Clerk: That's fine, not applicable then. Could I see your passport instead, for identification?
+Customer: Of course, the number's 943002939.
+[pause 2]
+Clerk: Lovely. Now, how much would you like to deposit to open the account today?
+Customer: I've got £855 on me, so let's start with that.
+[pause 2]
+Clerk: Good. Your father mentioned he'd like his own account linked for the sponsorship payments. Do you know that account number?
+Customer: Yes, he gave it to me - it's 56306672.
+[pause 2]
+Clerk: Perfect, I'll note that down. Last thing - a contact phone number, in case we need to reach you.
+Customer: You can reach me on 258476.
+[pause 4]

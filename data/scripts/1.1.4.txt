@@ -1,0 +1,26 @@
+voices: Narrator=GBF1
+Narrator: I'm going to read out eight street names. Write each one down as you hear it.
+Narrator: Number 1.
+Narrator: Main Street.
+[pause 4]
+Narrator: Number 2.
+Narrator: Queens Road.
+[pause 4]
+Narrator: Number 3.
+Narrator: Fifth Avenue.
+[pause 4]
+Narrator: Number 4.
+Narrator: Victoria Street.
+[pause 4]
+Narrator: Number 5.
+Narrator: Maple Drive.
+[pause 4]
+Narrator: Number 6.
+Narrator: Station Road.
+[pause 4]
+Narrator: Number 7.
+Narrator: Beach Road.
+[pause 4]
+Narrator: Number 8.
+Narrator: Riverside Drive.
+[pause 4]

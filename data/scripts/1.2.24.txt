@@ -1,0 +1,23 @@
+voices: Narrator=GBM1
+Narrator: Now let's look at passenger traffic at Britain's main airports, comparing nineteen ninety and nineteen ninety-three.
+Narrator: Manchester handled 10.1 million passengers in 1990, rising to 13.1 million by 1993.
+Narrator: Glasgow saw 3.9 million passengers in 1990.
+[pause 2]
+Narrator: and that climbed sharply to 5.2 million just three years later.
+[pause 2]
+Narrator: Birmingham's figure for 1990 stood at 3.5 million.
+[pause 2]
+Narrator: rising more modestly to 4.2 million in 1993.
+[pause 2]
+Narrator: Edinburgh handled 2 million and 5 thousand passengers in 1990.
+[pause 2]
+Narrator: with only a small increase, to 2 million and 9 thousand, by 1993.
+[pause 2]
+Narrator: Newcastle's 1990 total was 1 million and 6 thousand.
+[pause 2]
+Narrator: and it grew to 2 million and 1 thousand in 1993.
+[pause 2]
+Narrator: Bristol, the smallest on our list, handled just 8 thousand passengers in 1990.
+[pause 2]
+Narrator: but that jumped to 1 million and 1 thousand by 1993, a remarkable rise.
+[pause 4]

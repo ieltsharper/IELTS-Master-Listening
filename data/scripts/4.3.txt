@@ -1,0 +1,7 @@
+voices: Presenter=GBM1, Khalidah=GBF1
+Presenter: Khalidah, you work in a busy accident and emergency department. What's a typical patient like?
+Khalidah: People picture factory or office injuries, but that's actually rare for us. Most of the people we see have had a fall or a small accident at home, or they've come off badly in a car.
+Presenter: Once they arrive, who sees them first, the doctors or the nurses?
+Khalidah: We doctors go first. Our whole job at that stage is to work out exactly what's wrong, rather than simply bundling someone straight off in an ambulance before we even know.
+Presenter: So what happens once you've made your diagnosis?
+Khalidah: Then the nurses take over. As soon as a patient is no longer in any danger, it's the nurses who look after them, whether that means a bed on the ward or getting them ready to go home.

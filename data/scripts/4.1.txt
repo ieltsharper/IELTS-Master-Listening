@@ -1,0 +1,13 @@
+voices: Host=GBF1, Guide=GBM1
+Host: Good morning! Today we're catching up on the Adopt a Dolphin scheme. Remind us, how many dolphins can listeners sponsor at the moment?
+Guide: Four - Moondancer, Echo, Kiwi and Samson. Each sponsor gets a photo and regular updates on their dolphin.
+Host: Let's start with Echo. Any news this season?
+Guide: Not much, I'm afraid. Echo simply hasn't turned up on any of our surveys this year, unlike Kiwi, who's been spotted constantly.
+Host: Speaking of Kiwi, I hear she's a bit of a show-off.
+Guide: She is - Kiwi loves the boats and gets photographed far more often than any of the others, always swimming right up to the cameras.
+Host: And what about Samson?
+Guide: Samson is the liveliest by far. He's forever leaping clean out of the water, much more active than the rest of them.
+Host: Is he the one who joined the scheme most recently?
+Guide: Yes, Samson is actually our newest dolphin, even though his energy makes him seem like an old hand.
+Host: Last but not least, Moondancer.
+Guide: She's the easiest to pick out, because of an oddly shaped fin on her back, quite unlike the smooth fins of the others.

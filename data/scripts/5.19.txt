@@ -1,0 +1,9 @@
+voices: Interviewer=GBM1, DrBorder=GBF1
+Interviewer: Dr Border, your department studies something called directed dreaming. What exactly does that mean?
+DrBorder: Most people, when they wake briefly in the night, just drift back into roughly the same dream they left. Directed dreamers are different altogether, they actually know they're dreaming while it's happening, and because of that, they can genuinely control what unfolds in the dream itself.
+Interviewer: And you ran an experiment recently with some of them?
+DrBorder: We did. We wanted to find out whether people could actually meet each other inside a shared dream, rather than just each dreaming separately on their own.
+Interviewer: How did you set that up?
+DrBorder: We had three skilled directed dreamers, two men and a woman, and we asked all three to dream about a particular situation, that they'd each gone to a pub they all knew well, down by the river, and that once there, they'd try to find one another.
+Interviewer: And what happened?
+DrBorder: This is the part I find genuinely fascinating. The next morning, when we interviewed them separately, both men described going to the pub, seeing each other there, and having a conversation. But neither of them had seen the woman at all in the dream, and oddly, she couldn't remember dreaming anything that night.

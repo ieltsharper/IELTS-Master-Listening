@@ -1,0 +1,19 @@
+voices: David=GBM2, Sue=GBF1
+David: So how was your weekend, Sue? I heard you went off sightseeing somewhere.
+Sue: Yes, I went to Stonehenge with my host family actually, they thought I should see it before I go home.
+David: Stonehenge! I've always wanted to go. What's the story behind it?
+Sue: Well, it's the best known and the most remarkable of all the prehistoric remains here in Britain.
+David: Is it really as old as people say?
+Sue: Apparently it's been standing there on Salisbury Plain for about 4,000 years, which is hard to get your head around.
+David: And do they actually know what it was built for?
+Sue: That's the thing, there have been so many different theories about its original use, and nobody fully agrees.
+David: What sort of theories?
+Sue: One idea is that it was a place from where the stars and planets could be observed, like some kind of ancient observatory.
+David: That's fascinating. Is there any proof of that?
+Sue: There's something quite convincing, actually, archaeologists have found that the positions of some of the stones relate directly to the movements of the sun and moon.
+David: So it tracked the seasons, maybe?
+Sue: Exactly, which is why a lot of people now think the stones could have been used as a kind of calendar.
+David: Did your host family explain any of this, or did you look it up yourself?
+Sue: A bit of both, there was a guide at the site, and she told us most of what I've just told you.
+David: Well, it sounds like a brilliant day out either way.
+Sue: It really was, I'd recommend it to anyone visiting the UK.

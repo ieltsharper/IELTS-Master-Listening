@@ -1,0 +1,27 @@
+@@ 1-5
+> You will hear some airport announcements. Based on the information you hear, answer the following questions. Circle ONE letter that represents the correct answer to each. The recording is played once only.
+1. To board the flight to Bangkok, passengers must go to
+A section BD-221.
+B the arrivals area.
+C the Roberts building.
+D gate 42.
+2. The number of flight to Kiev is
+A CL-525.
+B SL-225S.
+C SL-525S.
+D CSL-525.
+3. The departure of the flight to Chengdu has been delayed by
+A 15-30 minutes.
+B 15 minutes.
+C 30 minutes.
+D 50 minutes.
+4. How long will the flight VD-624 to St Petersburg?
+A 30 minutes
+B 30 minutes longer than originally expected
+C 4 hours
+D 5 hours 10 minutes
+5. Airport tax
+A must be paid at a machine near immigration.
+B is more expensive for international passengers.
+C can be paid at the immigration desk.
+D is not payable by domestic passengers.

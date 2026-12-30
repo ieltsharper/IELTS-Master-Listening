@@ -1,0 +1,5 @@
+@@ 1-7
+> Listen to the conversation and fill in the missing information in the notes below.
+The customer wants to buy a kind of camera which would be {1} and {2} to handle.
+The shop assistant recommended one which is {3} and has a good {4}. The price is only {5}.
+The customer liked the one the shop assistant recommended but she disliked the {6}. Finally, the customer bought a {7} camera.

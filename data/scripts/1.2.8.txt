@@ -1,0 +1,56 @@
+voices: Narrator=GBF1
+Narrator: Listen carefully and write down the numbers you hear.
+Narrator: Number 1.
+Narrator: Five hundred and twenty-one.
+[pause 5]
+Narrator: Number 2.
+Narrator: One hundred and sixty.
+[pause 5]
+Narrator: Number 3.
+Narrator: Seven hundred and forty-three.
+[pause 5]
+Narrator: Number 4.
+Narrator: Eight thousand, five hundred and ninety.
+[pause 5]
+Narrator: Number 5.
+Narrator: Four thousand, six hundred and ninety-two.
+[pause 5]
+Narrator: Number 6.
+Narrator: Ten thousand, eight hundred and fifteen.
+[pause 5]
+Narrator: Number 7.
+Narrator: Twenty thousand, one hundred and one.
+[pause 5]
+Narrator: Number 8.
+Narrator: Sixty-four thousand, three hundred and twenty-four.
+[pause 5]
+Narrator: Number 9.
+Narrator: Ninety thousand, four hundred and nine.
+[pause 5]
+Narrator: Number 10.
+Narrator: Three hundred thousand, five hundred and thirty.
+[pause 5]
+Narrator: Number 11.
+Narrator: Eight hundred and ninety-four thousand, two hundred and seventy-eight.
+[pause 5]
+Narrator: Number 12.
+Narrator: Five hundred and seventy thousand, three hundred and sixty-seven.
+[pause 5]
+Narrator: Number 13.
+Narrator: One million, ten thousand, five hundred and seventy-three.
+[pause 5]
+Narrator: Number 14.
+Narrator: Five million, six hundred and nine thousand.
+[pause 5]
+Narrator: Number 15.
+Narrator: Seven million, five hundred and twenty-four thousand, one hundred and forty.
+[pause 5]
+Narrator: Number 16.
+Narrator: Three million, four hundred and twenty thousand and twenty-two.
+[pause 5]
+Narrator: Number 17.
+Narrator: Forty million, five hundred and sixty-eight thousand, six hundred and seven.
+[pause 5]
+Narrator: Number 18.
+Narrator: Twelve million and five hundred.
+[pause 5]

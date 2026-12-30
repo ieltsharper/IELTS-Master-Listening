@@ -1,0 +1,13 @@
+voices: Staff=GBM2, Katherine=GBF1
+Staff: Oriental Garden, how can I help?
+Katherine: Hi, this is Katherine Mackey, I'd like to book a table for a leaving party.
+Staff: Certainly, how many guests are you expecting?
+Katherine: Quite a lot more than I first thought, it's grown to about thirty now.
+Staff: In that case, since each table only seats twelve at most, we'd need to set up three tables for a group your size.
+Katherine: That's fine. What would it cost to use the function room as well?
+Staff: For a group over twenty, it's actually free to use the function room.
+Katherine: Oh, that's great news. Can we bring our own decorations?
+Staff: Yes, and you're also welcome to choose your own music to play during the evening.
+Katherine: Perfect, we'll bring a playlist then. What deposit do you need to confirm the booking?
+Staff: We ask for a deposit five days before the event, and it works out at ten pounds a head.
+Katherine: That's no problem at all, I'll arrange that today.

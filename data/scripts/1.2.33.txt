@@ -1,0 +1,19 @@
+voices: Secretary=GBF1, Kale=GBM1
+Secretary: Good morning, British Council, how may I help you?
+Kale: Hello, could I leave a message for Ms Proctor, please? She's not at her desk.
+Secretary: Of course. Who's calling?
+Kale: It's Mr Kale - that's K, A, L, E. Not G for golf, K for kilo.
+[pause 3]
+Secretary: Thank you, Mr Kale. What would you like me to tell her?
+Kale: Could you let her know our meeting's been moved? It's now on Tuesday instead of today.
+[pause 3]
+Secretary: Tuesday, got it. And what time should I note down?
+Kale: Nine-thirty, same as before.
+[pause 3]
+Secretary: Nine-thirty on Tuesday. Is that still in her usual room?
+Kale: Yes, Room 214, as planned.
+[pause 3]
+Secretary: Understood. Shall I ask her to call you back?
+Kale: Yes please, if she could ring me this afternoon to confirm, that would be great.
+[pause 4]
+Secretary: This afternoon, no problem. I'll pass that on as soon as she's back.

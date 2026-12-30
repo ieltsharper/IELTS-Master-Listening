@@ -1,0 +1,12 @@
+@@ 1-7
+> Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.
+# SILVER TULIP HOTEL
+Number of nights: {1}
+Type of nights: double – king-sized bed
+Name: Edward {2}
+Home address: {3} Avenue, Cambridge
+Postcode: {4}
+Transport: {5}
+Meals: {6}
+Date of arrival: {7}
+?? page prints "doulbe" for "Type of nights"; transcribed as the obvious typing slip "double"

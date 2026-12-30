@@ -1,0 +1,20 @@
+@@ 1-9
+> Listen to the conversation and answer the questions:
+
+## 1
+| Firstname | Linda |
+| Lastname | {1} |
+| Country | {2} |
+| Subject | {3} |
+
+## 2
+| Firstname | Joseph |
+| Lastname | {4} |
+| Country | {5} |
+| Subject | {6} |
+
+## 3
+| Firstname | {7} |
+| Lastname | Maclain |
+| Country | {8} |
+| Subject | {9} |

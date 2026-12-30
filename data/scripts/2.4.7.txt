@@ -1,0 +1,6 @@
+voices: Melanie=GBF2
+Melanie: Good morning everyone, I'm Melanie Brookes, the fire safety manager here at Techbase, and I want to run through our evacuation procedure before you start work today.
+Melanie: If the fire alarm goes off, everyone should leave the building immediately using the main stairs, unless it happens to sound at exactly eleven o'clock on a Tuesday morning, in which case you'll know it's simply a test, and no action is required.
+Melanie: When a real alarm does sound, please don't waste any time gathering up bags or personal belongings, every second matters, and your things can always be replaced.
+Melanie: Once you're outside, make sure you follow the instructions of the fire marshals, who'll be wearing bright orange jackets, and they'll direct you to the waiting area at the back of the building.
+Melanie: Each department also has its own fire safety officer, whose job is to check that every member of their team has got out safely, and they must then report any missing people to me directly, so we can account for everyone before anyone goes back inside.

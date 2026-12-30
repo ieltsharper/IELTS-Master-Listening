@@ -1,0 +1,10 @@
+@@ 1-2
+> Listen and answer the questions about John and Sam's holiday.
+1. Where does Sam recommend going for dinner?
+A Joe's Café
+B The Captain's Table
+C Mangan's
+2. Who is going to reserve the table?
+A John
+B Sam
+C The hotel receptionist

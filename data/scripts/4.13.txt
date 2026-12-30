@@ -1,0 +1,5 @@
+voices: Manager=GBM1
+Manager: Right, let's run through the autumn campaign. For the children's toys range, we're dropping leaflets altogether and moving into the national newspapers - that gives us far wider exposure than television, which just isn't cost-effective for this market.
+Manager: For baby clothes, we're staying with newspapers too. Customers tend to skip straight past television adverts for this kind of product, but a nice photograph in a paper still catches their eye.
+Manager: Maternity wear is different - we're shifting that budget away from print and putting it into the internet instead, since more and more expectant mothers are doing their shopping online these days.
+Manager: And for baby food, we'll keep running television adverts. A happy mother and baby on screen makes a strong image, just like it does for most food brands.

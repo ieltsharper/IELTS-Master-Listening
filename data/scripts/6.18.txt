@@ -1,0 +1,9 @@
+voices: Speaker=GBF1
+Speaker: Thank you all for coming. This slide shows the plan for our new wildlife area at Hinchingbrooke Park. As you can see, there's an east gate and a west gate, and a long lake in the north of the park.
+Speaker: Let me begin with the bird hide. That's a small wooden building where you can sit quietly and watch the birds on the lake. It's in the north-west corner of the park, to the west of the lake, right at the end of a path.
+[pause 2]
+Speaker: Next, people have asked us about dogs. There will be a special dog-walking area in the southern part of the park. It's fairly close to the refreshments, just east of them, and you get to it from the path.
+[pause 2]
+Speaker: If you just want to sit down and relax, there's a flower garden. That's the circle on the map. As you can see, it has a path all the way round it.
+[pause 2]
+Speaker: And finally, we're planting a wooded area. It's in the western part of the park, between two paths: the one that goes up to the bird hide, and the one that comes in from the west gate. In a few years, we hope it'll be full of squirrels and wild flowers.

@@ -1,0 +1,21 @@
+@@ 1-12
+> You will hear three dialogues on the telephone between a secretary and a person who is making an appointment to see someone. As you listen, complete the notes below. Please write the name of the person, the day, the time and the telephone number in each dialogue.
+
+## Dialogue 1
+Note for Mr. Watson:
+{1} is coming to see you
+On {2} At {3}
+His telephone number is {4}
+
+## Dialogue 2
+Note for Dr. Jenkinson:
+{5} is coming to see you
+On {6} at {7}
+Her telephone number is {8}
+
+## Dialogue 3
+Note for Professor Hansen:
+{9} is coming to see you
+on {10} At {11}
+His telephone number is {12}
+?? the source prints this third dialogue's heading as "Dialogue 1" again (an obvious numbering slip); renumbered here as "Dialogue 3"

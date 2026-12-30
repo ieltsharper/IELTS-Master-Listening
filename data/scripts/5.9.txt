@@ -1,0 +1,11 @@
+voices: Chair=GBM1, Shona=GBF1
+Chair: Shona, thank you for coming to update residents tonight. Let's start with transport. Why do people say fewer buses run through town these days?
+Shona: It isn't that the buses themselves have got worse, actually they're newer and far more comfortable than they used to be. The real issue is that the companies now focus on the busiest routes, the ones that bring in the most passengers, so several quieter streets have simply lost their service altogether.
+Chair: And the roads generally, what's made the biggest difference?
+Shona: Without question, the new cycle paths. We'd hoped a bypass might ease traffic too, but that plan was never approved. The cycle paths, on the other hand, have been used far more than anyone predicted, and traffic and air quality in the centre have both improved because of them.
+Chair: What about the shops in the centre, people seem unhappy there?
+Shona: The trouble is choice, really. Most of what we have are small independent shops, and we simply don't have the well-known chain stores people want, so residents end up driving to the larger towns nearby for their supermarkets and department stores instead.
+Chair: And health services?
+Shona: Our hospital closed down fifteen years ago, so anyone needing hospital treatment now has to travel further afield, that's the real gap. On the brighter side, we actually have more dentists practising here than we used to.
+Chair: Finally, employment, where do most people in Barford work?
+Shona: It's shifted a lot. With more schools and colleges opening, education has overtaken everything else, including manufacturing, as the biggest employer in the town.

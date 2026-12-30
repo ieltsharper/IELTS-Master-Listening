@@ -1,0 +1,21 @@
+@@ 1-9
+> Listen to a travel agent talking about interesting places to visit in Wales. Match the correct activities & beaches with each place. Some of the choices may be used more than once.
+# Places
+1. Aberdovey
+2. Abersoch
+3. Barafundle Bay
+4. Barmouth
+5. Llanddwyn Bay
+6. Llangrannog
+7. Marloes Sands
+8. Pendine Sands
+9. Rhossili Beach
+Example: Tenby .......... Answer: B
+# Activities & Beaches
+A Surfing
+B Sailing
+C Racing events
+D Fishing
+E Beaches for spectacular view
+F Golden sandy beach
+?? the printed list has a 10th place, "Tenby", shown already answered with "B" (in bold/italic) rather than left blank; transcribed as an example above and not counted among questions 1-9.

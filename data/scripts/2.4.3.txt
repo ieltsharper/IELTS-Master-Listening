@@ -1,0 +1,15 @@
+voices: Receptionist=GBF1, Mr Collins=GBM2
+Receptionist: Good afternoon, and welcome to the Riverside Hotel. May I take your name, please?
+Mr Collins: Yes, of course. It's Mr Collins.
+Receptionist: Thank you, Mr Collins. Let me just check, ah yes, I can see you reserved a single room with us.
+Mr Collins: That's right, I called and booked it three days ago.
+Receptionist: Perfect, that all matches what we have on the system. You've been given room 405.
+Mr Collins: And which floor would that be on?
+Receptionist: That's up on the fourth floor, there's a lift just around the corner from reception if you'd rather not use the stairs with your luggage.
+Mr Collins: That's very handy, thank you.
+Receptionist: Not at all. Now, could you confirm which day you'll be arriving, and which day you plan to leave?
+Mr Collins: I'm actually checking in today, so that's Monday, and I'll be leaving on Friday morning.
+Receptionist: Lovely, that's four nights in total. Is there anything else I can arrange for you during your stay?
+Mr Collins: Actually, yes, could you make sure I get a wake-up call at 7.10 in the morning? I have an early meeting.
+Receptionist: Of course, I'll note that down right away, a wake-up call at 7.10 each morning you're with us.
+Mr Collins: Thank you very much, that's everything.

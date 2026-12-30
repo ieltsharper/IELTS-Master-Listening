@@ -1,0 +1,6 @@
+voices: Stephanie=GBF1, Harry=GBM1, Rob=GBM2
+Stephanie: For the central part of the map, let's just say that's where most people speak Spanish as their everyday language - plain and simple, Spanish in the central regions.
+Harry: Up in the north-west corner, don't call Galician an accent like you did last time, Stephanie - it's actually its own dialect, not just a way of pronouncing Spanish.
+Rob: And right at the top, we should cover the Basque language properly, going through how different it really is from Spanish.
+Harry: Over on the north-east coast, Catalan isn't just widely spoken, it's actually the official language of that region.
+Stephanie: Don't forget the south, though - people there speak so quickly that even native Spanish speakers from elsewhere struggle to follow them.

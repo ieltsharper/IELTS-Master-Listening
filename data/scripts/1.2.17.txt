@@ -1,0 +1,49 @@
+voices: A=GBF1, B=GBM1
+A: Number 1. Excuse me, can you tell me the time, please?
+B: Yes, it's a quarter to three.
+[pause 4]
+A: Number 2. Do you have the right time, please?
+B: I think it's half past one.
+[pause 4]
+A: Number 3. Do you know what time the next train to Leeds is, please?
+B: Yes, it's twenty to four.
+[pause 4]
+A: Number 4. When do the banks open, please?
+B: At nine o'clock.
+[pause 4]
+A: Number 5. What time does the film finish, please?
+B: Twenty past seven.
+[pause 4]
+A: Number 6. When did they come?
+B: At twenty-five to five.
+[pause 4]
+A: Number 7. What time do you finish your work today?
+B: Half past five.
+[pause 4]
+A: Number 8. Do you know when the play finishes?
+B: Yes, at exactly ten past ten.
+[pause 4]
+A: Number 9. Excuse me, please. What time does the Glasgow train arrive?
+B: Two thirty.
+[pause 4]
+A: Number 10. When is the next flight to Paris?
+B: Eleven forty.
+[pause 4]
+A: Number 11. What time does the Oxford train arrive?
+B: Eighteen thirty.
+[pause 4]
+A: Number 12. When does the Tokyo flight leave?
+B: Nineteen forty.
+[pause 4]
+A: Number 13. What's the next train to Liverpool?
+B: Ten past five.
+[pause 4]
+A: Number 14. What time does the London train arrive?
+B: Twenty past seven.
+[pause 4]
+A: Number 15. When does your mother come?
+B: Half past nine.
+[pause 4]
+A: Number 16. When does the teacher come?
+B: Ten past eight.
+[pause 4]

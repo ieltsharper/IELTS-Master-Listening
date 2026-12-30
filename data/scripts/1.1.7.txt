@@ -1,0 +1,62 @@
+voices: Narrator=GBF1
+Narrator: Now listen to the names of twenty places in Britain and write each one down.
+Narrator: Number 1.
+Narrator: Edinburgh.
+[pause 4]
+Narrator: Number 2.
+Narrator: Glasgow.
+[pause 4]
+Narrator: Number 3.
+Narrator: Aberdeen.
+[pause 4]
+Narrator: Number 4.
+Narrator: Dundee.
+[pause 4]
+Narrator: Number 5.
+Narrator: Cardiff.
+[pause 4]
+Narrator: Number 6.
+Narrator: Swansea.
+[pause 4]
+Narrator: Number 7.
+Narrator: Newport.
+[pause 4]
+Narrator: Number 8.
+Narrator: Belfast.
+[pause 4]
+Narrator: Number 9.
+Narrator: Manchester.
+[pause 4]
+Narrator: Number 10.
+Narrator: Leeds.
+[pause 4]
+Narrator: Number 11.
+Narrator: Sheffield.
+[pause 4]
+Narrator: Number 12.
+Narrator: Leicester.
+[pause 4]
+Narrator: Number 13.
+Narrator: Liverpool.
+[pause 4]
+Narrator: Number 14.
+Narrator: Birmingham.
+[pause 4]
+Narrator: Number 15.
+Narrator: Nottingham.
+[pause 4]
+Narrator: Number 16.
+Narrator: Coventry.
+[pause 4]
+Narrator: Number 17.
+Narrator: Bristol.
+[pause 4]
+Narrator: Number 18.
+Narrator: Bradford.
+[pause 4]
+Narrator: Number 19.
+Narrator: London.
+[pause 4]
+Narrator: Number 20.
+Narrator: Brighton.
+[pause 4]

@@ -1,0 +1,14 @@
+voices: Susan=GBF1, Kevin=GBM1
+Susan: Excuse me, I'm hopeless with directions. I'm trying to find Derwent Crescent.
+Kevin: No problem. Are you driving?
+Susan: Yes, I'm parked just here.
+Kevin: Right. Drive up this road towards the roundabout. Just before you get there, you'll see the Leisure Centre on your left. It's a big concrete building with football pitches round it.
+Susan: OK. And do I turn left at the roundabout?
+Kevin: No, don't do that. If you turn left there, you'll go past the sixth-form college. It's on the right-hand side of that road. It used to be a secondary school, years ago. If you see that, you've gone wrong.
+Susan: So not past the college. Where, then?
+Kevin: Go straight ahead at the roundabout. The supermarket will be on your right as you come off it. Then you go over a bridge across the river.
+Susan: Over the river. And after that?
+Kevin: As soon as you're over the river, before you reach the railway line, there's a little shop on your right. It's a grocer's. It's been there for ever.
+Susan: A grocer's, on the right. Got it.
+Kevin: Carry on past that, under the railway, and Derwent Crescent is the second turning on the left.
+Susan: Brilliant. Thank you so much.

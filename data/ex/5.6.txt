@@ -1,0 +1,18 @@
+@@ 1-4
+> Choose the correct letter, A, B or C.
+1. When can students ask a security officer to walk home with them?
+A in the evening
+B after dark
+C late at night
+2. What does the security officer say students should do if they want to go home late at night and they feel nervous?
+A They should ring campus security.
+B They should study in the library.
+C They should go home alone.
+3. What does the security officer say about national and on campus emergency numbers?
+A They are both 999
+B They are both 3333
+C They are not the same.
+4. Why should students call 3333 in an emergency on campus?
+A 999 does not work
+B It is confusing.
+C It is faster.

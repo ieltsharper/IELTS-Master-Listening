@@ -1,0 +1,12 @@
+voices: Jenkins=GBF2, James=GBM1
+Jenkins: James, have you been through the dissertation handout yet? Right at the back there's a whole page of helpful tips, worth reading closely.
+James: I saw that, yes. How many books should I actually be aiming for?
+Jenkins: At least ten books for your bibliography, otherwise it'll look thin to the examiners.
+James: Do they all need reading cover to cover?
+Jenkins: Not all of them, but the first four books on the list are more or less compulsory, so start there.
+James: Is there any support for finding the rest?
+Jenkins: Yes, next Tuesday's tutorial covers research methods, how to track down and approach your sources — I'd strongly recommend going.
+James: And the group session?
+Jenkins: The Thursday seminar, that's where everyone compares their book choices as a group, very useful before you commit.
+James: When's the bibliography actually due?
+Jenkins: You've got three weeks to compile it, then two more to finalise the full draft, which needs to be submitted in November.

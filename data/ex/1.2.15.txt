@@ -1,0 +1,20 @@
+@@ 1-6
+> (Money): Listen to the recording and write down the price for each item.
+## CD player
+!img 1.2.15-a.png
+Price: {1}
+## bicycle
+!img 1.2.15-b.png
+Price: {2}
+## TV
+!img 1.2.15-c.png
+Price: {3}
+## camera
+!img 1.2.15-d.png
+Price: {4}
+## radio
+!img 1.2.15-e.png
+Price: {5}
+## binoculars
+!img 1.2.15-f.png
+Price: {6}

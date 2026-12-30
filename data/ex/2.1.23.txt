@@ -1,0 +1,23 @@
+@@ 1-7
+> Write ONE WORD AND/OR A NUMBER for each answer.
+# On Campus
+Example:
+- Facilities used: doesn't use the library or gym
+## Library:
+- Good points: plenty of books
+- Problems: difficulty understanding {1}
+- Solution: better database necessary with easier to understand {2}
+## Gym:
+- Good points: None given
+- Problems: None given
+- Additional info: outdoor pitches are in good condition. Always someone to {3}
+## Cafeteria:
+- Good points: cheap, nice food
+- Problems: not much {4}
+- Solution: rethink the menu
+- Additional info: going into town centre: too time-consuming and {5}. Cafeteria is clean, friendly staff
+## Parking:
+- Good points: None given
+- Problems: No {6} after nine o'clock
+- Additional info: 5-10 minutes to get to {7}
+?? Gym section prints "Good points: None" / "given Problems: None" / "given" split oddly across three bullet lines (a line-wrap artifact in the source); reconstructed as "Good points: None given" and "Problems: None given"

@@ -1,0 +1,18 @@
+voices: Receptionist=GBF1, Edward=GBM2
+Receptionist: Silver Tulip Hotel, good afternoon.
+Edward: Hi, I'd like to book a double room, please, with a king-sized bed.
+Receptionist: Certainly. How many nights will you be staying?
+Edward: Just the one night, actually.
+Receptionist: That's fine. Could I take your name?
+Edward: Edward Francis. That's spelled F, R, A, N, C, I, S.
+Receptionist: And your home address, for our records?
+Edward: It's twenty-three Cypress Avenue, Cambridge. Cypress is spelled C, Y, P, R, E, S, S.
+Receptionist: And the postcode there?
+Edward: C, B, 3, 9, N, F.
+Receptionist: How will you be arriving, will you need parking for a car?
+Edward: No car, actually, I'll be coming straight from the station by taxi.
+Receptionist: No problem. Would you like breakfast included, or dinner as well?
+Edward: Just breakfast for me, no evening meal.
+Receptionist: And finally, what date will you be arriving?
+Edward: Friday the sixteenth of April, and I'll head off again the next morning.
+Receptionist: Lovely, that's all booked for you.

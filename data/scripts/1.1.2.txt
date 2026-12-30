@@ -1,0 +1,17 @@
+voices: Narrator=GBF1
+Narrator: Here are five more names, spelled out letter by letter. Listen carefully.
+Narrator: Number 1.
+Narrator: That's B, R, A, C, K, E, N.
+[pause 4]
+Narrator: Number 2.
+Narrator: That's G, O, W, E, R.
+[pause 4]
+Narrator: Number 3.
+Narrator: That's J, E, R, E, M, Y.
+[pause 4]
+Narrator: Number 4.
+Narrator: That's P, O, L, L, A, R, D.
+[pause 4]
+Narrator: Number 5.
+Narrator: That's V, E, R, N, O, N.
+[pause 4]

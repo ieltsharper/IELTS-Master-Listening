@@ -1,0 +1,5 @@
+@@ 1-6
+> Listen to the recording and write down the numbers in the correct columns.
+| Airport | Miles | Km | Passengers per year |
+| Heathrow | {1} | {2} | {3} |
+| Gatwick | {4} | {5} | {6} |

@@ -1,0 +1,11 @@
+voices: Man=GBM1, Receptionist=GBF1
+Man: Hi, I've just moved to the area, could you tell me what's actually free at Shore Lane here, and what I'd have to pay for?
+Receptionist: Of course. Most standard appointments are free, but a few extra services carry a small charge. Sports injury treatment, for example, is a paying service here, so if you've twisted your ankle playing football, that one's not covered.
+Man: What about acupuncture? A friend said you offer it.
+Receptionist: Not yet, we're hoping to add that soon, but right now it isn't available at all, free or otherwise.
+Man: I'm travelling to South America next year, will I need to pay for the jabs?
+Receptionist: No, any vaccinations you need before going abroad are completely free here, no charge at all.
+Man: Good. And my new employer wants proof I'm fit and healthy before I start.
+Receptionist: That basic check is free too, since it's just confirming you're well enough to work. It's only the private insurance medicals that come with a fee.
+Man: And if I wanted general travel advice, like which areas to avoid?
+Receptionist: For that you'd want the travel clinic in town, we don't run that service here.

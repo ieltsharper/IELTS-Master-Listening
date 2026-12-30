@@ -1,0 +1,9 @@
+voices: Hannah=GBF1, Louise=GBF2, Mike=GBM1
+Hannah: Are you two ready for Thursday? I still feel like we haven't pinned down our argument for the seminar.
+Louise: I know, we keep going round in circles. Professor Edwards really persuaded me that we should focus on alternative energy sources rather than just fossil fuels.
+Mike: I agree with him on that much, but where I land is that nuclear is still the most cost-effective option long-term, out of everything we've read.
+Hannah: See, that's where I disagree with you both, I keep thinking about the dangers, especially after reading about the disasters that have happened at nuclear plants in the past.
+Louise: That's a fair point, Hannah, but what about wind and solar? Surely they're safer.
+Mike: Maybe, but we can't even agree whether they're worth the cost, can we? Every paper I've found gives completely different figures.
+Louise: Exactly, the evidence itself seems so inconclusive that it's hard to reach any firm conclusion either way.
+Hannah: Well, at least we can present both sides honestly on Thursday, even if we don't fully agree ourselves.

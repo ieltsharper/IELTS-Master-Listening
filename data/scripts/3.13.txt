@@ -1,0 +1,15 @@
+voices: Mother=GBF1, Jane=GBF2
+Mother: Jane, darling, how are you doing? I honestly can't believe it's already December, the whole year's just flown by somehow.
+Jane: I know, it really has! It's gorgeous out here though, I'm sitting outside right now in short sleeves, if you can believe that.
+Mother: Lucky you. Did you have any trouble actually getting there in the first place?
+Jane: Actually yes, quite a bit - the plane was delayed for hours and hours, we didn't even take off till well after midnight, and we didn't reach the hotel until about 5 am.
+Mother: Oh no, what an awful start to the holiday. What have you been up to since you arrived, then?
+Jane: Well, on Sunday I hired a car from a little rental place and drove round the island, right up into the mountains - the views from up there were absolutely incredible, worth every bit of the delay.
+Mother: That sounds wonderful, honestly. So how long are you actually staying for now, in the end?
+Jane: We'd originally only booked a fortnight, but that turned out far too short once we got here, so in the end we booked three weeks instead, which feels much better.
+Mother: Good thinking, you deserve the extra time. So when exactly will you be home again?
+Jane: January the eighth, we land at quarter past six in the evening, so not too late at all.
+Mother: I'll mark that down properly this time. Anything else happen I should know about?
+Jane: I fell asleep on the beach the other day without thinking, and woke up with a red nose, it's peeling quite badly now actually.
+Mother: Ouch, that sounds painful. And how's John doing through all this?
+Jane: Not great, actually - he had a huge meal out last night and ate heavy food far too late in the evening, so his stomach's been absolutely awful ever since.

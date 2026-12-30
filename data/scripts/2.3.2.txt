@@ -1,0 +1,8 @@
+voices: Agent=GBM1, Customer=GBF1
+Agent: We've got two self-drive tours through California this season — Trip One and Trip Two. Trip One runs twelve days and covers 2020 kilometres in total, with daily legs ranging from quite short hops up to over six hundred kilometres.
+Customer: What's included in Trip One?
+Agent: Accommodation, the hire car, and one flight — your return flight home is built into the five-hundred-and-twenty-five-pound price, though meals aren't covered.
+Customer: And Trip Two?
+Agent: That's nine days, about 980 kilometres, with most of the driving packed into the first three days. It's nearly a hundred pounds cheaper, at £429 per person.
+Customer: Does that one include a flight as well?
+Agent: No flight on Trip Two, but every hotel there does include dinner, so you make some of it back that way.

@@ -1,0 +1,6 @@
+voices: Salesman=GBM1, Mr Jones=GBM2
+Salesman: Let me show you our newest step machine, Mr Jones. The screen just below the main grips is fully digital - it tracks heart rate, steps taken, distance, you can even set it to simulate climbing the Leaning Tower of Pisa if you fancy a challenge.
+Mr Jones: Impressive. What about the pedals? They look like they'd wear out fast with daily gym use.
+Salesman: Not these ones - they're built from some of the most durable materials on the market, designed to handle years of heavy, daily use without giving way.
+Mr Jones: And those curved bars up near the grips?
+Salesman: Those are the side supports. Members hold onto them to steady themselves and slow their stepping down safely, so everyone using the machine stays in control.

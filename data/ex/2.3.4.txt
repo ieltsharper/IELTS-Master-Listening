@@ -1,0 +1,8 @@
+@@ 1-4
+> Complete the table below.
+> Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.
+# Talks for patients at Shore Lane Health Centre
+| Subject of talk | Date/Time | Location | Notes |
+| Giving up smoking | 25th February at 7pm | room 4 | useful for people with asthma or {1} problems |
+| Healthy eating | 1st March at 5pm | The {2} (Shore Lane) | anyone welcome |
+| Avoiding injuries during exercise | 9th March at {3} | room 6 | for all {4} |

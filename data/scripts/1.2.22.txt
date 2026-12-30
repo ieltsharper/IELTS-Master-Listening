@@ -1,0 +1,23 @@
+voices: Clerk=GBF1, Preswick=GBM1
+Clerk: Good afternoon, how can I help you today?
+Preswick: Hello, I'm Mr Preswick - I'm starting at the university in September and wanted to ask about your student account.
+Clerk: You'd be in good company. Just over two-thirds of the students at your college already bank with us - nowhere near as high as three-quarters, like some people think, but still the biggest share by far.
+[pause 3]
+Preswick: Good to hear. Does the account come with an overdraft?
+Clerk: It does - you can borrow up to two hundred and fifty pounds completely free of interest. Some students assume the limit's as high as five hundred and twenty pounds, but that figure's actually our top savings rate, not the free overdraft.
+[pause 3]
+Preswick: And if I needed to borrow more than that?
+Clerk: Below a thousand pounds, you'd only pay naught point five percent a year in interest. A lot of high-street banks charge nearer naught point nine percent, so ours is considerably cheaper.
+[pause 3]
+Preswick: What if I went over a thousand pounds?
+Clerk: Then the rate rises to one point six percent - still nowhere near the five percent you'd pay on an ordinary current-account overdraft.
+[pause 3]
+Preswick: That's reassuring. What about saving, rather than borrowing?
+Clerk: We offer three accounts. The Short Term Saver ties your money up for just one year, and pays two point seven five percent.
+[pause 3]
+Preswick: And the next option?
+Clerk: The Medium Term Saver locks your money away for two years and pays a better rate - three point seven percent.
+[pause 3]
+Preswick: And the longest one?
+Clerk: The Long Term Saver commits you for five years, but rewards you with the best rate of all - four point one five percent.
+[pause 4]

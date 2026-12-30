@@ -1,0 +1,12 @@
+voices: Lecturer=GBF1
+Lecturer: Today we'll trace how Britain's immigration laws developed, starting with the Aliens Act of 1793.
+Lecturer: That act was passed to control the refugees fleeing the French Revolution, and it required them simply to register on arrival at the port - nothing like the lengthy applications of today.
+[pause 3]
+Lecturer: Moving on, the Naturalisation Act of 1844, later updated in 1870, wanted to know more about who was settling here, and to regulate the process properly. Applicants had to give personal information, and crucially, they had to have been resident for five years before they could be considered.
+[pause 3]
+Lecturer: Then came the Alien Registration Act of 1914, passed during the First World War. Its main aim was to prevent spies operating from mainland Europe, so aliens had to register with the local police and demonstrate they could speak English.
+[pause 3]
+Lecturer: After the Second World War, the 1948 British Nationality Act redefined who counted as a citizen, encouraging Commonwealth immigration to help with post-war reconstruction. To qualify, you had to show a genuine desire to work, and be fit and healthy.
+[pause 3]
+Lecturer: Finally, the Commonwealth Immigration Act of 1962 tightened things considerably, restricting numbers from Commonwealth countries. From then on, migrants had to obtain work permits before they could settle.
+[pause 4]

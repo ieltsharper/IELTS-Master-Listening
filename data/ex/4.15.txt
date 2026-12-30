@@ -1,0 +1,18 @@
+@@ 1-8
+> Based on the dialogue you hear, choose letters from the box, A-J, that represent the descriptions of the two dictionaries below. NO LETTER IS USED MORE THAN ONCE. There are more options than are required. The recording is played once only.
+A black and green
+B red and blue
+C a CD with a pronunciation guide
+D clearer definitions
+E clearer type – easier to use
+F free annual updates
+G more academic examples
+H more academic tone
+I more up-to-date examples given
+J a wider range of word forms
+| Webster's Dictionary | Branston's Dictionary |
+| {1} | {5} |
+| {2} | {6} |
+| {3} | {7} |
+| {4} | {8} |
+?? the instruction prints the letter range as "A-1" (digit one), though the options actually run A-J; transcribed as printed.

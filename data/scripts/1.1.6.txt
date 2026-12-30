@@ -1,0 +1,32 @@
+voices: Narrator=GBF1
+Narrator: Here are ten common abbreviations. I'll spell each one out; write the letters down, and see if you know what each one stands for.
+Narrator: Number 1.
+Narrator: That's B, B, C.
+[pause 4]
+Narrator: Number 2.
+Narrator: That's S, O, S.
+[pause 4]
+Narrator: Number 3.
+Narrator: That's W, H, O.
+[pause 4]
+Narrator: Number 4.
+Narrator: That's T, U, C.
+[pause 4]
+Narrator: Number 5.
+Narrator: That's E, C, M.
+[pause 4]
+Narrator: Number 6.
+Narrator: That's S, D, P.
+[pause 4]
+Narrator: Number 7.
+Narrator: That's E, C, E.
+[pause 4]
+Narrator: Number 8.
+Narrator: That's E, E, C.
+[pause 4]
+Narrator: Number 9.
+Narrator: That's I, B, A.
+[pause 4]
+Narrator: Number 10.
+Narrator: That's L, E, A.
+[pause 4]

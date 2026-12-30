@@ -1,0 +1,10 @@
+@@ 1-6
+> Write no more than THREE words and/or a number for each answer.
+# Mars Expeditions - in chronological order
+!img 2.4.12.png
+- Mars Two and Three were sent by {1} at the beginning of the 1970s. Mars Two crashed on impact and Mars Three {2} when it landed.
+- In {3}, the U.S. rovers Viking One and Two were sent to Mars. Viking Two was particularly successful, functioning for a total of {4}.
+- In the 1997 launch, the Sojourner rover was transported by the {5}. The mission was of only limited success but there were significant technological advances in the equipment used.
+- The American rover, {6}, has outlasted the others. It was launched in 2004 and was still operational in October 2011.
+# Glossary
+rover: a usually uncrewed vehicle, used especially in exploring the terrain of a planet and its satellites

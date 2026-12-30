@@ -1,0 +1,8 @@
+voices: Manager=GBM1
+Manager: Right everyone, thanks for coming. I want to run through the changes to each department this quarter.
+Manager: First, Sales and HR. Gary's sales team is focused on growing business with existing clients and finding new ones, and Linda's HR team will support that by recruiting twenty new sales staff. On top of that, each team manager will get an internal assistant appointed to support them directly.
+[pause 3]
+Manager: Next, Research and Development. Zoe's team will spend the next month researching what our competitors are offering, with the goal of creating two brand new product ranges before the year is out.
+[pause 3]
+Manager: And finally, IT Support. Ian's team will make sure every client gets a proper follow-up call, and they're also going to improve the package we offer for client support, which really hasn't been good enough so far.
+[pause 4]

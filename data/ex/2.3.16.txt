@@ -1,0 +1,8 @@
+@@ 1-9
+> Based on the information in the conversation you hear, complete the table below. Write ONE WORD OR A NUMBER for each answer. The recording is played once only.
+| Artist | Title of painting | Year painted | City |
+| Pistashio | "Afternoon Tea" | 1987 | {1} |
+| Van Boch | "{2}" | 1997 | {3} |
+| Whistleton | "{4}" | {5} | Berlin |
+| Rowland | "Post Office" | {6} | {7} |
+| Pincer | "{8}" | {9} | Washington |

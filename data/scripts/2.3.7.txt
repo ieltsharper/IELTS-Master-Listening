@@ -1,0 +1,11 @@
+voices: Nash=GBF1, Ludlow=GBM1
+Nash: How does your cancellation cover compare to my current policy? I'm covered up to eight thousand pounds at the moment.
+Ludlow: Ours goes higher — up to £10,000 for cancellation, so you'd actually be better protected with us.
+Nash: And hospital cover, if something happens while I'm away?
+Ludlow: Six hundred pounds, same as you have now, but we also let a relative fly out to the resort, not just a company representative like your current insurer.
+Nash: That's reassuring. What if I simply miss my flight altogether?
+Ludlow: That's covered too — missed departure pays up to a thousand pounds, depending on the reason, which your existing policy doesn't offer at all.
+Nash: Good, and my belongings if something gets lost or stolen?
+Ludlow: Up to three thousand pounds overall, though it's capped at £500 for any single item, so you'd want separate cover for anything more valuable, like a laptop.
+Nash: Understood. And who do I ask for if I call back with questions?
+Ludlow: Ask for me, Ben Ludlow — that's L, U, D, L, O, W — I'll give you a direct line rather than the switchboard.

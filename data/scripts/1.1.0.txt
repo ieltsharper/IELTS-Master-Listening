@@ -1,0 +1,4 @@
+voices: Narrator=GBF1
+Narrator: Hello, and welcome. Before we practise listening for letters, let's go through the English alphabet together. Listen carefully to each letter.
+Narrator: A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z.
+Narrator: Well done. Now you know how each letter sounds, so let's move on to the listening practice.

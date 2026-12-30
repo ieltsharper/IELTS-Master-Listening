@@ -1,0 +1,14 @@
+@@ 1-7
+> Complete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.
+# CAR INSURANCE
+Example Answer
+Name: Patrick Jones
+Address: {1} Greendale
+Contact number: {2}
+Occupation: {3}
+Size of car engine: {4} cc
+Manufacturer: Hewton Model: {5}
+Year: {6}
+Previous insurance company: Northern Star
+Any insurance claims in the last five years? Yes.
+If yes, give brief details: Car was {7} in 1999.

@@ -1,0 +1,9 @@
+voices: Alice=GBF1
+Alice: I work on a farm out in the south east of England, and it's a lot more varied than people expect.
+Alice: Mostly, we grow fruit, that's the main side of the business, orchards and soft fruit both.
+Alice: Alongside that we keep a few animals too, chickens, ducks, and a small herd of dairy cows.
+Alice: Honestly, the worst part of the job is going out in the rain and snow just to feed the animals, standing there soaked through before breakfast.
+Alice: But summer completely changes things, I actually love being outdoors then, it doesn't feel like work at all.
+Alice: Most of what we grow gets sent off by truck to supermarkets, that's where the bulk of it goes.
+Alice: On top of that, we supply local shops directly with milk, eggs and cheese from the farm.
+Alice: And then there's our own farm shop, where we sell straight to the public, that's always been my favourite part.

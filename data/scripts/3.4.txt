@@ -1,0 +1,10 @@
+voices: Tom=GBM1, Sandra=GBF1
+Sandra: Hey Tom, have you tried the coffee shop in the library yet? It's tucked away right there on the ground floor, just past the main entrance.
+Tom: Not yet - what's it like? Worth the detour?
+Sandra: Lovely, actually, really cosy. I like going there to meet friends between lectures, you can have a proper chat without bothering anyone who's trying to study nearby.
+Tom: Sounds good. I usually head the other way myself, up to the first floor - that's where the silent zone is, and it's exactly what I need when I've really got to concentrate on an assignment.
+Sandra: Fair enough, everyone's got their own spot I suppose. By the way, I'm renting a house on campus now instead of halls - just four of us living there altogether, so it's much quieter than I expected.
+Tom: Oh nice, whereabouts is it?
+Sandra: Right by the Sports Centre, actually, you can hear the matches from the garden sometimes.
+Tom: Ha, I'm round there all the time myself - I play football most weekends on the pitch right next to it, so we might be neighbours without even knowing it.
+Sandra: Small world! We should walk over together sometime.

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master Listening 1.1 Letters – IELTS Harper</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="test.css">
+  <link rel="stylesheet" href="ih-annotate.css">
+</head>
+<body>
+<nav class="topbar" aria-label="IELTS Harper">
+  <div class="topbar-inner">
+    <a class="topbar-link" href="https://ieltsharper.github.io/portal/" aria-label="Back to the portal" title="Back to the portal">&larr;</a>
+    <a class="brand" href="https://ieltsharper.github.io/portal/"><span class="brand-mark" aria-hidden="true">IH</span>IELTS Harper Portal</a>
+    <a class="topbar-link" href="./">All sections</a>
+  </div>
+</nav>
+
+<main class="container">
+  <header>
+    <h1>Master Listening &middot; 1.1 Letters</h1>
+    <p class="summary">9 exercises, each with its own recording. A tick shows your last score on this device.</p>
+  </header>
+  <ul class="menu-list">
+<li><a href="ex-1-1-0.html"><span>1.1.0 The alphabet: how to say each letter<span class="meta-inline"></span></span><span class="done" data-x="1.1.0" data-n="0"></span></a></li>
+<li><a href="ex-1-1-1.html"><span>Exercise 1.1.1<span class="meta-inline">5 questions</span></span><span class="done" data-x="1.1.1" data-n="5"></span></a></li>
+<li><a href="ex-1-1-2.html"><span>Exercise 1.1.2<span class="meta-inline">5 questions</span></span><span class="done" data-x="1.1.2" data-n="5"></span></a></li>
+<li><a href="ex-1-1-3.html"><span>Exercise 1.1.3<span class="meta-inline">15 questions</span></span><span class="done" data-x="1.1.3" data-n="15"></span></a></li>
+<li><a href="ex-1-1-4.html"><span>Exercise 1.1.4<span class="meta-inline">8 questions</span></span><span class="done" data-x="1.1.4" data-n="8"></span></a></li>
+<li><a href="ex-1-1-5.html"><span>Exercise 1.1.5<span class="meta-inline">7 questions</span></span><span class="done" data-x="1.1.5" data-n="7"></span></a></li>
+<li><a href="ex-1-1-6.html"><span>Exercise 1.1.6<span class="meta-inline">10 questions</span></span><span class="done" data-x="1.1.6" data-n="10"></span></a></li>
+<li><a href="ex-1-1-7.html"><span>Exercise 1.1.7<span class="meta-inline">20 questions</span></span><span class="done" data-x="1.1.7" data-n="20"></span></a></li>
+<li><a href="ex-1-1-8.html"><span>Exercise 1.1.8<span class="meta-inline">Conversation 1 · 8 questions</span></span><span class="done" data-x="1.1.8" data-n="8"></span></a></li>
+<li><a href="ex-1-1-9.html"><span>Exercise 1.1.9<span class="meta-inline">1 · 9 questions</span></span><span class="done" data-x="1.1.9" data-n="9"></span></a></li>
+  </ul>
+</main>
+<script>
+for (const el of document.querySelectorAll('[data-x]')) {
+  try {
+    const r = (JSON.parse(localStorage.getItem('ih-master-listening:' + el.dataset.x) || '{}') || {}).r;
+    if (r) el.textContent = '✓ ' + r.score + ' / ' + el.dataset.n;
+  } catch (e) {}
+}
+</script>
+</body>
+</html>

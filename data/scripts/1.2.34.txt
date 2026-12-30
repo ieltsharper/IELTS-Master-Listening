@@ -1,0 +1,19 @@
+voices: A=GBM1, Sandy=GBF1
+A: Hello?
+Sandy: Oh, hi, is Wendy in, please?
+A: Sorry, she's popped out. Can I take a message?
+Sandy: Yes please, if that's all right.
+[pause 2]
+A: Go ahead.
+Sandy: Could you tell her there's a party at Bob's house? It's happening on Sunday night.
+[pause 3]
+A: A party at Bob's, on Sunday night. Got it. Where exactly does Bob live?
+Sandy: Flat 4, 45 Church Road - she'll know the place.
+[pause 3]
+A: Flat 4, 45 Church Road, noted. Should she call you back, or will she see you there?
+Sandy: Better if she rings me - could she call this evening, so I know whether to expect her?
+[pause 3]
+A: This evening, will do. And who shall I say called?
+Sandy: It's Sandy Paris.
+[pause 4]
+A: Thanks, Sandy, I'll make sure Wendy gets the message as soon as she's back.

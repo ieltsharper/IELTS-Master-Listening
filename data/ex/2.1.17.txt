@@ -1,0 +1,11 @@
+@@ 1-4
+> Write ONE WORD AND/OR A NUMBER for each answer.
+# Personal Information
+- Academic year: {1}
+- Member of the Student Union:
+- Name: Michael {2}
+- Age: 20
+- Current course: {3}
+- Address: to be obtained from the bursar
+- Contact number: {4}
+?? the "Address" and "Contact number" rows overlap on the page (the Address answer "to be obtained from the bursar" wraps down next to the "Contact number" label); reassembled by meaning

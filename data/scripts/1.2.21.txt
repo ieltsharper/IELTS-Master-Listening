@@ -1,0 +1,14 @@
+voices: Narrator=GBF1
+Narrator: Let's compare London's two busiest airports, Heathrow and Gatwick.
+Narrator: Heathrow lies about 20 miles to the west of central London.
+[pause 2]
+Narrator: In kilometres, that's roughly 33 km from the city centre.
+[pause 2]
+Narrator: Every year, Heathrow handles around 28 million passengers, making it by far the busier of the two.
+[pause 2]
+Narrator: Gatwick, on the other hand, is about 30 miles south of London.
+[pause 2]
+Narrator: That works out at around 50 km from the centre.
+[pause 2]
+Narrator: Gatwick is much quieter, with only about 10 million passengers passing through each year.
+[pause 4]

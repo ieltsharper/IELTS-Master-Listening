@@ -1,0 +1,5 @@
+voices: Officer=GBF1
+Officer: Good afternoon everyone. Before your trip abroad, I want to cover a few safety basics that are worth remembering. Crime happens everywhere you travel, but here in the UK the single most common crime by a wide margin is theft.
+Officer: Now, theft itself actually takes a couple of different forms, and I'll mention two of them today - robbery and burglary. Robbery is when someone grabs your bag or phone straight off you out in the street; burglary is when someone breaks into your house while you're out and takes your belongings from inside.
+Officer: To protect yourselves while you're on holiday, always leave your passport and money locked safely in the hotel safe rather than carrying everything around with you all day.
+Officer: One more tip before you go - thieves pretty much everywhere love new smartphones, so it's actually safer to bring an old mobile with you on holiday instead of your newest one.

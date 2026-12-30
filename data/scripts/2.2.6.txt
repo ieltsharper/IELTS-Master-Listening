@@ -1,0 +1,11 @@
+voices: Simon=GBM1, Suzie=GBF1
+Simon: How's the motivation essay coming along? I'm stuck comparing Maslow with Herzberg.
+Suzie: I've just finished my bit on Herzberg, actually. Compared with his model, Maslow's whole hierarchy starts to feel a bit old-fashioned.
+Simon: Really? Why's that?
+Suzie: Well, Herzberg splits everything into two groups: hygiene factors and motivators, so pay, conditions and leadership sit in one box, achievement and responsibility in the other.
+Simon: And where does something like long office hours fit in?
+Suzie: That's a hygiene factor. Long hours for very little reward can seriously demotivate staff, he says, even if the pay itself looks fine on paper.
+Simon: Maslow never really covers that side, does he.
+Suzie: No, and he skips the basic survival needs almost completely too, because since the early twentieth century, living standards have risen so much that most of us take food and shelter for granted.
+Simon: So what's his final point?
+Suzie: That teams outperform individuals, and that everyone needs real control over how their day-to-day work is organised in order to do well.

@@ -1,0 +1,47 @@
+voices: Narrator=GBF1
+Narrator: Now let's spell out some British place names. There are fifteen altogether.
+Narrator: Number 1.
+Narrator: That's B, I, R, M, I, N, G, H, A, M.
+[pause 4]
+Narrator: Number 2.
+Narrator: That's C, A, R, L, I, S, L, E.
+[pause 4]
+Narrator: Number 3.
+Narrator: That's C, H, I, C, H, E, S, T, E, R.
+[pause 4]
+Narrator: Number 4.
+Narrator: That's L, E, I, C, E, S, T, E, R.
+[pause 4]
+Narrator: Number 5.
+Narrator: That's P, E, T, E, R, B, O, R, O, U, G, H.
+[pause 4]
+Narrator: Number 6.
+Narrator: That's T, R, U, R, O.
+[pause 4]
+Narrator: Number 7.
+Narrator: That's W, O, L, V, E, R, H, A, M, P, T, O, N.
+[pause 4]
+Narrator: Number 8.
+Narrator: That's A, M, E, R, S, H, A, M.
+[pause 4]
+Narrator: Number 9.
+Narrator: That's F, R, A, M, L, I, N, G, H, A, M.
+[pause 4]
+Narrator: Number 10.
+Narrator: That's G, I, L, L, I, N, G, H, A, M.
+[pause 4]
+Narrator: Number 11.
+Narrator: That's G, O, O, L, E.
+[pause 4]
+Narrator: Number 12.
+Narrator: That's O, R, M, S, K, I, R, K.
+[pause 4]
+Narrator: Number 13.
+Narrator: That's P, A, I, N, S, W, I, C, K.
+[pause 4]
+Narrator: Number 14.
+Narrator: That's R, O, C, H, D, A, L, E.
+[pause 4]
+Narrator: Number 15.
+Narrator: That's S, A, W, B, R, I, D, G, E, W, O, R, T, H.
+[pause 4]

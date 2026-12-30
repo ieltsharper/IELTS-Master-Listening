@@ -1,0 +1,44 @@
+voices: Narrator=GBF1
+Narrator: Listen to the following numbers and write them down.
+Narrator: Number 1.
+Narrator: Fourteen.
+[pause 4]
+Narrator: Number 2.
+Narrator: Seventeen.
+[pause 4]
+Narrator: Number 3.
+Narrator: Twenty-one.
+[pause 4]
+Narrator: Number 4.
+Narrator: Twenty-four.
+[pause 4]
+Narrator: Number 5.
+Narrator: Twenty-six.
+[pause 4]
+Narrator: Number 6.
+Narrator: Thirty-five.
+[pause 4]
+Narrator: Number 7.
+Narrator: Forty-nine.
+[pause 4]
+Narrator: Number 8.
+Narrator: Fifty-five.
+[pause 4]
+Narrator: Number 9.
+Narrator: Ninety-eight.
+[pause 4]
+Narrator: Number 10.
+Narrator: Forty-two.
+[pause 4]
+Narrator: Number 11.
+Narrator: Sixty-six.
+[pause 4]
+Narrator: Number 12.
+Narrator: Seventy-three.
+[pause 4]
+Narrator: Number 13.
+Narrator: Eighty-eight.
+[pause 4]
+Narrator: Number 14.
+Narrator: Fifty-seven.
+[pause 4]

@@ -1,0 +1,11 @@
+voices: Narrator=GBF1
+Narrator: If you've got a long weekend, the Welsh coast has something for everyone. Tenby, for instance, is a lovely sailing base - and so, further north, is Aberdovey in mid Wales, with its sheltered estuary perfect for yachts.
+Narrator: Just along the Lleyn Peninsula, Abersoch is another favourite with the sailing crowd, its waters always dotted with boats at weekends.
+Narrator: Down in Pembrokeshire, Barafundle Bay is a tiny, secluded cove reached only on foot - a stretch of golden sand tucked away from the crowds, well worth the walk.
+Narrator: Barmouth, on the other hand, grew up as a fishing village, and sea fishing is still popular there today, especially with the river nearby.
+Narrator: Over on the south coast of Anglesey, Llanddwyn Bay offers four miles of sand and dunes with a truly spectacular view across the water to the mountains of Snowdonia.
+Narrator: Like Barmouth, Llangrannog started life as a fishing village too, and it's still a favourite spot for anglers along that stretch of coast.
+Narrator: For something more active, head to Marloes Sands, a magnet for surfers thanks to its rolling Atlantic swell.
+Narrator: Pendine Sands, in Carmarthen Bay, is famous for something quite different - its long, flat stretch of sand has hosted racing events for over a century.
+Narrator: And finally, Rhossili Beach on the Gower Peninsula is probably the best surfing spot of them all, with some of the biggest waves in Wales.
+Narrator: Wherever you choose along this coastline, you're never far from a beach worth the detour.

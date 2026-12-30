@@ -1,0 +1,7 @@
+voices: Customer=GBF2, Handyman=GBM2
+Customer: Thanks for coming round. The most urgent thing is the kitchen door — the glass cracked in that last storm, and it really needs replacing.
+Handyman: No problem, I can get that sorted first thing tomorrow morning.
+Customer: While you're in there, the wall above the cooker needs repainting too, it's gone all greasy from the steam.
+Handyman: Sure, though for a proper job I'd want to strip the old paint and plaster about a week beforehand, so it's ready to go.
+Customer: That's fine, just let me know the date. One more thing — out in the garden, there's a fence that needs replacing, right down at the far end.
+Handyman: I'll take a look at that too before I leave today.

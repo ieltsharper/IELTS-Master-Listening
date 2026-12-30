@@ -1,0 +1,10 @@
+voices: Narrator=GBM2
+Narrator: If you're thinking about working towards the Duke of Edinburgh's Bronze Award, here's how the whole process works from start to finish.
+Narrator: The very first step is to find a centre running the scheme, usually that's your school or college, though plenty of people join through a local youth club instead.
+Narrator: Once you've found a centre, you pay a small fee to enrol on the programme, and in return you receive a welcome pack, which explains everything about the four sections you'll be working through.
+Narrator: After that, you sit down and plan exactly what you're going to do for each section of the award.
+Narrator: Before you can begin any activity, though, your plan needs to be approved by your Duke of Edinburgh coordinator, who checks it meets all the requirements.
+Narrator: Only then do you actually start doing the activities themselves, over the weeks and months that follow.
+Narrator: As you complete each one, your assessor signs it off in your record book, to confirm it's genuinely been done.
+Narrator: Once every section is signed off, the assessor sends your full results on to the operating authority for final confirmation.
+Narrator: And finally, assuming everything checks out, you receive your certificate, along with your badge, to show you've completed the award.

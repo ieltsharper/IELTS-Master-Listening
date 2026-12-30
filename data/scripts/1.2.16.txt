@@ -1,0 +1,31 @@
+voices: Customer=GBF1, Assistant=GBM1
+Customer: Number 1. How much does this cost, please?
+Assistant: Twenty-five pounds.
+[pause 4]
+Customer: Number 2. What's the price of that book, please?
+Assistant: Eighteen pounds fifty.
+[pause 4]
+Customer: Number 3. How much are those shoes, please?
+Assistant: Thirty pounds.
+[pause 4]
+Customer: Number 4. How much is that, please?
+Assistant: Forty pounds.
+[pause 4]
+Customer: Number 5. How much is the bill, please?
+Assistant: Ninety pounds fifty altogether.
+[pause 4]
+Customer: Number 6. Can you tell me how much is left in my bank account, please?
+Assistant: You have exactly three hundred and thirty-five pounds left.
+[pause 4]
+Customer: Number 7. How much will it cost to send this letter to France?
+Assistant: That will be fifty pence.
+[pause 4]
+Customer: Number 8. What's the price of that bike over there?
+Assistant: The bike is one hundred and twenty-five pounds.
+[pause 4]
+Customer: Number 9. How much is the return ticket to Edinburgh?
+Assistant: Seventeen pounds forty.
+[pause 4]
+Customer: Number 10. How much does this cost, please?
+Assistant: Just sixty pence.
+[pause 4]

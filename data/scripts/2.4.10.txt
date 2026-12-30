@@ -1,0 +1,9 @@
+voices: Lecturer=GBF1
+Lecturer: Let's start right at the beginning, with two of the most advanced early civilisations of South and Central America, the Olmecs, found to the west of Mexico, and the Chavin people, whose settlements lay along the coast of northern Peru.
+Lecturer: Both peoples had originally been nomadic, but over time they settled permanently and came to depend on farming and fishing for their livelihood.
+Lecturer: What's remarkable is that archaeological finds have shown these societies weren't just literate, they also took part in religious worship on quite an organised scale.
+Lecturer: Now compare that with the Aztec civilisation, which came along much later and actually only lasted around four hundred years before it collapsed early in the 16th century.
+Lecturer: Despite that short span, the Aztecs grew enormously in both power and wealth, eventually ruling over some ten million people at their height.
+Lecturer: Part of how they achieved that was through extensive trade in goods, combined with the taxes they collected from the smaller tribes they had conquered.
+Lecturer: There's also strong evidence that their religion involved human sacrifice to their Sun god, which sits oddly alongside the fact that their society also produced highly skilled musicians, engineers, poets, and sculptors.
+Lecturer: It's this combination of brutality and real cultural achievement that makes the Aztec period so endlessly fascinating to study.

@@ -1,0 +1,24 @@
+voices: Teacher1=GBF1, Teacher2=GBM1
+Teacher1: Let's go through the French students before the parents' evening. Starting with Brian Jones, in 2b.
+Teacher2: Oh, he's in my top ten percent - his reading and listening are superb.
+Teacher1: Any concerns?
+Teacher2: Just that he struggles with paying attention - his mind wanders during role-plays.
+[pause 3]
+Teacher1: Next is the girl in 4c - Robinson, is it?
+Teacher2: Yes, Lydia Robinson - L, Y, D, I, A - not to be confused with Robert's sister.
+Teacher1: What's she like?
+Teacher2: Very bookish - her spelling and grammar are excellent.
+[pause 3]
+Teacher1: Any weaknesses?
+Teacher2: Her listening comprehension lets her down - she doesn't follow spoken French well at all.
+[pause 3]
+Teacher1: Now, Jemima Wragg - which class is she in?
+Teacher2: She's in 5e. Doing very well in written work - probably the best vocabulary in the class.
+Teacher1: And her weak point?
+Teacher2: Her pronunciation is honestly awful when she speaks - might be worth a private tutor.
+[pause 3]
+Teacher1: Last one, John Sunn.
+Teacher2: He's just moved into 6a. Perfect attendance, and his effort is exemplary.
+Teacher1: So what's holding him back?
+Teacher2: His basic grammar - it's so poor that his written work is barely comprehensible.
+[pause 4]

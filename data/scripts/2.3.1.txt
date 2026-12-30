@@ -1,0 +1,8 @@
+voices: Rich=USM1, Maria=NZF
+Rich: Hi, I don't think we've met yet, I'm Rich — I only flew in last week from the USA, so I'm still finding my way around campus.
+Maria: Welcome! I'm Maria. Everyone assumes Australia the second they hear my accent, but I'm actually from New Zealand, a bit further south.
+Rich: Ha, easy mistake to make. So, what brought you here, what are you studying?
+Maria: Chemistry — I'm hoping to specialise in something lab-based later on. What about you, what's your subject?
+Rich: Social Science for me, it's mostly lectures and seminars rather than lab work, which honestly suits me better.
+Maria: Sounds like we'll barely cross paths then, between my lab block and your lecture halls.
+Rich: Maybe at the library, at least — or the coffee queue before nine am classes.

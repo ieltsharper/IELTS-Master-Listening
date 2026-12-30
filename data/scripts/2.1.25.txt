@@ -1,0 +1,8 @@
+voices: Lecturer=GBM1
+Lecturer: Let's begin today's module by looking at family life around the world. In North American and European families, we tend to see nuclear units as the norm, largely a result of social affluence.
+Lecturer: With that affluence, young people gain more freedom and independence earlier in life, though it does come at a cost, often a breakdown of the wider family unit.
+Lecturer: But this isn't universal. In countries that are economically unstable, families tend to remain together for much longer.
+Lecturer: Take Britain during the Second World War, for example, hardship actually brought people closer. When everybody pulls together like that, we call it community spirit, or in a single word, solidarity.
+Lecturer: You see something similar in the slums of Mumbai, where conditions are substandard and sanitation is poor, yet community bonds remain remarkably strong.
+Lecturer: In many parts of the Middle East, meanwhile, religion determines the social guidelines people live by.
+Lecturer: This creates a hierarchical system, where elders hold great influence, not just politically, but across the social and family environments too.

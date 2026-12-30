@@ -1,0 +1,12 @@
+voices: Student=GBF1, Officer=GBM1
+Student: Hello. I need to get to Hackney from here. What are my options?
+Officer: Well, there are several. Do you have a map? Right, we're here, in the information office on the High Street. The cheapest way is the bus. When you leave this office, turn left. The bus stop is right next to us, on the corner of the High Street and Sweet Street. You'll see the bank opposite, on the other side of Sweet Street. But the bus goes all round the houses, so it takes ages.
+Student: Hmm. What about the train?
+Officer: The train's faster. Walk down the High Street towards the city and go past the bank. The train station's on your left, just before you get to the post office. Trains go to Hackney Wick, but you may need a bus from there.
+Student: And is there a tube line?
+Officer: Yes, that's probably your best choice. Go along the High Street again, as far as the post office. The tube entrance is opposite the post office, across the High Street, on the corner of Heart Lane. You can't miss the big signs. But buy a travel card before you go.
+Student: Where can I get one of those?
+Officer: At the transport ticket office. Go out onto the High Street and turn into South Street. Walk up a little way and it's on your right, opposite the cinema.
+Student: OK. And if I'm really late, could I take a taxi?
+Officer: You could, but it'll be expensive. The taxi rank is just outside this office. You only have to cross the High Street, and it's straight in front of you.
+Student: Great. Thanks for all your help.

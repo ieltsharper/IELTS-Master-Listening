@@ -1,0 +1,4 @@
+voices: Advisor=GBF1
+Advisor: Before we finish today, let me say a word about my own trip to India last year, since so many of you are planning something similar. People kept warning me it would feel dangerous, but honestly, once I was there, I never felt unsafe at any point, everything felt calm and manageable.
+Advisor: A lot of that came down to travelling with an organised tour rather than wandering off alone. It wasn't really about having more fun, or about saving money on cash and cards, it was simply far less risky, we always knew where we were going and who we were with.
+Advisor: Our guide gave us one piece of advice that stuck with me. He didn't tell us to avoid speaking English, and he certainly wasn't against us being friendly, that was never the issue. What he was firm about was this: never wander off with people you've only just met, however pleasant they seem, because you can't be sure who they really are.

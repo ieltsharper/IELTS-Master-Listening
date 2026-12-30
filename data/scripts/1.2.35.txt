@@ -1,0 +1,19 @@
+voices: A=GBF1, Grey=GBM1
+A: Oxford University, good afternoon.
+Grey: Hello, could I speak to Professor White, please?
+A: I'm afraid he's in a meeting right now. Can I take a message?
+Grey: Yes, please, if you wouldn't mind.
+[pause 3]
+A: Go ahead.
+Grey: Could you let him know the meeting on Friday has been cancelled?
+[pause 3]
+A: The Friday meeting is cancelled, understood. Shall I ask him to call you back?
+Grey: Yes, if he could ring me this afternoon, that would be perfect - it's quite important.
+[pause 3]
+A: This afternoon, noted. And who's calling, please?
+Grey: It's Kim Grey, from London Technical College.
+[pause 3]
+A: Kim Grey, got it. And a number where he can reach you?
+Grey: It's 5, 4, 5, 3, 2, 5, 0.
+[pause 4]
+A: Thank you, Mr Grey, I'll pass that on the moment he's free.

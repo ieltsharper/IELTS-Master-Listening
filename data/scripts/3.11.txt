@@ -1,0 +1,9 @@
+voices: Kalep=GBM1, Mr Snow=GBM2
+Kalep: Mr Snow, when's our first match of the season then?
+Mr Snow: It's this Sunday - people usually start turning up around quarter to two for a warm-up, but kick-off itself is Sunday, 2 pm sharp, not a minute later.
+Kalep: Good, I'll make sure I'm there nice and early. How many members do we actually have in the club these days, roughly?
+Mr Snow: We're at 49 altogether on the books, though honestly we're lucky to even get a full team out onto the pitch this winter, with everyone's work schedules.
+Kalep: Who are we up against this time?
+Mr Snow: The Army - they usually put on a pretty decent, competitive game, so it won't be easy.
+Kalep: And is Brian around to help out as usual?
+Mr Snow: Yes, Brian will be our referee again like always, he's thoroughly reliable and keeps everything nicely under control out there.

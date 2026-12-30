@@ -1,0 +1,5 @@
+voices: Barbara=GBF1, Meena=GBF2, Chen=GBM1
+Barbara: It always surprises people, but over here in the UK we don't really do a big midday meal. I'll usually just grab a sandwich at my desk, and save things like chicken and potatoes for the evening instead.
+Meena: It's the opposite for us in India. Breakfast is light, more like cereal, toast and eggs, but lunch is the meal that matters - rice with a good helping of vegetables.
+Chen: And in China lunch is a proper hot meal too, not something cold. Most days it's a bowl of noodle soup, followed by whatever the main course happens to be that day.
+Barbara: So between the three of us, mine's definitely the smallest lunch - just that sandwich - while you two actually sit down to something cooked.

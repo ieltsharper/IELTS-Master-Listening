@@ -1,0 +1,9 @@
+voices: RP=GBM1, Anne=GBF1
+RP: In the studio today we have theatre director Anne French, speaking to us from Southendean Theatre, her local theatre. Anne, welcome, you must be very busy right now.
+Anne: I am, very much so. At the end of May we're taking the musical on a trans-Atlantic tour, my first time directing in the US, so there's a lot to organise.
+RP: Exciting times. How long ago did it all start for you here?
+Anne: It all started twelve years ago, when I directed my very first show, right here on this stage.
+RP: Do you remember that first production?
+Anne: Oh, very well. It was a Christmas panto, and honestly, it wasn't that good, but the audience were wonderfully supportive, I felt completely welcomed despite the rough edges.
+RP: And now look at you, heading off across the Atlantic.
+Anne: It's been quite a journey.

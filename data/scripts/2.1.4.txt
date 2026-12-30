@@ -1,0 +1,26 @@
+voices: Alistair=GBM1, Assistant=GBF1
+Assistant: Census helpline, good morning. Could I take your name first?
+Alistair: Yes, it's Alistair Norseman.
+Assistant: And your own address, Mr Norseman?
+Alistair: Number one three nine, Stambourne Way, Stoke Gifford, Bristol.
+Assistant: Could you spell Stambourne for me?
+Alistair: S, T, A, M, B, O, U, R, N, E.
+Assistant: Thank you. And the postcode there?
+Alistair: That's B, S, 1, 5, 3, F, D.
+Assistant: Now, you mentioned you're also reporting for some friends who stayed with you on census night?
+Alistair: That's right, three of them. The first is at fifty-six Cuckmere Close, in Brayfield, Leicester.
+Assistant: Could you spell Cuckmere?
+Alistair: C, U, C, K, M, E, R, E.
+Assistant: And the postcode for that address?
+Alistair: It's L, E, 2, 1, J, A.
+Assistant: And the second friend?
+Alistair: Her name's Lesley Smith. Lesley is spelled L, E, S, L, E, Y. She's at one hundred and seven High Street, in Bexstone, Trowbridge.
+Assistant: Could you spell Bexstone?
+Alistair: B, E, X, S, T, O, N, E.
+Assistant: And the postcode?
+Alistair: T, R, 3, 6, E, P.
+Assistant: And the last friend, is there an address for them too?
+Alistair: No, his details are being sent separately, but his first name is Yong Heon, he's originally from Korea, surname Park.
+Assistant: Could you spell his first name?
+Alistair: Yes, Y, O, N, G, H, E, O, N.
+Assistant: Thank you, that's everything recorded now.

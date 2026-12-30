@@ -1,0 +1,7 @@
+voices: Spokesperson=GBM1
+Spokesperson: Let me run through what's changing at some of our town facilities this year.
+Spokesperson: First, the railway station car park. We did consider reducing it, since it's rarely full, but in fact a neighbouring plot of land has been bought up, so it's actually being expanded with dozens of extra spaces.
+Spokesperson: The Grand cinema closes at the end of this year, but don't worry, it isn't shutting for good - it's simply reopening on a different site across town with three new screens.
+Spokesperson: The indoor market will stay exactly where it is, so there's no question of it moving. It will, however, close for six weeks while it's refurbished and made safe.
+Spokesperson: Good news for the library too - rather than any cut in hours, funding has come through to keep it open later into the evening on two nights a week.
+Spokesperson: And finally the nature reserve. Access won't be restricted at all, but the council is stepping back from running it, handing control over to a national conservation body instead.

@@ -1,0 +1,11 @@
+@@ 1-6
+> You will hear a talk about hotels. Based on the information you hear, match the hotels from the box, A-C, with the descriptions, 1-6. You may use some of the letters more than once. The recording is played once only.
+1. Close to airport
+2. Close to city centre
+3. En suite bathroom
+4. Satellite TV
+5. Internet in room
+6. Credit cards accepted
+A Swan Hotel
+B Sunrise Hotel
+C Backpacker Hotel

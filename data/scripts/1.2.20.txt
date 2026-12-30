@@ -1,0 +1,18 @@
+voices: Narrator=GBF1
+Narrator: Here are this year's circulation figures for the national papers, covering February to July nineteen ninety-four.
+Narrator: We'll start with the broadsheets. The Observer sold 495,483 copies on average.
+[pause 2]
+Narrator: Just below it, The Independent averaged 275,447 copies over the same period.
+[pause 2]
+Narrator: The Guardian did rather better, reaching 400,856.
+[pause 2]
+Narrator: And the Financial Times, read mainly by business people, averaged 296,634.
+[pause 2]
+Narrator: Now to the Sunday papers. The Sunday Express sold 1,544,404 copies.
+[pause 2]
+Narrator: Its daily sister paper, the Daily Express, averaged 1,358,246, a little lower.
+[pause 2]
+Narrator: The best-selling tabloid by far was The Sun, with an enormous 4,101,988 copies.
+[pause 2]
+Narrator: And finally, the Daily Mirror, its closest rival, averaged 2,496,076 over the six months.
+[pause 4]

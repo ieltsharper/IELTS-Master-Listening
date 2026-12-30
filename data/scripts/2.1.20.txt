@@ -1,0 +1,16 @@
+voices: Receptionist=GBF1, Duncan=GBM1
+Receptionist: Royal Mount Hotel, good afternoon.
+Duncan: Hi, I'd like to book a twin room, please.
+Receptionist: Certainly. Could I take your name?
+Duncan: Duncan Geoffrey.
+Receptionist: Could you spell your surname?
+Duncan: G, E, O, F, F, R, E, Y.
+Receptionist: And a contact number?
+Duncan: It's 5, 7, 6, 2, 2, 3, 8, 2, 1.
+Receptionist: When would you like to arrive?
+Duncan: The evening of the nineteenth of September, and I'll be leaving on the twenty-third.
+Receptionist: That's six nights in a twin room. Our normal rate is two hundred and thirty-five pounds for that stay, but there's a special season rate on at the moment, bringing it down to two hundred and ten.
+Duncan: That sounds great, I'll take that rate.
+Receptionist: And how will you be paying, cash, cheque, or card?
+Duncan: I'll pay in cash when I arrive.
+Receptionist: Perfect, all booked.

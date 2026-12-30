@@ -1,0 +1,32 @@
+voices: Narrator=GBF1
+Narrator: Let's practise some numbers. Write down each one as you hear it.
+Narrator: Number 1.
+Narrator: Eight.
+[pause 4]
+Narrator: Number 2.
+Narrator: Thirteen.
+[pause 4]
+Narrator: Number 3.
+Narrator: Fifty.
+[pause 4]
+Narrator: Number 4.
+Narrator: Twenty-four.
+[pause 4]
+Narrator: Number 5.
+Narrator: Forty-seven.
+[pause 4]
+Narrator: Number 6.
+Narrator: Eighty-six.
+[pause 4]
+Narrator: Number 7.
+Narrator: Nineteen.
+[pause 4]
+Narrator: Number 8.
+Narrator: Ninety-seven.
+[pause 4]
+Narrator: Number 9.
+Narrator: Seventeen.
+[pause 4]
+Narrator: Number 10.
+Narrator: Twenty-nine.
+[pause 4]

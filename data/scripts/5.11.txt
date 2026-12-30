@@ -1,0 +1,9 @@
+voices: Gary=GBM1, Judy=GBF1
+Gary: Have you looked properly at that reading list the department sent round?
+Judy: I have, it's actually fifteen pages long as an email, but once you go through it properly, it works out to around fifty-six separate book titles, not just the fifteen the page count might suggest.
+Gary: Fifty-six sounds like a lot to get through.
+Judy: It's spread across the whole year though, and we only really need a handful of them plus some optional extras, most of it's available online anyway.
+Gary: Speaking of deadlines, when do we have to put our names down for the Egypt trip?
+Judy: Not yet, that's next month. The trip itself is in April, ten days along the Nile looking at the tombs and pyramids, and we'll even get to help out on an actual dig, but the sign-up sheet doesn't go up until next month.
+Gary: And the Business Management project, what exactly do we need to produce for that?
+Judy: Quite a bit, actually, graphs and bar charts mostly, but the part that really matters is at the end: there's one big presentation as a whole team, and then straight after that, each person has to give their own individual presentation too, so really everyone ends up doing two.

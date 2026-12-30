@@ -1,0 +1,11 @@
+voices: Christine=GBF1, John=GBM1
+John: Shall we meet at the park again before the match, like we did last time, down by the lake?
+Christine: Not the lake, please - I waited there nearly forty minutes on my own last time and missed the kick-off completely.
+John: Fair enough. What about by the ice cream stall then, where the benches are?
+Christine: That's always swarming with kids running about, there's nowhere to actually sit and wait.
+John: True. How about between the lake and the football pitch, then? The boat hire station's there, and there's a bit of shelter.
+Christine: I'd rather not - the man who runs that place is always so bad-tempered, I try to avoid him.
+John: What about the rose garden, on the other side of the lake, just inside the north gate? That's nice and quiet.
+Christine: Not any more. They dug it up, and it's a children's playground now. You haven't been up that end for ages, have you?
+John: In that case, let's just meet at the south entrance. As you come in, there's a cafe on the right, and the coffee's excellent.
+Christine: Perfect, that suits me much better.

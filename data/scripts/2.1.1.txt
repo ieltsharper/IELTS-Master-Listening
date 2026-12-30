@@ -1,0 +1,16 @@
+voices: Clerk=GBF1, Martin=GBM1
+Clerk: Good afternoon, census office, how can I help you?
+Martin: Hello, I'd like to register a change of address, please.
+Clerk: Certainly. Could I take your name first?
+Martin: It's Martin, and my surname is Mac Addams.
+Clerk: Could you spell that surname for me?
+Martin: Of course. That's M, A, C, A, D, D, A, M, S.
+Clerk: Thank you. And what's the new address?
+Martin: Number two six three, Braithwaite Avenue, Newington, here in Edinburgh.
+Clerk: Could you spell the street name too?
+Martin: Certainly. B, R, A, I, T, H, W, A, I, T, E.
+Clerk: Lovely. Is this a permanent move, or just for a few months?
+Martin: No, it's permanent, I've signed a long lease, so I'll be here for good.
+Clerk: Good to know. Last thing, could I take the postcode there?
+Martin: Yes, it's E, H, 1, 0, 6, P, Z.
+Clerk: Perfect, that's everything updated for you.

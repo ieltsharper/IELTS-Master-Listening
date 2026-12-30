@@ -1,0 +1,11 @@
+voices: Officer=GBF1
+Officer: Welcome, everyone. I'm going to show you where the halls of residence are, so please look at the map on the wall. The main entrance to the university is at the top, on the left.
+Officer: Let's start with Brown Hall. As you come down from the main entrance, it's on the corner, just before you reach Campus Road. It's directly opposite the theatre, on the other side of the entrance road. It's near the station, so it can be a little noisy.
+[pause 2]
+Officer: Next, Blake Residence. This one is on the far side of Campus Road, and it directly faces the junction with the entrance road. So if you walk straight down from the main entrance, you'll see it right in front of you. Most of the people there are medical students, and they're out all day.
+[pause 2]
+Officer: If you want somewhere quieter, there's Queens Building. Go along Campus Road towards the big Circle, and turn left at the library, so that you're heading north. Queens Building is just past the library, on the same side of the road.
+[pause 2]
+Officer: Now, Parkway Flats. These are also near the library, but on the opposite corner, on the other side of Campus Road. They face the Circle, and they're on the way to the main buildings. The rooms go very quickly, so book early.
+[pause 2]
+Officer: And finally, there's Temple Rise. This one is on the Circle itself, right next to the sports centre. If you're standing in the Circle and looking at the sports centre, Temple Rise is the building just to the left of it. It's a bit further from the main buildings, but it's lovely if you like sport.

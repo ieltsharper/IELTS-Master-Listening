@@ -1,0 +1,6 @@
+voices: Lecturer=GBM1
+Lecturer: Continuing with cultural integration - what separates someone who settles in well from someone who doesn't really starts with personality.
+Lecturer: On the positive side that means trust and accepting differences, but on the negative side it's fear, and often simply being suspicious of people from the new culture.
+Lecturer: Alongside personality, there are external factors too - things like family relationships, the climate, language ability, and just as importantly, a person's own beliefs and values.
+Lecturer: All of that feeds into how someone copes, and the results split two ways. Cope well, and you watch people, listen, and ask questions, which leads to real understanding and eventually integration.
+Lecturer: Cope badly, though, and you criticise the new culture, stick with your own nationality, keep speaking your own language - and that path leads first to alienation, and then, usually, to isolation.

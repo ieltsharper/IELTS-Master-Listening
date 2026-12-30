@@ -1,0 +1,32 @@
+voices: Narrator=GBF1
+Narrator: Listen carefully and write the numbers you hear. Write them in figures, not words.
+Narrator: Number 1.
+Narrator: The sweater costs forty-six pounds.
+[pause 4]
+Narrator: Number 2.
+Narrator: Tom bought thirteen books yesterday.
+[pause 4]
+Narrator: Number 3.
+Narrator: Mary is twenty-six years old.
+[pause 4]
+Narrator: Number 4.
+Narrator: Janet was forty minutes late.
+[pause 4]
+Narrator: Number 5.
+Narrator: There are twenty-nine students in my class.
+[pause 4]
+Narrator: Number 6.
+Narrator: My grandfather has eighteen grandchildren.
+[pause 4]
+Narrator: Number 7.
+Narrator: Bill wears size forty-three.
+[pause 4]
+Narrator: Number 8.
+Narrator: The temperature was thirty-eight degrees Celsius yesterday.
+[pause 4]
+Narrator: Number 9.
+Narrator: The train arrived at twelve o'clock.
+[pause 4]
+Narrator: Number 10.
+Narrator: I got eighty-seven on my English test.
+[pause 4]

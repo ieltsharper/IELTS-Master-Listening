@@ -1,0 +1,7 @@
+@@ 1-4
+> Listen to the talk and write down the prices in the boxes provided.
+| Transport | Price |
+| Bus fare (minimum) | {1} |
+| Underground fare (minimum) | {2} |
+| Taxi fare (minimum) | {3} |
+| coach fare | {4} |

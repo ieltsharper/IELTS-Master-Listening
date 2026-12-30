@@ -1,0 +1,17 @@
+voices: Waiter=GBM1, Customer=GBF1
+Waiter: Welcome to the Super Spicy Indian Restaurant. Can I start you with some bread?
+Customer: What's a chapatti like?
+Waiter: Very simple - round and flat, baked in the oven rather than fried.
+Customer: And the naan bread?
+Waiter: Similar shape to the chapatti, but it's got a bit more kick - slightly spicy, with a nice char on it.
+Customer: What about poppadoms?
+Waiter: Those are fried in hot oil until they're thin and crispy - lovely with the pickles.
+Customer: For a main course, how spicy is the chicken korma?
+Waiter: Not spicy at all - it's a mild curry made with coconut, very creamy.
+Customer: And the rogan josh?
+Waiter: That's a proper lamb curry, quite rich, for people who like a bit more depth of flavour.
+Customer: I noticed you also do a Thai seafood curry - is that usual for an Indian place?
+Waiter: It's a bit unusual for us, yes - it's got potatoes in it along with the fish, which surprises people, but it works really well.
+Customer: Last thing - what's in the vegetable bhaji?
+Waiter: Mixed vegetables coated in flour and deep fried - nice and filling, and pretty spicy too.
+Customer: Great, I'll have the naan, a poppadom, and the korma please.

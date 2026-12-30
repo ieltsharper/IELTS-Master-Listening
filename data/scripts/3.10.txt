@@ -1,0 +1,5 @@
+voices: Organiser=GBF1
+Organiser: Right, listen up everyone, before we set off! Depending on traffic along the motorway, the drive should take about seven hours all together, so we're expecting to roll into Newcastle around 8 pm this evening.
+Organiser: Once we arrive, please head straight to the campsite reception - you'll be two to a tent, and I've already got the full list of who's sharing with who, so there's no need to argue about it.
+Organiser: Tomorrow morning, breakfast is at half seven sharp, and then we start work at 9 am, getting all the stalls and equipment sorted before anyone else arrives.
+Organiser: After that we'll have a couple of hours free before the festival itself officially begins at 1 pm, so there should be plenty of time to grab some food and catch a few bands first.

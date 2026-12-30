@@ -1,0 +1,14 @@
+voices: MrThorndyke=GBM1, Edith=GBF1
+MrThorndyke: Thorndyke's Builders, hello.
+Edith: Hi, a friend of mine recommended you, I was hoping to get a quote for some odd jobs.
+MrThorndyke: No problem at all. Could I take your name?
+Edith: It's Edith Pargetter. That's spelled P, A, R, G, E, T, T, E, R.
+MrThorndyke: Thanks, Edith. And your address?
+Edith: Flat four, East Park Flats.
+MrThorndyke: Is that near the shops on the high street?
+Edith: Not quite, we're actually just behind the library.
+MrThorndyke: Got it. What's the best time to catch you, in case I need to call ahead?
+Edith: During the morning, really, I'm out most afternoons and evenings.
+MrThorndyke: Understood. And parking can be tight round there, where should I leave the van?
+Edith: Just opposite the entrance, next to the postbox, there's usually space there.
+MrThorndyke: Perfect, I'll see you soon then.

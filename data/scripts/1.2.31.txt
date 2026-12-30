@@ -1,0 +1,22 @@
+voices: Narrator=GBM1
+Narrator: Today we're looking at some great names in British history, and the years that bookend their lives.
+Narrator: Henry the Eighth was born at Greenwich Palace in 1491.
+[pause 2]
+Narrator: and he died in 1547, after one of the most famous reigns in English history.
+[pause 2]
+Narrator: His daughter, Queen Elizabeth the First, was born at the very same palace in 1533.
+[pause 2]
+Narrator: She never married, and she died in 1603, ending the Tudor line.
+[pause 2]
+Narrator: The playwright William Shakespeare was born in Stratford in 1564.
+[pause 2]
+Narrator: and, remarkably, he both stopped writing and died in that same year, 1616.
+[pause 2]
+Narrator: Queen Victoria was born in London in 1819.
+[pause 2]
+Narrator: and she reigned for so long that she didn't die until 1901.
+[pause 2]
+Narrator: Finally, Sir Winston Churchill was born at Blenheim Palace in 1874.
+[pause 2]
+Narrator: and he passed away in 1965, having led Britain through its darkest hour.
+[pause 4]

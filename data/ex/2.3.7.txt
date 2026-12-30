@@ -1,0 +1,11 @@
+@@ 1-5
+> Write ONE WORD AND/OR A NUMBER for each answer.
+# GREEK ISLAND HOLIDAYS
+| Insurance Benefits | Maximum Amount |
+| Cancellation | £{1} |
+| Hospital | £600. Additional benefit allows a {2} to travel to resort |
+| {3} departure | Up to £1000. Depends on reason |
+| Personal belongings | Up to £3000; £500 for one {4} |
+| Name of Assistant Manager: Ben {5} | |
+| Direct phone line: 081260 543216 | |
+?? printed question number before "Ben ……" reads "10" in the source, but only 5 blanks appear in this exercise; questions are renumbered 1-5 in reading order as instructed.

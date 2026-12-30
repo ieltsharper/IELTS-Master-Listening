@@ -1,0 +1,4 @@
+voices: Narrator=GBF1
+Narrator: A new survey has looked at how young people spend their money, and some of the results are genuinely surprising. On average, young men spend twice as much as women do on cars and computers - gadgets and vehicles clearly remain their main priority when it comes to bigger purchases.
+Narrator: Women, meanwhile, spend far more than researchers expected in one particular area - beauty treatments actually come out on top of their spending, ahead of even clothes and shoes, which many assumed would top the list.
+Narrator: And when it comes to dining out, it's actually men who spend the most eating in restaurants, although interestingly, women do spend noticeably more than men overall on organic food each month, which researchers found hard to fully explain.

@@ -1,0 +1,19 @@
+@@ 1-5
+> Listen to a travel agent discussing a holiday booking with two lady customers, and then choose from the list of countries the ones which are mentioned in the dialogue, and then match them up with the reasons why the two customers didn't want to go there.
+> Example: Yugoslavia – H
+1. Greek islands
+2. Greek mainland
+3. Portugal
+4. Italy
+5. Spain
+A There are too many teenagers.
+B It would be too hot.
+C The beaches are dirty.
+D There is no flight from London.
+E There is only self-catering.
+F It's too expensive.
+G The dates don't suit them.
+H There are no nice beaches.
+I There aren't enough facilities.
+J There are only departures on Tuesdays.
+?? a stray line "Yugoslavia" is printed on its own, right after the exercise instructions and before item 1 ("Greek islands"); transcribed as printed, but it is not one of the numbered items and its purpose is unclear.

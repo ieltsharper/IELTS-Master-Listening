@@ -1,0 +1,31 @@
+voices: Susan=GBF1, Mike=GBM1, Ellen=GBF2
+Susan: Hi, I'm Susan Miller, a reporter doing a piece on people's daily routines. Would you mind telling me about your day?
+Mike: Not at all. I'm a bank manager, so I keep fairly regular hours.
+Susan: What time do you get up?
+Mike: I'm up at 7 a.m. sharp.
+[pause 2]
+Susan: And when do you usually get home?
+Mike: Around 6 p.m., once the branch has closed and the day's figures are done.
+[pause 2]
+Susan: What time do you go to bed?
+Mike: Usually around 11 p.m. - I like to unwind with a book first.
+[pause 2]
+Susan: Thanks, Mike. Ellen, what about you? What do you do?
+Ellen: I'm a flight attendant, so my schedule's far less predictable.
+Susan: What time do you get up?
+Ellen: At 5 a.m., since early flights start boarding at six.
+[pause 2]
+Susan: And home time?
+Ellen: With the long-haul routes, I'm often not home until 9 at night.
+[pause 2]
+Susan: Bed time?
+Ellen: Always around 10, I'm shattered by then.
+[pause 2]
+Susan: And I'm a newspaper reporter myself, so let me answer for Mike's sake too. I usually get up at 8 in the morning.
+[pause 2]
+Mike: And you get home around 8 in the evening, don't you, chasing stories all day?
+Susan: That's right, 8 in the evening.
+[pause 2]
+Ellen: But you never go to bed early, Susan!
+Susan: True - usually about 1 in the morning, once I've filed tomorrow's article.
+[pause 4]

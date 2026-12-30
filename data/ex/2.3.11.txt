@@ -1,0 +1,7 @@
+@@ 1-5
+> Listen and complete the following table. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.
+# Shimmers Dance Classes Timetable
+| Class | Instructor | Day | Time | Price |
+| Ballet | {1} | Tuesday | 6.30-8.00 | £{2} |
+| {3} | Janine | {4} | 7.00-8.00 | £7.50 |
+| Tap | Andrew | Saturday | 8.30-{5} | £11.00 |

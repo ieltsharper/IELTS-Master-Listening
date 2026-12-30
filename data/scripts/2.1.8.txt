@@ -1,0 +1,18 @@
+voices: Receptionist=GBF2, Sam=GBM1
+Receptionist: Taxi 4U, good morning, how can I help?
+Sam: Hi, I need to book a taxi to Heathrow, terminal five, for Wednesday the sixth of July.
+Receptionist: Certainly. What time does your flight leave?
+Sam: It's at twenty past seven in the morning, so quite early.
+Receptionist: In that case, with traffic, we'd want to pick you up at 3.30.
+Sam: That works, thanks.
+Receptionist: And the passenger name?
+Sam: Sam Williams.
+Receptionist: Where should the driver collect you from?
+Sam: Number sixty, Willowside Bank.
+Receptionist: And which town is that?
+Sam: Abingdon. That's A, B, I, N, G, D, O, N.
+Receptionist: And the postcode there?
+Sam: O, X, 1, 4, 3, H, B.
+Receptionist: Lastly, a mobile number in case the driver needs to reach you?
+Sam: It's 0, 7, 7, 8, 9, 6, 1, 2, 7, 4, 4.
+Receptionist: All booked, thank you, Mr Williams.

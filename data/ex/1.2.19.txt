@@ -1,0 +1,20 @@
+@@ 1-12
+> Listen to some conversations and fill in the missing information in the forms.
+
+## Conversation 1
+Type of room {1}
+Room No. {2}
+Floor {3}
+Cost {4}
+
+## Conversation 2
+Type of room {5}
+Room No. {6}
+Floor {7}
+Cost {8}
+
+## Conversation 3
+Type of room {9}
+Room No. {10}
+Floor {11}
+Cost {12}

@@ -1,0 +1,13 @@
+@@ 1-6
+> Complete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.
+# HOMESTAY APPLICATION
+Example Answer
+Surname: Yuichini
+First name: {1}
+Sex: female
+Nationality: {2}
+Passport number: {3}
+Age: 28 years
+Present address: Room {4}, Willow College
+Length of homestay: approx {5}
+Course enrolled in: {6}

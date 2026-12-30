@@ -1,0 +1,9 @@
+@@ 1-4
+> Write no more than FOUR words and/or a number for each answer.
+# Mars Database
+!img 2.4.11.png
+- dusty and inhospitable
+- {1} atmosphere
+- water erosion features - {2}
+- The first Mars expedition was {3} ago.
+- The Martian {4} have an adverse effect on the rovers' performance.

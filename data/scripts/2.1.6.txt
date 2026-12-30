@@ -1,0 +1,14 @@
+voices: Officer=AUF, Keiko=NZF
+Officer: Right, let's get your homestay form filled in. Your surname's already down as Yuichini. What's your first name?
+Keiko: Keiko. That's K, E, I, K, O.
+Officer: Thanks, Keiko. And your nationality?
+Keiko: I'm Japanese.
+Officer: Could I take your passport number?
+Keiko: Yes, it's J, O, 6, 3, 3, 7.
+Officer: Where are you staying at the moment, while we sort out your homestay placement?
+Keiko: I'm in room twenty-one C, at Willow College.
+Officer: And roughly how long are you hoping to stay with the host family?
+Keiko: About four months, I think, though it might change.
+Officer: That's fine, we'll note it as four months for now. Lastly, which course are you enrolled in?
+Keiko: Advanced English Studies. It runs for twenty weeks, and I really need help with my writing.
+Officer: Good to know, we'll try to match you with a host who can help with that.

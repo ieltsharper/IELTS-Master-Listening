@@ -1,0 +1,6 @@
+voices: Lecturer=GBF1
+Lecturer: Let's finish today's session with five resources for family history research. First, the Family Records Centre in central London - useful, but you'll need to pay an annual registration fee before you can search anything there.
+Lecturer: Second, the website Genes Reunited. It has excellent interactive search tools, but because so many businesses rely on it too, individual users also have to pay for access.
+Lecturer: Third, the National Census Association's statistical data. This is the most up to date source around, drawn straight from government census figures, and it's free for both companies and individual researchers.
+Lecturer: Fourth, the Journal of Historical Migration. Its articles on historical census records are open to the general public at no cost at all - you don't even need to register.
+Lecturer: And finally, the Journal of Social Demography, which you can only reach through a university's own online journal subscription, so it's really limited to students and researchers in higher education.

@@ -1,0 +1,11 @@
+@@ 1-5
+> Write ONE WORD AND/OR A NUMBER for each answer.
+# RESERVING A TABLE
+- Cheaper on weekdays because of: {1}
+- Menu includes: meat and {2} options
+- Tips included
+- Website address: www.oriental{3}
+- Date of the meal: {4}
+- Time: 8pm
+- Contact number: {5}
+?? "Website address" line prints the gap number (3) just before "www.oriental" with the blank's dots after it; transcribed so the blank follows "www.oriental" as the line is clearly meant to be completed

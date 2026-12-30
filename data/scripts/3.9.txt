@@ -1,0 +1,14 @@
+voices: Christian=GBM1, Brenda=GBF1
+Brenda: Morning Christian - you look rough, honestly. What time did you actually stop drinking last night?
+Christian: Not until 4 am, if I'm being completely honest. My head is absolutely killing me this morning.
+Brenda: No wonder you look like that. What was all that about anyway, something special?
+Christian: It was Jimmy's 30th birthday, so we couldn't exactly leave early, could we, not on a night like that.
+Brenda: Fair enough, I suppose that's a decent excuse. How are you coping today then?
+Christian: I've had nothing but coffee all morning, cup after cup, just trying to wake myself up enough to function.
+Brenda: Well, you'd better perk up fast - you're playing music at the Christmas party tonight, remember, there's no DJ at all without you there.
+Christian: Don't remind me, please. Anyway, are we still staying over at the Holeton Hotel for the trip, like we planned?
+Brenda: Yes, that's still booked - it's right next to Green Park, actually really easy to find once you're over the bridge and past the roundabout.
+Christian: Good, one less thing to worry about. Shall we grab a quick drink before we head over there tonight?
+Brenda: Definitely, let's stop off at the Red Lion on the way, just for one or two.
+Christian: Perfect, sounds good to me. What time are we actually finishing work today, do you know?
+Brenda: Half four - 4:30 pm on the dot, then straight to the pub before the hotel.

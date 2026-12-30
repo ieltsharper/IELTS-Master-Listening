@@ -1,0 +1,15 @@
+voices: Guide=GBF1
+Guide: Good morning, everyone, and welcome to the zoo. You've come in from River Street, on the north side, and we're standing outside the gift shop. Before you set off, let me help you find your way around the map.
+Guide: First of all, if you haven't got your tickets yet, the ticket office is directly opposite this gift shop, on the other side of the entrance path. You can't buy tickets at the Fairfax Road entrance, I'm afraid. That one is only for people who have booked in advance.
+[pause 2]
+Guide: If you walk straight ahead over the river, you'll come to the African Village in the centre, where there are food stalls and a cafe. But most people like to start with the main road that goes all the way round, so let's turn left onto that, behind the gift shop, and go round clockwise.
+Guide: The first animals you come to, on your left, in the north-east corner, are the giraffes. That field used to belong to the zebras, but they've left us now. The giraffes are quite tame and will come right up to you, but please don't feed them.
+[pause 2]
+Guide: Keep following the road round, and on the east side of the zoo you'll see a bridge on your right. When you cross it, there's a picnic area on your right, between the bridge and the children's playground. It's a lovely shady place for lunch.
+[pause 2]
+Guide: On the left as you come off the same bridge, right by the water, is the crocodile pit. It only opened last August, and it's very popular at feeding time. A narrow path separates it from the Botanical Gardens, which are next door.
+[pause 2]
+Guide: Now, back on the main road, carry on round to the south side. Before you get to the Fairfax Road entrance, there's a wooded area on your left, in the south-east corner. That's where our monkeys live, mostly chimpanzees and orang-utans.
+[pause 2]
+Guide: Across from there, on the west side, you've got the deer and the rhinos, and inside the river, Dolphin World. And finally, just north of Dolphin World, on the other side of the path and across the water from the lions, is the small animals area. Children can pick up the rabbits there and stroke them. We're hoping to add some rides next year, but they aren't ready yet.
+Guide: Enjoy your visit!

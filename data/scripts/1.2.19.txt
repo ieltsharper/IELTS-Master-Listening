@@ -1,0 +1,16 @@
+voices: Visitor=GBF1, Receptionist=GBM1
+Visitor: Good evening. Have you got a room for tonight? Just for me.
+Receptionist: Yes, we have a single room free. That would be room three oh nine, on the third floor.
+Visitor: Lovely. And how much is that?
+Receptionist: Fourteen pounds fifty a night, including breakfast.
+[pause 4]
+Visitor: Good evening. This time there are two of us travelling together.
+Receptionist: In that case I can offer you a double room, number one three five, on the first floor.
+Visitor: That sounds fine. What's the rate?
+Receptionist: Twenty-five pounds a night, with English breakfast included.
+[pause 4]
+Visitor: Good evening. We're a party of three - do you have anything suitable?
+Receptionist: We do, a triple room, number two oh five, on the second floor.
+Visitor: Perfect. And the cost?
+Receptionist: Thirty pounds a night, and that includes a private bath.
+[pause 4]

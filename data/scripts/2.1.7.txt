@@ -1,0 +1,14 @@
+voices: Jamie=GBM1, Andrea=GBF1
+Jamie: World Tours, self-drive holidays, Jamie speaking.
+Andrea: Hi, I'd like some brochures sent out, please, my name's Andrea Brown.
+Jamie: No problem, Andrea. What's your address?
+Andrea: It's twenty-four Ardleigh Road.
+Jamie: Could you spell the road name for me?
+Andrea: A, R, D, L, E, I, G, H.
+Jamie: Thanks. And the postcode?
+Andrea: B, H, 5, 2, O, P.
+Jamie: And could I take a contact number, your mobile ideally?
+Andrea: Sure, it's 0, 7, 7, 8, 6, 6, 4, 3, 0, 9, 1.
+Jamie: Last thing, how did you hear about us, was it a friend's recommendation?
+Andrea: No, actually, I read about you in the newspaper.
+Jamie: Great, I'll get our brochure out to you today, it should arrive within the week.

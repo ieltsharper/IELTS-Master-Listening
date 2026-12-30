@@ -1,0 +1,20 @@
+@@ 1-6
+> Which feature is related to each of the following areas of the world represented in the playground?
+> Choose SIX answers from the box and write the correct letter, A-I, next to questions 1-6.
+## Features
+A ancient forts
+B waterways
+C ice and snow
+D jewels
+E local animals
+F mountains
+G music and film
+H space travel
+I volcanoes
+1. Asia
+2. Antarctica
+3. South America
+4. North America
+5. Europe
+6. Africa
+?? a stray lone letter "s" is printed below the list of items in the box, with no visible word it belongs to; transcribed as seen but meaning unclear.

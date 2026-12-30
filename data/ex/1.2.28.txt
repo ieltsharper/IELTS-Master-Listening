@@ -1,0 +1,12 @@
+@@ 1-9
+> Listen to the second part of the talk and write down the prices in the boxes provided.
+| Living | Price |
+| Rent for one room | {1} |
+| Rent for a one-bedroom flat | {2} |
+| A local telephone call | {3} |
+| Posting a letter | {4} |
+| A bottle of beer | {5} |
+| Use of a large washing machine | {6} |
+| Use of a small washing machine | {7} |
+| Use of a tumble drier | {8} |
+| Washing powder (a medium-sized packet) | {9} |

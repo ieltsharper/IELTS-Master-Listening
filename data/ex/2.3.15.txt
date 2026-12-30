@@ -1,0 +1,10 @@
+@@ 1-7
+> Listen to a conversation between a customer and a customer service clerk. Complete the form. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer. The recording is played once only.
+# INTERCITY FLOWERS ORDER FORM
+| Name | Brian {1} |
+| Customer number | {2} |
+| Address | {3} Road, Bragton |
+| Phone number | {4} |
+| E-mail address | {5} |
+| If nobody is at home, leave the flowers ... | {6} |
+| Price | £{7} |

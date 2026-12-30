@@ -1,0 +1,9 @@
+voices: Agent=GBM1, Nash=GBF1
+Agent: Besides the studio option, Rose Garden also has rooms by their large salt-water pool, just 300 metres from the beach and close to the shops, still £275.
+Nash: What about the one with the terrace you mentioned?
+Agent: That's actually the Sunshade Apartments, not Sunshine as I said earlier — same price, £275, with watersports available nearby.
+Nash: And the older-style place, with the paintings?
+Agent: That's The Grand. Every room has Greek paintings and its own balcony.
+Nash: Any sea view from there?
+Agent: Not quite — the balconies overlook forests rather than the water, though there's a supermarket and a disco close by. It comes in at £319 at this time of year.
+Nash: That's within budget, I think I'll go with The Grand.

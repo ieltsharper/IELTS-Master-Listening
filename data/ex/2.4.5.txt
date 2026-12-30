@@ -1,0 +1,10 @@
+@@ 1-5
+> You are going to hear a tutor and a student discussing the process of doing a research project on alternative energy. Listen and complete the flow chart below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.
+# Alternative energy research project: process
+!img 2.4.5.png
+- Focus the question on one particular area.
+- Make a reading list which is {1} and {2}.
+- Start reading as soon as possible.
+- Remember to {3} while reading.
+- Organise notes into some {4}.
+- Analyse notes and reading for {5} to question.

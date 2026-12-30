@@ -1,0 +1,14 @@
+voices: Marek=GBM1, Krista=GBF1
+Krista: Did you hear about Sam? He went off to America for a brand new job just last week, out of nowhere really.
+Marek: Really? I hadn't heard. What was he actually going to do out there?
+Krista: He was supposed to start as an office manager at his cousin's company, something he'd been really looking forward to.
+Marek: Sounds promising. So what happened, then? You said something went wrong.
+Krista: He flew into Chicago first, and at customs there they pulled him aside out of nowhere - apparently his fingerprint matched some suspected terrorist on their system.
+Marek: No way, that's terrifying. Did he at least have his visa ready to show them?
+Krista: Yes, and a letter of invitation too, all his paperwork was in order, but none of that seemed to help much at all.
+Marek: How long did they actually keep him there questioning him?
+Krista: Three hours in total - he said it was absolutely terrifying at the time, even though the officials were actually fairly polite about the whole thing.
+Marek: Did they at least treat him decently in the end?
+Krista: They did, actually - they even bought him a coffee before putting him straight back on a plane home, which seems a strange way to apologise.
+Marek: Unbelievable, honestly. Is he doing alright now, after all that?
+Krista: He's absolutely fine now - we're throwing him a Welcome Back party at the pub this coming Saturday, everyone's invited.

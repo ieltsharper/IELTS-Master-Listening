@@ -1,0 +1,18 @@
+@@ 1-16
+> (Time): Listen to the recording and write down the times.
+Excuse me. Can you tell me the time, please? Yes, it's {1}.
+Do you have the right time, please? I think it's {2}.
+Do you know what time the next train to Leeds is, please? Yes, it's {3}.
+When do the banks open, please? At {4}.
+What time does the film finish, please? {5}.
+When did they come? At {6}.
+What time do you finish your work today? {7}.
+Do you know when the play finishes? Yes, at exactly {8}.
+Excuse me, please. What time does the Glasgow train arrive? {9}.
+When is the next flight to Paris? {10}.
+What time does the Oxford train arrive? {11}.
+When does the Tokyo flight leave? {12}.
+What's the next train to Liverpool? {13}.
+What time does the London train arrive? {14}.
+When does your mother come? {15}.
+When does the teacher come? {16}.

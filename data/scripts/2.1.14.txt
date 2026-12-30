@@ -1,0 +1,15 @@
+voices: Margaret=GBF1, John=GBM1
+Margaret: Italianbreaks, this is Margaret, how can I help?
+John: Hi, I'd like to book a trip to Venice, please.
+Margaret: Lovely choice. Could I take your name?
+John: John Framlington. That's spelled F, R, A, M, L, I, N, G, T, O, N.
+Margaret: Thanks, John. And a mobile number, in case I need to reach you?
+John: Sure, it's 0, 7, 9, 8, 7, 4, 4, 1, 1, 9, 2.
+Margaret: And how many of you will be travelling?
+John: Just the two of us, two adults, my wife and I, it's our anniversary trip.
+Margaret: Lovely. And how many nights were you thinking?
+John: Five nights only, we can't get more time off work.
+Margaret: That's fine. Now, for the hotel, we could offer a five star option, but it is quite a bit pricier.
+John: That sounds a bit much for us.
+Margaret: In that case, I'd suggest a four star hotel instead, it's excellent value and still very central.
+John: Perfect, let's go with that one.

@@ -1,0 +1,10 @@
+@@ 1-4
+> Complete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.
+# Room Booking
+| Name: | Duncan {1} |
+| Telephone number: | 5762 23821 |
+| Date of arrival: | {2} |
+| Date of departure: | 23rd September |
+| Room type: | Twin room |
+| Cost: | £{3} |
+| Payment method: | {4} |

@@ -1,0 +1,18 @@
+@@ 1-3
+> Choose the correct answers.
+> Which 3 benefits of autonomous cars does he mention?
+A They are easier to park.
+B They are programmed for unexpected situations.
+C It is far safer than if a person drives.
+D There is no need for health and safety checks.
+E There are no fluctuations in their performance.
+F They feature a driver assistive system.
+@@ 4-6
+> Choose the correct answers.
+> What are the 3 problems mentioned?
+A Most deaths of young people are caused on the roads.
+B There were 2,222 fatalities on the roads.
+C Fewer people were injured on British roads in 2010 than in previous years.
+D The impact of casualties on the National Health System.
+E The rise of car insurance premiums.
+F The occurrence of mechanical failure.

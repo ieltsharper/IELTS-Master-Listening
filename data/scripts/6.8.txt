@@ -1,0 +1,5 @@
+voices: Narrator=GBF1
+Narrator: Let me show you around before you choose where to stay this week.
+Narrator: Closest to the riverbank, that upper row of buildings you can see are the cabins - popular because of the lovely view over the water.
+Narrator: Further back, nearer the washroom block on higher ground, you'll find rows of tents instead, for anyone who'd rather camp properly under canvas.
+Narrator: And right in the middle of the site, in that five-sided building, is the cooking area - that's really the heart of the camp, with every pot, pan and utensil you could need already provided.

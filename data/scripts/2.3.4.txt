@@ -1,0 +1,10 @@
+voices: Receptionist=GBF1, Patient=GBM1
+Receptionist: We've got a few health talks coming up, if you're interested.
+Patient: Go on.
+Receptionist: First, giving up smoking, the 25th of February at 7pm in room 4 — it covers general health risks, plus specific points for anyone with asthma or heart problems.
+Patient: Useful, I might go to that one. What else?
+Receptionist: Healthy eating, 1st March at 5pm, though that one's actually held at the primary school on Shore Lane rather than here, since it's aimed at families.
+Patient: Good to know, I'd have turned up at the wrong building.
+Receptionist: And finally, avoiding injuries during exercise, 9th March at 4.30, back here in room 6.
+Patient: Is that one just for athletes?
+Receptionist: Not at all, it's suitable for all ages, whatever your fitness level.

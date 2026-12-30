@@ -1,0 +1,15 @@
+voices: TOA=GBF1, James=GBM1
+TOA: Tourist Office, how can I help?
+James: Hi, I'd like to book the city bus tour for myself and my wife, Susan Field.
+TOA: No problem. And your name?
+James: James Carter.
+TOA: Could you spell your surname?
+James: C, A, R, T, E, R.
+TOA: Thanks. A contact number for you?
+James: It's 0, 7, 7, 9, 8, 8, 6, 3, 6, 1, 9, 7.
+TOA: And which hotel are you staying at?
+James: We're at... sorry, actually, we're at the Riverside Hotel, not the Crest, I keep mixing them up since we only just checked in.
+TOA: No problem, Riverside Hotel it is. Now, we run the tour at four in the afternoon, or two o'clock, whichever suits you better.
+James: Two o'clock would be much better for us, we've got dinner plans in the evening.
+TOA: Lovely, two o'clock on the fourteenth of August then.
+James: Perfect, thank you.

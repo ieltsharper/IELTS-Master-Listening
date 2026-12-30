@@ -1,0 +1,13 @@
+voices: Martin=GBM1, Sue=GBF1
+Sue: Hello, Burnham Tourist Information? I'm trying to find out what free events are happening on the twenty-ninth of June.
+Martin: You've called at a good time, there's quite a lot on. First, there's the Family Welcome event over at the art gallery. The gallery itself opens at ten, but the Family Welcome part doesn't actually begin until half past ten, and it runs through to two in the afternoon.
+Sue: What happens there?
+Martin: Several times a day they show a short film for children about how things are made by hand. Right now it's about how ceramics are made, that's proving really popular, so they're keeping it running for now, though a film about sculpture is planned to take over at some point.
+Sue: Anything musical going on?
+Martin: Plenty, yes. There are free concerts spread through the day, a couple in the morning and a couple in the evening, but the busiest slot, when most of them happen, is around lunchtime.
+Sue: I heard about a Latin American one.
+Martin: That's repeated a few times, actually. There's an early performance at the library, but the four o'clock one moves over to the City Museum, and then a longer evening version plays at the theatre.
+Sue: And the boat race I saw advertised?
+Martin: That starts up at Offord Marina, just north of town, and finishes down at Summer Point. If you want the best view, head to Charlesworth Bridge, though it does get packed.
+Sue: Are any of the local teams any good?
+Martin: Actually, yes, one of our clubs won the West of England regional title earlier this year, their first win ever, so they'll be flying the flag for the region at the nationals next year.

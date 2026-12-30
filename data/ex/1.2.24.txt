@@ -1,0 +1,9 @@
+@@ 1-10
+> You will hear about passenger traffic at Britain's main airports in 1990 and 1993. Listen to the recording and write down the figures in the correct columns.
+| Name of Airport | 1990 (in millions) | 1993 (in millions) |
+| Manchester | 10.1 | 13.1 |
+| Glasgow | {1} | {2} |
+| Birmingham | {3} | {4} |
+| Edinburgh | {5} | {6} |
+| Newcastle | {7} | {8} |
+| Bristol | {9} | {10} |

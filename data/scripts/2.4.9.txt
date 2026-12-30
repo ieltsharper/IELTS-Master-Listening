@@ -1,0 +1,8 @@
+voices: Simon=GBM1
+Simon: Welcome aboard everyone, I'm Simon from City Tours, and our next stop is the Granfield Art Gallery, just up ahead.
+Simon: As you'll see when we arrive, the building itself is a genuinely striking example of modern twenty-first century architecture, designed by the architect George Lloyd.
+Simon: It actually sits in about five acres of its own parkland, roughly two miles away from the centre of the city, so it's a lovely spot for a walk afterwards too.
+Simon: Inside, the huge windows let in a tremendous amount of natural light, which really shows off the paintings well.
+Simon: You'll recognise plenty of names on display, since the gallery exhibits both local and international artists side by side.
+Simon: One painting you absolutely must see is called Lady in the Rain, painted by a celebrated nineteenth century Scottish artist, it's one of the gallery's real treasures.
+Simon: And if you wander further round, you'll also find a whole room devoted to modernism and abstract art, alongside the more traditional portraits and landscapes.

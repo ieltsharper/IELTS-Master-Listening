@@ -1,0 +1,6 @@
+voices: Narrator=GBF1
+Narrator: Welcome to Pinewood Holiday Park. Before you settle in, here's what you'll find around the site and in your tent.
+Narrator: We don't leave a barbecue in every pitch, since not everyone wants one, so just come to reception and ask, and we'll bring one over free of charge.
+Narrator: Toys, on the other hand, are already waiting for you - every single tent comes with its own box of games and toys for the children, so there's no need to request those.
+Narrator: Cool boxes work the same way as the barbecues: rather than stocking every tent, we keep a supply at reception, so simply ask and one will be delivered to you.
+Narrator: Finally, mops and buckets aren't handed out individually at all - you'll find them kept together in the central washing areas dotted around the park, ready whenever you need a quick clean-up.

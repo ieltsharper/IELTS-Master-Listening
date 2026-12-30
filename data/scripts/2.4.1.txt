@@ -1,0 +1,15 @@
+voices: Tom=GBM1, Ellen=GBF2
+Tom: Ellen, you look terrible today. Are you feeling all right?
+Ellen: Not really, Tom. I think I've caught a really bad cold.
+Tom: Oh no, how are you feeling exactly, just tired, or worse?
+Ellen: My nose is completely stuffed up, I can hardly breathe through it, and on top of that I've got a sore throat.
+Tom: That sounds miserable. You know, my mother always tells me to take vitamin C the moment she feels anything coming on. She swears it shortens a cold.
+Ellen: I haven't had any in days, actually. I'll pick some up from the pharmacy on my way home.
+Tom: Good idea. And make sure you drink plenty of liquids too, water, tea, juice, anything really, it stops you getting dehydrated and helps loosen things up.
+Ellen: I've barely had anything today, so that's useful advice.
+Tom: Honestly, with symptoms like that, I think you should pop in and see a doctor first, just to rule out anything serious, and then go straight back home afterwards and get some proper rest.
+Ellen: You're right, I'll book an appointment this afternoon.
+Tom: And one more thing, whenever I've got a cold, I cook up a big pot of chicken soup with plenty of garlic thrown in. It sounds strange, but it really clears the chest.
+Ellen: My grandmother used to make that for me when I was small.
+Tom: Then you already know it works. Just have a cup of it, nice and hot, every half an hour, and you'll notice the difference by tomorrow.
+Ellen: Thanks, Tom. I think I'll go home right now and start on all of that.

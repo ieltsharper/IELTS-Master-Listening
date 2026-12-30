@@ -1,0 +1,13 @@
+@@ 1-5
+> You are going to hear a talk about completing the Duke of Edinburgh's Award. Listen and complete the flow chart below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.
+# Getting the Bronze Award
+!img 2.4.8.png
+- FIND A CENTRE: Usually a school, college or {1}
+- PAY A FEE: To enrol on a programme
+- RECEIVE A {2}
+- PLAN WHAT TO DO FOR EACH SECTION
+- OBTAIN PLAN APPROVAL: From Duke of Edinburgh {3}
+- DO ACTIVITIES
+- ASSESSOR TO SIGN OFF ACTIVITIES IN THE {4}
+- ASSESSOR SENDS RESULTS TO OPERATING AUTHORITY
+- RECEIVE CERTIFICATE AND {5}

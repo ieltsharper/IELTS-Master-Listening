@@ -1,0 +1,16 @@
+voices: Jake=GBM1, Linda=GBF1, Joseph=GBM2, Secretary=GBF2
+Jake: Linda, come and meet Marti. Marti, this is Linda.
+Linda: Nice to meet you. My last name's Mandel, by the way - that's M, A, N, D, E, L.
+Jake: And where are you from, Linda?
+Linda: I'm from Brazil originally.
+Jake: What are you studying here?
+Linda: Business. I'm in my second year.
+[pause 4]
+Joseph: Hi, I'm Joseph. My last name's spelled B, L, O, C, K.
+Joseph: I'm from Finland, actually, though I've lived here for years.
+Joseph: And I'm doing an engineering degree at the college.
+[pause 4]
+Secretary: Right, let me just check your form. Your first name is spelled E, L, E, N, A - so that's Elena?
+Secretary: And your country is Mexico, is that correct?
+Secretary: And your subject is English. Lovely, that's everything I need, Ms Maclain.
+[pause 4]

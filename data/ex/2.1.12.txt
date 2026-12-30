@@ -1,0 +1,12 @@
+@@ 1-4
+> Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.
+# Early Learning Childcare Centre Enrolment Form
+Example
+Parent or guardian: Carol Smith
+## Personal Details
+Child's name: Kate
+Age: {1}
+Address: {2} Road, Woodside, 4032
+Phone: {3}
+## Childcare Information
+Days enrolled for: Monday and {4}

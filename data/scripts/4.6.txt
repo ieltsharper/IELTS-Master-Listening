@@ -1,0 +1,9 @@
+voices: Customer=GBF1, Agent=GBM1
+Customer: I'm torn between four hotels for our trip. Can you remind me what each one actually offers?
+Agent: Of course. Hotel Sunshine has a full gym and a health spa, right on the edge of a lake - that one's really built around fitness facilities.
+Customer: And the Highland Hotel? I thought that was more about the gym too.
+Agent: Not quite - it does have a small gym, but what it's really known for is the sailing and waterskiing courses the instructors run there every morning.
+Customer: What about Hotel Carminia?
+Agent: Carminia's brand new, and rather than sport it focuses on entertainment - there's a cinema and a whole multimedia centre for evenings in.
+Customer: And finally the Royal?
+Agent: The Royal's aimed at people travelling for work - conference rooms, a meeting suite, free computer access throughout. It isn't really set up for families at all.

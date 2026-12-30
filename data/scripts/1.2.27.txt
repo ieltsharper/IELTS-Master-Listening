@@ -1,0 +1,10 @@
+voices: Narrator=GBF1
+Narrator: Welcome to today's talk on the cost of living in London. Let's begin with getting around the city.
+Narrator: A bus journey will cost you at least 40p, even for the shortest trip.
+[pause 2]
+Narrator: The underground starts a little higher, with a minimum fare of 50p.
+[pause 2]
+Narrator: A taxi is far pricier - the minimum fare you'll pay, just to start the meter, is £2.
+[pause 2]
+Narrator: And if you're travelling out of the city, a coach fare begins at £1.20.
+[pause 4]

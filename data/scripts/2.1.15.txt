@@ -1,0 +1,20 @@
+voices: Woman=GBF2, Patrick=GBM1
+Woman: Motor insurance department, good morning.
+Patrick: Hi, my name's Patrick Jones, I'd like a quote for car insurance, please.
+Woman: Certainly, Mr Jones. What's your address?
+Patrick: Twenty-seven Bank Road, Greendale.
+Woman: And a contact number, a daytime one ideally?
+Patrick: 7, 3, 0, 4, 5, 3.
+Woman: And what's your occupation?
+Patrick: I'm a dentist.
+Woman: Thanks. Now, tell me about the car, what size is the engine?
+Patrick: Twelve hundred C Cs.
+Woman: And the make and model?
+Patrick: It's a Hewton Sable. Sable is spelled S, A, B, L, E.
+Woman: And what year was it made?
+Patrick: Nineteen ninety-seven.
+Woman: Were you insured with anyone else before us?
+Patrick: Yes, with Northern Star.
+Woman: And have you made any claims in the last five years?
+Patrick: Yes, one. Back in ninety-nine, my car was stolen.
+Woman: I'm sorry to hear that. That's everything I need for now.

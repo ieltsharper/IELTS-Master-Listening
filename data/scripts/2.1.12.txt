@@ -1,0 +1,12 @@
+voices: Receptionist=AUF, Carol=GBF2
+Receptionist: Early Learning Childcare Centre, good morning.
+Carol: Hi, I'd like to enrol my daughter Kate. She's just turning four next month, so I suppose we should put her age down as four.
+Receptionist: That's fine. And your address?
+Carol: Forty-six Wombat Road, Woodside. That's spelled W, O, M, B, A, T.
+Receptionist: Thanks. And a contact phone number?
+Carol: 3, 3, 4, 5, 9, 8, 6, 5.
+Receptionist: Which days were you hoping to enrol her for?
+Carol: I was hoping for Monday and Wednesday.
+Receptionist: Unfortunately Wednesday's completely full already. We do have space on Thursday, or Friday, if either suits.
+Carol: Friday won't work, she has swimming lessons then, so let's go with Thursday instead.
+Receptionist: Monday and Thursday it is, then.

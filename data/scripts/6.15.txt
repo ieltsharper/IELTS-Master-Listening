@@ -1,0 +1,13 @@
+voices: Guide=GBM1
+Guide: Hello, everyone, and welcome to the farm. Before you go off on your own, let me tell you where everything is. We're standing at the cross on your map, next to the New Barn, where you bought your tickets.
+Guide: First, look out for our scarecrow. He's taller than any of us, so you can see him from a long way off. He's in the corner of the car park, right beside the main path.
+[pause 2]
+Guide: If you have children with you, they'll love the maze. It's directly opposite the New Barn, on the other side of the side path. The hedges are too high for children to see over, but it's small, so nobody gets lost for long.
+[pause 2]
+Guide: When you're ready for a drink, visit the cafe. Walk up the main path towards the bridge over the fish pool, but don't cross it. Turn right just before the bridge, and you'll find the cafe at the first bend in the side path. The building was once the village school, and it's more than a hundred years old.
+[pause 2]
+Guide: We also have craft workshops, where you can try woodwork or make a basket. Those are in the Black Barn. To get there from here, take the side path to the right, past the New Barn. The Black Barn is just where the path bends for the first time.
+[pause 2]
+Guide: You can have a picnic in any of the open fields, but if it rains, use our covered picnic area. It's near the farmyard. Go up the main path and cross the bridge, and it's on your right as soon as you're over the fish pool.
+[pause 2]
+Guide: Finally, many visitors ask about Fiddy House. Cross the bridge, then take the footpath on the left, which goes across the field beside the farmyard. When you reach the road at the end, you'll see the house on the other side. It's a private home, so please don't try to go in, but it's a beautiful building to look at.

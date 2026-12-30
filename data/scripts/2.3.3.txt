@@ -1,0 +1,11 @@
+voices: Receptionist=GBF1, Resident=GBM1
+Receptionist: So, welcome to the area — are you looking to register with a doctor?
+Resident: Yes please, for the whole family actually.
+Receptionist: If you've got very young children, the Harvey Clinic's Doctor Green is especially good with babies, but I see yours are a bit older now.
+Resident: Right, my youngest just turned five, so maybe not that one.
+Receptionist: In that case, the Eshcol Health Practice might suit you better — that's E, S, H, C, O, L — Doctor Fuller there has space, and it only opened a year ago, so the building's very modern.
+Resident: Do they do evening slots? I work long days.
+Receptionist: They do offer evening appointments, yes, though they're closed Saturdays.
+Resident: That could work well, actually.
+Receptionist: Or there's the Shore Lane Health Centre — Doctor Gormley, that's G, O, R, M, L, E, Y, a newer doctor but the centre itself has a great reputation.
+Resident: I think I'll go with Shore Lane then, the reputation sells it for me.

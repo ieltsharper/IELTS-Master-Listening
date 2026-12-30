@@ -1,0 +1,31 @@
+voices: Secretary=GBF1, Richard=GBM1, Rita=GBF2, David=GBM2
+Secretary: Mr Watson's office, good morning.
+Richard: Hello, this is Richard Priest. I'd like to arrange a time to come in and see him.
+Secretary: Certainly, Mr Priest. What day would suit you best?
+Richard: Would Monday work?
+Secretary: Monday's fine. And what time shall I pencil you in for?
+Richard: Quarter past ten, if that's free.
+Secretary: Ten-fifteen it is. Could I take a number to reach you on, just in case?
+Richard: Yes, it's 4, 2, 1, 7, 8, 9, 6.
+[pause 3]
+Secretary: Thank you, Mr Priest, that's all booked in.
+Secretary: Dr Jenkinson's office, hello.
+Rita: Hi, my name's Rita Harper. I'm hoping to book a time to see the doctor.
+Secretary: Of course, Ms Harper. Which day were you thinking of?
+Rita: Could I come in on Friday?
+Secretary: Friday works well. What time suits you?
+Rita: Twenty to three, if possible.
+Secretary: That's fine, two-forty it is. And your phone number, for our records?
+Rita: It's 5, 6, 3, 2, 8, 6, 0.
+[pause 3]
+Secretary: Lovely, thank you, that's confirmed.
+Secretary: Professor Hansen's office, how can I help?
+David: Good morning, this is David Bell calling. I need to arrange an appointment with the professor.
+Secretary: Certainly, Mr Bell. What day did you have in mind?
+David: Tuesday, if he's free.
+Secretary: Tuesday's available. And the time?
+David: Half past three would suit me.
+Secretary: Three-thirty, noted. Lastly, could I take a contact number?
+David: Yes, it's 8, 5, 9, 7, 7, 8, 3.
+[pause 4]
+Secretary: Perfect, thank you, Mr Bell, you're all booked in.

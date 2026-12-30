@@ -1,0 +1,46 @@
+voices: Narrator=GBF1, Customer=GBF2, Clerk=GBM1
+Narrator: Write the numbers. See how fast you can work out the answers before I say them.
+Narrator: Number 1. Twenty-three plus forty-seven.
+[pause 2]
+Narrator: That's seventy.
+[pause 4]
+Narrator: Number 2. Sixty-two plus seventeen.
+[pause 2]
+Narrator: That's seventy-nine.
+[pause 4]
+Narrator: Number 3. Two hundred and eighty-one plus fifty-four.
+[pause 2]
+Narrator: That's three hundred and thirty-five.
+[pause 4]
+Narrator: Number 4. Five hundred and twelve plus thirty-three.
+[pause 2]
+Narrator: That's five hundred and forty-five.
+[pause 4]
+Narrator: Number 5. Twenty-four times five.
+[pause 2]
+Narrator: That's one hundred and twenty.
+[pause 4]
+Narrator: Number 6. Seventy times four.
+[pause 2]
+Narrator: That's two hundred and eighty.
+[pause 4]
+Narrator: Number 7. Twenty-eight divided by seven.
+[pause 2]
+Narrator: That's four.
+[pause 4]
+Narrator: Number 8. Fifty-four divided by six.
+[pause 2]
+Narrator: That's nine.
+[pause 4]
+Customer: I'll take four of those CDs at twenty pounds fifty each, please.
+Clerk: Four at twenty pounds fifty... that comes to eighty-two pounds altogether.
+[pause 4]
+Customer: I love this dress. I'll take ten, one for each of my nieces.
+Clerk: Ten dresses at fifteen pounds forty-nine each - that's one hundred and fifty-four pounds ninety.
+[pause 4]
+Customer: Can I get two ties, this shirt, and that cap?
+Clerk: Let me add those up... two ties, a shirt and a cap comes to ninety-seven pounds seventy-three.
+[pause 4]
+Clerk: And for Mr Smith, we have a sweater, a coat and two shirts.
+Clerk: That brings his total to three hundred and thirty-one pounds thirteen.
+[pause 4]

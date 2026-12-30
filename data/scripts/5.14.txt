@@ -1,0 +1,9 @@
+voices: Justin=GBM1, Frances=GBF1
+Justin: Frances, please tell me you've started the Professor Evans essay, the one on the future of education in the classroom. I've only even glanced at my two for Professor Jones so far.
+Frances: I have, actually, I've got a rough structure already. The first part just gives background, the history of education over the last century.
+Justin: What are you putting in that section?
+Frances: Mainly class sizes, how they've changed, plus the shifts in testing over the years. I did think about covering teacher training too, but it felt like it would drag me off topic, so I left it out completely.
+Justin: And what about the third part?
+Frances: That's about social trends and how they've affected students over the last twenty years, things like the rise in one-parent families, that's probably the clearest trend of the lot.
+Justin: You mentioned you're even thinking about closing schools down one day and doing everything from home instead.
+Frances: No, that's your idea, not mine! I don't agree with that at all. School isn't only about lessons, it matters just as much for teaching children how to get along with other people. I think a bit of online learning is fine if it's kept to a couple of days a week, but not as a full replacement.

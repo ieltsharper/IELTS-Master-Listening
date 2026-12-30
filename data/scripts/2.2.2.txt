@@ -1,0 +1,11 @@
+voices: Simon=GBM1, Student=GBF1
+Simon: City Tours, Simon speaking.
+Student: Hi, I wanted to ask about the trip to the Cranfield Art Gallery.
+Simon: Sure, that one still runs every fortnight, there's a revised schedule at the back of the brochure if you want exact dates.
+Student: Great. And how much does it cost for students?
+Simon: At the moment it's three pounds eighty, but that only lasts until the end of January, after that it goes up a bit.
+Student: Is that much cheaper than the normal price?
+Simon: Oh, yes, it's nowhere near as high as the full adult price, which is six pounds twenty, you just need to show your student card when you book.
+Student: Perfect. How do I actually book a place?
+Simon: You can either do it online through our website, or in person at the reception of the Students' Union Office.
+Student: Brilliant, thanks for your help.

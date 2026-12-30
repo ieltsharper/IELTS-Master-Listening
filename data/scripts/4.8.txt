@@ -1,0 +1,8 @@
+voices: Greg=GBM1
+Greg: Welcome to the museum. Let me tell you a little about some of our collections as we go round.
+Greg: This first room holds our twentieth and twenty-first century paintings. It isn't the largest collection we own, but it is, without question, the one that draws the biggest crowds of any gallery here.
+Greg: Through here are the nineteenth-century paintings. These weren't bought by the museum at all - a group of artists each donated one picture when we first opened our doors.
+Greg: The sculpture gallery is closed just now for refurbishment, so rather than being on display, a good number of the pieces have been moved temporarily to other rooms around the building.
+Greg: Our 'Around the World' exhibition is a temporary one, and you may recognise some of it - it's had a fair amount of coverage on television and in the papers recently.
+Greg: The coin collection is a favourite of mine, because so many of the coins were simply dug up by ordinary people in their own back gardens and handed in to us.
+Greg: And finally, the porcelain and glass. Every single piece in this room came from one source - they were all left to the museum by its founder when he died.

@@ -1,0 +1,8 @@
+voices: Officer=GBF1, Student=GBF2
+Officer: So, just a few quick questions before you head off to your homestay. First, are you vegetarian at all, or is there anything you really can't eat?
+Student: No, not really, though I don't eat a huge amount of meat if I can help it - I really love seafood though, that's probably my favourite thing to eat here.
+Officer: Good to know, I'll pass that on to your host family right away. And do you play any sport, or exercise much?
+Student: I used to be on the handball team back home, but I gave that up when I arrived here - now I just play tennis with a few friends at weekends, nothing too serious.
+Officer: Lovely, that's an easy one to arrange locally for you. Last couple of things - how do you usually like to get around, bus or something else?
+Student: I'll be living a few miles out from campus, and I've heard the buses are often late, so I'd much rather take the train, it's so much faster and more reliable.
+Officer: Noted. And your homestay address - I'll check our records on the computer now and have the full details ready for you this afternoon.

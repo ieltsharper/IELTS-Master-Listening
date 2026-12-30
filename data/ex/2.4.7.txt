@@ -1,0 +1,6 @@
+@@ 1-4
+> Listen and complete the summary.
+# Fire evacuation summary
+If the fire alarm is activated, all staff should exit the building using the main stairs unless it sounds at 11.00 a.m on a Tuesday, in which case it is {1}.
+Do not waste time by picking up any bags or {2}. Once outside the building, staff should follow the {3}, who will direct them to the waiting area at the back of the building.
+Each department has an appointed fire safety officer who is responsible for checking all their staff have left the office. This person must then report any {4} to the fire safety manager. The fire safety manager will notify people when it is safe to return.

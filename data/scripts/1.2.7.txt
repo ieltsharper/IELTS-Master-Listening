@@ -1,0 +1,50 @@
+voices: Narrator=GBF1
+Narrator: Listen and complete the sentences. I'll say each phone number as a string of digits.
+Narrator: Number 1.
+Narrator: My phone number is 5, 5, 5, 3, 2, 4, 0.
+[pause 4]
+Narrator: Number 2.
+Narrator: Call this number for more information: 8, 9, 0, 1, 1, 9, 0.
+[pause 4]
+Narrator: Number 3.
+Narrator: For our store hours and locations, please call 5, 6, 5, 3, 4, 0, 7.
+[pause 4]
+Narrator: Number 4.
+Narrator: Hurry! Call this number and win one thousand dollars: 8, 8, 6, 9, 3, 6, 6.
+[pause 4]
+Narrator: Number 5.
+Narrator: Doctor Wilson's phone number is 9, 5, 5, 4, 5, 9, 1.
+[pause 4]
+Narrator: Number 6.
+Narrator: Hello? Is this 2, 0, 7, 7, 2, 3, 3?
+[pause 4]
+Narrator: Number 7.
+Narrator: You can call my work number, 9, 0, 8, 2, 3, 9, 3, extension 2, 3, 8.
+[pause 4]
+Narrator: Number 8.
+Narrator: Excuse me, did you say your phone number was 5, 4, 5, 8, 8, 4, 4?
+[pause 4]
+Narrator: Number 9.
+Narrator: I have a new phone number. It's 2, 3, 0, 0, 1, 8, 7.
+[pause 4]
+Narrator: Number 10.
+Narrator: Mary's phone number is 1, 9, 6, 3, 4, 0, 2.
+[pause 4]
+Narrator: Number 11.
+Narrator: For a complete listing of today's movies, please call 2, 1, 1, 9, 3, 4, 9.
+[pause 4]
+Narrator: Number 12.
+Narrator: I have the taxi company's phone number, so let's call a taxi. It's 4, 4, 4, 7, 8, 9, 2.
+[pause 4]
+Narrator: Number 13.
+Narrator: I'm sorry, but you have the wrong number. This isn't 9, 7, 8, 0, 0, 1, 1.
+[pause 4]
+Narrator: Number 14.
+Narrator: Sam's cell phone number is 0, 5, 5, 6, 7, 8, 9, 2, 1, 0.
+[pause 4]
+Narrator: Number 15.
+Narrator: Let's order food from Burger Palace. Their number is 2, 1, 1, 9, 5, 6, 2.
+[pause 4]
+Narrator: Number 16.
+Narrator: Excuse me, could you please repeat that? Did you say 5, 9, 5, 5, 5, 9, 5?
+[pause 4]

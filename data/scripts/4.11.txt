@@ -1,0 +1,5 @@
+voices: Guide=GBF1
+Guide: Welcome to Tanbridge's literary trail. We'll start with Anna Collins, the romance novelist who spent her whole life in this town and is buried right here in Tanbridge Cemetery - look for the headstone near the old oak tree.
+Guide: Next, James Harman, the horror writer who topped the bestseller lists through the seventies and eighties. He never actually lived here for long, but the dark, narrow streets of Tanbridge gave him most of his best ideas, and you'll find a statue of him on the roundabout by the station.
+Guide: Then there's Ian Cheriton, who still lives in that red house down by the river. He was Poet Laureate for three years, and on top of his poetry he's also written ten novels that made the bestseller charts.
+Guide: Finally, Sylvia Daniels, now a well-known Hollywood actress, who grew up here and, before her big break, waited tables at the Dorage Restaurant just along the high street.

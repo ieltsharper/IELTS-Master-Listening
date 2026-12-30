@@ -1,0 +1,18 @@
+@@ 1-5
+> What is currently the main area of work of each of the following people?
+> Choose FIVE answers from the box and write the correct letter, A-H, next to questions 1-5.
+## People
+1. Simon (the speaker)
+2. Liz
+3. Sarah
+4. Duncan
+5. Judith
+## Area of work
+A advertising
+B animal care
+C building
+D educational links
+E engine maintenance
+F food and drink
+G sales
+H staffing

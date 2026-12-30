@@ -1,0 +1,10 @@
+@@ 1-5
+> Write ONE WORD AND/OR A NUMBER for each answer.
+# RESERVING A TABLE
+Example: Name: Katherine Mackey
+Group size: {1}
+Number of tables: {2}
+## Function Room
+Hire cost: {3}
+Decorate and select {4}
+Deposit: Paid 5 days in advance: £{5} each

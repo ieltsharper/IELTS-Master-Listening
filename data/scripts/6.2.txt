@@ -1,0 +1,9 @@
+voices: Receptionist=GBF1, Mr Griffiths=GBM1
+Mr Griffiths: Hello, I've got a booking under the name Griffiths.
+Receptionist: Yes, here's your key. The breakfast room is just there on your left, we serve from seven until half past eight on weekdays, a little later at weekends.
+Mr Griffiths: Lovely. Is there anywhere to watch the news tonight?
+Receptionist: Of course, the TV lounge is directly opposite, across the lobby from the breakfast room - much comfier than sitting up in your room.
+Mr Griffiths: And where does the cooked breakfast actually come from? I can smell bacon already.
+Receptionist: That'll be the kitchen - it's right next door to the breakfast room, that's where the full English gets made fresh every morning.
+Mr Griffiths: One more thing, could I use a toilet before I head up?
+Receptionist: They're just in the corner behind me. And if you ever need me when I'm not at the desk, I'll be in the office. It's the room directly behind this desk.

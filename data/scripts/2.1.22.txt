@@ -1,0 +1,14 @@
+voices: Charlotte=GBF1, Rachel=GBF2
+Charlotte: Right, let's plan out this lightning safety talk. First point, I think we should stress being prepared early.
+Rachel: Agreed, and we should tell people to go inside before it actually rains, not to wait until the storm's already overhead.
+Charlotte: Good point. Now, once people are inside, what do we tell them?
+Rachel: Stay away from water, doors, windows and telephones, obviously. And they should turn off any electrical equipment too, just to be safe.
+Charlotte: Right. What if someone's caught outside though?
+Rachel: Avoid trees, open spaces and anything metal. And if lightning strikes really close by, they should crouch down and cover their ears.
+Charlotte: Not lie flat?
+Rachel: No, lying flat can actually damage your hearing from the noise, crouching is safer.
+Charlotte: Good to know. And if somebody does get struck?
+Rachel: It's safe to touch them, there's no charge left in the body. Get help from a first aider if one's nearby, and call an ambulance straight away.
+Charlotte: We should probably reassure the audience too, this sounds quite frightening.
+Rachel: Definitely, let's remind them that eighty per cent of lightning victims survive, it's not as deadly as people think.
+Charlotte: Good idea, that'll calm everyone down.

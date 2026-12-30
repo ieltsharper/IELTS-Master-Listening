@@ -1,0 +1,16 @@
+voices: Caroline=GBF1, Roger=GBM1
+Caroline: Hi, this is Caroline from the Youth Council, is that Roger Brown?
+Roger: Yes, speaking.
+Caroline: Great, I just need to check a few details. Where are you currently living during the week?
+Roger: I'm staying in a hostel Monday to Friday, then I head back to my parents' at the weekend.
+Caroline: And what's your parents' postal address, for our records?
+Roger: It's seventeen, Buckleigh Street, Stamford.
+Caroline: Could you spell Buckleigh for me?
+Roger: B, U, C, K, L, E, I, G, H.
+Caroline: And the postcode there?
+Roger: P, E, 9, 7, Q, T.
+Caroline: Thanks. What's your current occupation?
+Roger: I used to do courier work, but now I'm working as a waiter in one of the big hotels.
+Caroline: And you're studying alongside that, aren't you? What's your major subject?
+Roger: Yes, politics is my major, I'd really like to go into parliament one day. History's my minor subject.
+Caroline: That's a great ambition. Thanks, Roger, that's everything updated.

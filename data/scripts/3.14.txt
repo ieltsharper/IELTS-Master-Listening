@@ -1,0 +1,15 @@
+voices: Interviewer=GBF1, Mr Brown=GBM1
+Interviewer: Good morning, Mr Brown, please do take a seat and make yourself comfortable. So, first of all, tell me - why are you applying for this particular position with us?
+Mr Brown: Thank you very much. Mainly, I want to improve my position in the industry - I feel I still have a lot to learn about modern marketing and sales techniques, and this role looks like exactly the right opportunity for that.
+Interviewer: I see, that's a sensible reason. And what's your situation at the moment - are you currently employed somewhere else?
+Mr Brown: No, I have no job right now, I should be upfront about that from the start.
+Interviewer: That's fine, thank you for being honest. Where were you working before, then, most recently?
+Mr Brown: I was chief clerk in the buying department of a retail store, a company called Johnson and King, for a good few years.
+Interviewer: And what made you decide to leave a position like that?
+Mr Brown: Honestly, my sales manager there was quite old-fashioned in his approach - far too slow to adapt to anything new, and his whole way of doing things felt genuinely out of date compared to the industry now.
+Interviewer: I understand completely. Did you study business or management anywhere formally?
+Mr Brown: Yes, I took a course at London Commercial College a few years back, which gave me a really solid grounding in the basics.
+Interviewer: Good to hear. Now, our company has always lived by one particular old slogan - "the customer is always right" - and I can honestly tell you, even after all these years, it still holds good today just as much as ever.
+Mr Brown: I'm genuinely glad to hear that, it matches exactly how I like to work with people.
+Interviewer: One last thing before we finish up here - have you read Peterson's theory of salesmanship at all, by any chance?
+Mr Brown: Not yet, I'm afraid, but I'll certainly make a point to borrow a book from my local library this week and get started on it properly.

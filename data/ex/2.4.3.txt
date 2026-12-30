@@ -1,0 +1,10 @@
+@@ 1-8
+> Listen to the conversation and fill in the missing information.
+- Customer's name {1}
+- When to book {2}
+- Type of room {3}
+- Room number {4}
+- Floor {5}
+- Day to come {6}
+- Day to leave {7}
+- Requirement: wake me up at {8} in the morning

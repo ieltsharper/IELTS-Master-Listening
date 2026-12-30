@@ -1,0 +1,25 @@
+voices: Davia=GBF1, Nigel=GBM1
+Davia: Look at this one, "Afternoon Tea" by Pistashio, painted back in 1987. Isn't it lovely? It's actually kept near London.
+[pause 3]
+Nigel: It is nice. What about the Van Boch next to it?
+Davia: That one's simply called "Cigarette" - very striking. It was painted in 1997.
+Nigel: Isn't that the one in Beijing?
+Davia: No, you're thinking of the wrong gallery - it's actually in Shanghai.
+[pause 3]
+Nigel: Ah, right. Now this one I really love - the colours are incredible.
+Davia: Yes, that's Whistleton's "Electricity" - he had such a gift with colour.
+[pause 2]
+Nigel: Is there only the one?
+Davia: No, there's a second canvas, also called "Electricity", hanging in Berlin - that one dates from 1898.
+[pause 3]
+Nigel: And this one, "Post Office" by Rowland - painted in 1916, wasn't it?
+Davia: Close, but actually 1917. Rowland died the week after he finished it, in the war.
+[pause 3]
+Nigel: Where would you have to go to see it?
+Davia: You'd need to fly all the way to Melbourne for that one.
+[pause 3]
+Nigel: And this last one, in the Washington Gallery?
+Davia: That's "Shoplifter" - an old woman stealing a bag of peas from a supermarket. Quite a scene.
+Nigel: When was it painted?
+Davia: In 1986 - he was incredibly prolific that year, a new picture every single week.
+[pause 4]

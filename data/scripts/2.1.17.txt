@@ -1,0 +1,14 @@
+voices: Staff=GBF1, Michael=GBM1
+Staff: Right, let's update your student record. According to our system you started last year, so this would make you a first year still, is that right?
+Michael: Actually no, I'm in my second year now, I just didn't come in to update anything last year.
+Staff: Ah, I see, I'll correct that. And your name?
+Michael: Michael Braithwaite.
+Staff: Could you spell your surname?
+Michael: B, R, A, I, T, H, W, A, I, T, E.
+Staff: Thanks. Now, our records still show you on Business Studies, is that current?
+Michael: No, I actually switched courses, I'm doing Sports Journalism now.
+Staff: Good, I'll update that too. And finally, a contact number for you?
+Michael: It's 0, 7, 7, 4, 5, 6, 2, 0, 0, 3 - sorry, let me correct that, it should end in double-o-eight, not double-o-three. So, 0, 7, 7, 4, 5, 6, 2, 0, 0, 8.
+Staff: No problem, I've got 0, 7, 7, 4, 5, 6, 2, 0, 0, 8 down now.
+Staff: Your address, we'll just get from the bursar's office directly, so that's one less thing for you to do.
+Michael: Great, thanks.

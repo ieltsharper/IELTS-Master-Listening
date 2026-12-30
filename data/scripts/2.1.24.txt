@@ -1,0 +1,12 @@
+voices: Tutor=GBM1, Simon=GBM2
+Tutor: So, Simon, talk me through the bottom of Maslow's pyramid for your essay.
+Simon: Right, level one is physiological needs, so things like water, food, and having a healthy body.
+Tutor: Good. And what comes next, level two?
+Simon: That's Safety and Security, things like housing and a proper legal system, basically feeling safe.
+Tutor: And level three?
+Simon: Love and Belonging. Maslow thought humans need to bond and interact because they're social beings by nature, otherwise you get psychological problems from the lack of connection.
+Tutor: Nicely put. Level four?
+Simon: Self-respect, and respect from others. Employees who get status and respect at work tend to be motivated and successful, so it really matters in a workplace.
+Tutor: And finally, level five?
+Simon: Self-actualisation, realising your full potential. Things like setting up a business, studying for a degree, or winning a medal in sports competitions, that kind of achievement.
+Tutor: Excellent, that's a really clear summary for your essay.

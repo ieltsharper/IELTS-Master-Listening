@@ -1,0 +1,7 @@
+voices: Teacher=GBM1
+Teacher: Just a quick announcement about the job-seeker service before you head off. This one's only open to students on vocational courses, since part of your Skills for the Community module asks you to find a part-time job, and this service is here to help with exactly that.
+Teacher: You'll find the full list of current jobs at the information desk, that's just along the corridor from the careers advisor's office, right next to room one-oh-one. The desk itself is staffed and open from ten in the morning until four in the afternoon, Monday to Friday, pretty much all year round.
+Teacher: The only days it closes completely are New Year's Day and, more importantly for you right now, exam periods, there's simply no point keeping it running while everyone's revising. It does stay open right through the school holidays, though, so don't assume it's shut just because term's finished.
+Teacher: Each card on display gives you a short description of what the job actually involves and how many hours the employer wants worked, but it won't tell you the pay rate or what qualifications you need, you'll have to ask about that yourself.
+Teacher: Once you've taken a card, it's down to you from there, you write down the details and ring the employer directly, nobody at the desk will do that part for you.
+Teacher: From what we've seen in past years, the easiest jobs to actually land tend to be in childcare or general manual labour, those come up far more often than the odd bit of hotel or cleaning work that's sometimes available.

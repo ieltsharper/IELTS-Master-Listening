@@ -1,0 +1,6 @@
+voices: Announcer=GBF1
+Announcer: Final boarding call for passenger Roberts, travelling on flight B D two two one to Bangkok. This flight is now closing, please proceed immediately to departure gate forty-two.
+Announcer: Starline Airways announces the departure of flight S, L, five, two, five, S, to Kiev. Boarding is now taking place at gate eight.
+Announcer: Moondance Airlines regrets to announce that flight M A three five four to Chengdu, originally scheduled for departure at fifteen thirty, has been delayed by fifty minutes and will now depart at sixteen twenty. Passengers should proceed to gate forty-five, thirty minutes before the new departure time.
+Announcer: Voldavia Airlines flight V D six two four to Saint Petersburg is now boarding at gate thirty-nine. Due to a change of route to avoid bad weather, the flight will now take thirty minutes longer than originally planned, arriving at twenty-forty instead of the earlier scheduled twenty-ten.
+Announcer: A reminder to all passengers that airport tax must be paid before passing through immigration. This can be paid at the tax counters or the machines to the left of immigration, it cannot be paid at the immigration desk itself. The tax is nine dollars for international passengers and five dollars for domestic passengers, so domestic travellers do still need to pay, just at the lower rate.

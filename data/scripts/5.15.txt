@@ -1,0 +1,11 @@
+voices: Sarah=GBF1, Charlie=GBM1
+Sarah: I was so nervous up there today, Charlie, my hands were actually shaking.
+Charlie: Was it the size of the audience? Everyone was watching pretty closely.
+Sarah: No, I'd braced myself for that part. What threw me was realising halfway through that Professor Stone was actually taking notes the whole time, I've no idea now what he made of all the work I put in.
+Charlie: I'm not exactly confident up there either, I'd rather be sat behind a screen than facing a room.
+Sarah: Your slides were lovely though, and the music underneath was perfect, never too loud, you could still hear it clearly from the back. If I'm honest, my only real criticism was that you read straight off the screen too much instead of actually explaining things further.
+Charlie: Fair comment. I think I spent too long polishing the visuals and not enough time working out what to actually say, I finished over two minutes early in the end. Next time I'll bring in more examples instead of just more slides.
+Sarah: I had the opposite trouble, I went on far too long because I talk and talk when I'm nervous.
+Charlie: The professor always goes on about word limits in written work, so content clearly matters a lot to him. Speaking of which, how are your essays going?
+Sarah: Not great, he's always critical of my writing, I never seem to get above a B whatever I do.
+Charlie: I only got a C on my first one, so you're still doing better than me there.

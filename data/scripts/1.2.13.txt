@@ -1,0 +1,13 @@
+voices: Man=GBM1, Woman=GBF1
+Man: Number 1.
+Man: As far as I remember, it's about ten foot nine inches wide.
+[pause 4]
+Woman: Number 2.
+Woman: That five-kilometre run yesterday really took its toll on my fitness.
+[pause 4]
+Man: Number 3.
+Man: The container weighs around eight hundred kilograms, give or take.
+[pause 4]
+Woman: Number 4.
+Woman: Four hundred and fifty-three millilitres? What a ridiculous number to put on a drink bottle.
+[pause 4]

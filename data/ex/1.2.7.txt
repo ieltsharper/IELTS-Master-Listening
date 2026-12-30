@@ -1,0 +1,18 @@
+@@ 1-17
+> Listen and complete the sentences.
+My phone number is {1}.
+Call this number for more information: {2}.
+For our store hours and locations, please call: {3}.
+Hurry! Call this number and win $1,000: {4}.
+Dr. Wilson's phone number is {5}.
+Hello? Is this {6}?
+You can call my work number: {7}, extension {8}.
+Excuse me, did you say your phone number was {9}?
+I have a new phone number. It's {10}.
+Mary's phone number is {11}.
+For a complete listing of today's movies, please call {12}.
+I have the taxi company's phone number, so let's call a taxi. It's {13}.
+I'm sorry, but you have the wrong number. This isn't {14}.
+Sam's cell phone number is {15}.
+Let's order food from 'Burger Palace'. Their number is {16}.
+Excuse me, could you please repeat that? Did you say {17}?

@@ -1,0 +1,9 @@
+@@ 1-6
+> Label the map below. Write the correct letter A-I, next to Questions 1-6:
+!img 6.15.png
+1. Scarecrow
+2. Maze
+3. Cafe
+4. Black Barn
+5. Covered picnic area
+6. Fiddy House

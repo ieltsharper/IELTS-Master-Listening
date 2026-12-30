@@ -1,0 +1,6 @@
+voices: Lecturer=GBM1
+Lecturer: Let's look at how the earth's atmosphere manages to keep us warm.
+Lecturer: Three big arrows come down from the sun here, and those represent incoming solar radiation - some of it is absorbed straight away at the surface.
+Lecturer: Further along, you'll see an arrow heading back out towards space - that's labelled as radiation reflected from the atmosphere, bounced harmlessly away rather than staying trapped near the ground.
+Lecturer: Then in the middle there's a cluster of shorter arrows, both up and down - that infrared radiation is trapped by greenhouse gases, along with more radiation coming up from the surface itself.
+Lecturer: It's that trapped energy, held in by the greenhouse gases, which keeps our planet so much warmer than it would otherwise be.

@@ -1,0 +1,6 @@
+@@ 1-12
+> Listen to Mike, Susan, and Ellen talking about their daily schedules. Complete the chart below as you listen.
+| Name | Job | Gets up at | Gets home at | Goes to bed at |
+| Mike | {1} | {2} | {3} | {4} |
+| Ellen | {5} | {6} | {7} | {8} |
+| Susan | {9} | {10} | {11} | {12} |

@@ -1,0 +1,10 @@
+@@ 1-14
+> Listen to the recording and write down the total numbers and the percentages in the right columns.
+| | Emigration from Britain (1993) | Immigration from Britain (1993) |
+| Total number | {1} | {8} |
+| Other EU countries | {2} | {9} |
+| Australia, Canada or New Zealand | {3} | {10} |
+| The United States | {4} | {11} |
+| Commonwealth countries | {5} | {12} |
+| The Middle East | {6} | {13} |
+| South Africa | {7} | {14} |

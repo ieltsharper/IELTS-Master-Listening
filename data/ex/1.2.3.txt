@@ -1,0 +1,12 @@
+@@ 1-10
+> Listen carefully and write the numbers in the blanks. Write the numbers in figures, not words.
+The sweater costs {1} pounds.
+Tom bought {2} books yesterday.
+Mary is {3} years old.
+Janet was {4} minutes late.
+There are {5} students in my class.
+My grandfather has {6} grandchildren.
+Bill wears size {7}.
+The temperature was {8} °C yesterday.
+The train arrived at {9} o'clock.
+I got {10} on my English test.

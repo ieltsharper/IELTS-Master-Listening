@@ -1,0 +1,9 @@
+voices: Guide=GBF1
+Guide: Welcome to the theatre. The stage, the seats and the dressing rooms are all below ground, so on this floor you'll mostly find offices. Please look at your plan. We're now standing in the foyer, which you came into from the road.
+Guide: Let's begin with the box office, where you buy tickets. It's part of this building and it's next door to the foyer, but you can't walk straight into it from here. It has its own entrance from the road, so you have to go outside again.
+[pause 2]
+Guide: If you need the theatre manager's office, cross the foyer and go through the double doors. Turn right, and walk to the very end of the corridor. The door is on your left.
+[pause 2]
+Guide: The lighting box is a little harder to find. Go through the double doors again, but this time turn left. When you reach the water cooler, turn right, and at the end of that corridor turn right again. You'll pass one room, and the lighting box is the second room along. It has a window, so the lighting team can look down at the stage.
+[pause 2]
+Guide: And lastly, the artistic director's office. Go through the double doors and turn right. It's the first room on your right-hand side, so it's very close to the foyer.

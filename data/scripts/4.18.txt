@@ -1,0 +1,13 @@
+voices: Agent=GBM1, Jo=GBF1, Pat=GBF2
+Agent: So you're both looking for somewhere hot in July. Let's try a few options. First, how about Spain?
+Jo: Oh, not Spain - we went last year and it was absolutely packed with teenagers, noise all night long.
+Agent: Fair enough. What about Italy - Sorrento, bed and breakfast, flying from Manchester on the fourteenth?
+Pat: That sounds lovely, but I can't get away until after the twenty-eighth, so the dates just don't suit us this time.
+Agent: No problem. There's also Yugoslavia - half board in Opatija, flying from Manchester.
+Jo: Someone told us the beaches there aren't very nice, so we'd rather give that a miss.
+Agent: How about the Greek islands, then - Spetses or Kos, very good value?
+Pat: The only catch is it's self-catering, and neither of us fancies cooking every night on holiday.
+Agent: Then maybe the Greek mainland - a dual-centre trip taking in Athens and Delphi?
+Jo: In July? That sounds far too hot for sightseeing around ruins all day.
+Agent: Last suggestion - Portugal, a five-star hotel in Albufeira, fourteen nights half board from Gatwick.
+Pat: It looks wonderful, but once you add the airport charge it's really more than we wanted to spend - a bit too expensive for us.

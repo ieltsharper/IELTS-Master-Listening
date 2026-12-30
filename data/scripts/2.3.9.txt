@@ -1,0 +1,12 @@
+voices: Celine=GBF1, Simon=GBM1
+Celine: I'm trying to pick between these three student holiday packages. The west of Scotland one's a ten-day break starting mid-July, only £175.
+Simon: What's included?
+Celine: Camping gear's provided, but you have to bring your own sleeping bag. Then it's hiking, canoeing and swimming in the lake.
+Simon: How would you even get up there?
+Celine: You catch the train to Invergarry, then there's a minibus to the actual site.
+Simon: What about the Lake District one?
+Celine: That one runs fifteen days instead of the usual fourteen, extra time built in for travelling and settling in. Same activities as Scotland, plus water-skiing, orienteering and horse riding, and the coach there and back is included in the £295.
+Simon: And what about Cornwall, the third one?
+Celine: Three weeks there, and you actually stay in a luxury caravan, proper kitchen and beds, all meals provided, no washing up at all.
+Simon: Sounds the most relaxing.
+Celine: It's also the most active though — water sports, or outward-bound stuff like climbing, abseiling, caving and potholing. That one's £526, but transport isn't included.

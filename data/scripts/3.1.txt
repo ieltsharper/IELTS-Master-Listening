@@ -1,0 +1,5 @@
+voices: Guide=GBF1
+Guide: Good morning everyone, welcome to Moorfield Safari Park. Before we start, a word about timing. Your coach is parked by the River Street entrance, and it'll wait there from five o'clock, leaving sharp at five thirty - so once we finish you'll have half an hour to get back to it, no more.
+Guide: Now, there are several ways to explore the park. You can walk the trails or take a minibus, but if you want the richest experience, choose the Jungle Cruise - drifting quietly past the lions and elephants by boat is by far the most enjoyable way to see everything.
+Guide: If boats aren't for you, don't worry - the minibus circles all the main routes every 15 minutes, so you'll never be waiting long.
+Guide: Right, let's head through to the entrance and get started.

@@ -1,0 +1,4 @@
+voices: Bob=GBM2
+Bob: When we talk about which worlds out there could actually support life, the first limitation comes down to the star itself, plenty of stars are simply too hot or cold to make life possible on any planet orbiting them.
+Bob: Even within a single solar system like ours, life-supporting worlds can only be found in what's called the habitable zone, that narrow band where temperatures sit just right, not so close to the sun that everything burns, and not so far away that everything freezes solid.
+Bob: Beyond the star and its distance, modern theorists increasingly agree that greenhouse gases and water are the two truly key elements, since those gases trap enough heat to keep any surface water liquid, rather than frozen or boiled away entirely.

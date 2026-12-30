@@ -1,0 +1,6 @@
+voices: Lecturer=GBM1
+Lecturer: Let's walk through how Curiosity actually touched down on Mars.
+Lecturer: The whole sequence begins around a hundred and twenty-five kilometres above the surface, where the spacecraft is still falling freely through the thin Martian atmosphere.
+Lecturer: Wrapped around the rover at this stage is a heat shield, a rounded cap built to absorb the enormous heat of atmospheric entry before anything lighter underneath gets damaged.
+Lecturer: Once that shield has done its job and is no longer needed, it's released, exposing what's called the sky crane - essentially a frame of rockets and legs that will carry the rover the rest of the way down on a set of strong cables.
+Lecturer: Finally, once the sky crane has lowered everything gently onto the ground, the rover itself is cut free from the cables and left sitting safely on the Martian surface, ready to begin its work.

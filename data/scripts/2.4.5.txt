@@ -1,0 +1,13 @@
+voices: Tutor=GBF1, James=GBM1
+Tutor: So James, before you start your research project on alternative energy, let's talk about your reading list.
+James: Right, I was going to just start pulling together anything I could find on solar power.
+Tutor: I'd hold off doing that straight away. First focus your question down to one particular area, and then build a reading list that's general, so it gives you useful background on the wider topic.
+James: Okay, general background first.
+Tutor: But it also needs to be specific, so make sure some of it focuses closely on the actual energy source you end up choosing, whether that's wind, solar, or wave power.
+James: Got it, general and specific. Can I start reading straight away once I've got that list?
+Tutor: Yes, start reading as soon as possible, but just remember to make notes as you go, otherwise you'll lose track of your best ideas later on.
+James: Makes sense. What do I do with all those notes afterwards?
+Tutor: Once you've got a good amount, organise them into some kind of system, so everything is grouped sensibly before you try to analyse any of it.
+James: And then the analysis itself?
+Tutor: At that stage, you go back through your notes and reading, and look specifically for relevance to your actual research question, that's what ties everything together.
+James: Thanks, that's much clearer now.

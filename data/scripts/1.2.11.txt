@@ -1,0 +1,29 @@
+voices: Narrator=GBF1
+Narrator: Listen to the sentences and write down the numbers that you hear.
+Narrator: Number 1.
+Narrator: In the end, the repair work cost five thousand, four hundred and forty-five pounds.
+[pause 4]
+Narrator: Number 2.
+Narrator: With meals included, the total came to one hundred and forty-five pounds fifty a night.
+[pause 4]
+Narrator: Number 3.
+Narrator: The cashier gave me exactly twenty-five pence in change.
+[pause 4]
+Narrator: Number 4.
+Narrator: She came third in the race, narrowly beaten by the two runners ahead of her.
+[pause 4]
+Narrator: Number 5.
+Narrator: He was so proud of finishing one hundred and eighty-first in the marathon.
+[pause 4]
+Narrator: Number 6.
+Narrator: Altogether, the business made fifteen thousand dollars and ninety-nine cents.
+[pause 4]
+Narrator: Number 7.
+Narrator: Her bank deposit last week was eight thousand and five euros, five cents.
+[pause 4]
+Narrator: Number 8.
+Narrator: For more information, call 0, 8, 4, 5, 3, 7, 3, 5, 4, 8.
+[pause 4]
+Narrator: Number 9.
+Narrator: Please quote this reference number: 9, 1, 1, 4, 3, 8, 8, 8, 2.
+[pause 4]

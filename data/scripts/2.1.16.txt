@@ -1,0 +1,15 @@
+voices: Official=GBM1, Claire=GBF1
+Official: Village Hall Bookings, good morning.
+Claire: Hi, I'm organising a charity dinner and wondered what rooms you have available.
+Official: Well, the Main Hall seats two hundred, but if your numbers are smaller we also have the Charlton Room, which holds up to a hundred.
+Claire: The Charlton Room should be plenty for us. What would the Main Hall cost for a Saturday evening, just so I know?
+Official: That would be a hundred and fifteen pounds, plus a two hundred and fifty pound deposit.
+Claire: And how should that deposit be paid?
+Official: We only accept cash for the deposit, I'm afraid, no cards or cheques.
+Claire: That's fine. Does the hire price include tables and chairs?
+Official: Yes, and parking as well, that's all included in the charge. There is an extra twenty-five pounds if you need the kitchen, though.
+Claire: Good to know. Will we be allowed music during the evening?
+Official: You will, but you'll need a music licence for that, it's a legal requirement.
+Claire: I'll sort that out. Anything else before the event?
+Official: Just get in touch with our caretaker, Mr Evans, in advance, to arrange entry, so he knows when to let you in.
+Claire: Of course, I'll call him this week.

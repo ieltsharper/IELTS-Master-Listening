@@ -1,0 +1,24 @@
+@@ 1-8
+> Listen to the conversation and answer the questions:
+
+## Conversation 1
+A: What's Joseph's last name?
+B: His last name is {1}.
+
+## Conversation 2
+A: Sony, what's your name again?
+B: OK, my first name is {2} and my last name is spelled {3}.
+
+## Conversation 3
+A: Excuse me, what's her name?
+B: {4} and her last name is spelled {5}.
+
+## Conversation 4
+A: What is Ms. Smith's first name?
+B: It's spelled {6}.
+
+## Conversation 5
+A: Who is the man in the middle?
+B: He is my friend, {7}.
+A: Where is he from?
+B: He is from {8}.

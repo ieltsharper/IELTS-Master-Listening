@@ -1,0 +1,14 @@
+voices: Staff=GBM1, Customer=GBF1
+Staff: Oriental Garden, good evening.
+Customer: Hi, I'd like to book a table, please. Is it true you're cheaper earlier in the week?
+Staff: That's right, we've got a special offer at the moment. There's a discount on weekday evenings, Monday to Thursday.
+Customer: Lovely. And does the menu only have meat dishes, or is there more choice?
+Staff: Not at all, we've got plenty of vegetarian options too, and tips are already included in the bill.
+Customer: Perfect. Can I look at the menu somewhere before I come in?
+Staff: Yes, just visit our website, it's www.oriental-garden.com, with a dash between oriental and garden.
+Customer: Got it. I'd like to book for Tuesday the twelfth then.
+Staff: Let me check... actually, the twelfth falls on a Tuesday, but we're fully booked that evening. We do have space Thursday the fourteenth of December, at eight o'clock.
+Customer: Oh, Thursday the fourteenth of December works for me too, let's do that.
+Staff: Lovely, and a contact number in case anything changes?
+Customer: Sure, it's 0, 7, 8, 6, 5, 8, 7, 6, 4, 4.
+Staff: All booked in, thank you.

@@ -1,0 +1,8 @@
+voices: Debbie=GBF1, Penny=GBF2
+Debbie: Hi Penny! Guess what I ended up doing this week - dance and kickboxing. The yoga class was completely full when I turned up, not a single mat free, so I switched to the dance session instead, and it turned out to be really good fun, lots of laughing and not too tiring.
+Debbie: Then on Thursday I went along to kickboxing as well - I was absolutely shattered afterwards, could barely lift my arms the next day, but it felt great to push myself that hard.
+Penny: Lucky you! I only managed one class myself - yoga, on Friday afternoon.
+Debbie: How did you get on?
+Penny: Honestly, too hard - half the stretches were completely impossible for me, my body just wouldn't bend that way, and I felt pretty silly by the end.
+Debbie: Oh no! Will you give it another go next week?
+Penny: No chance - I've got to go to a conference for work, I'll be away from Tuesday right through to Friday, so exercise is off the cards for a while.

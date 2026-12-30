@@ -1,0 +1,11 @@
+voices: Interviewer=GBM1, Alice=GBF1
+Interviewer: Alice, tell us about the Dolphin Conservation Trust. What does the Trust actually do with people's donations?
+Alice: A good part of what we raise goes straight into campaigning, we fund pressure for changes in fishing practice, because so many dolphins die tangled in nets. We're not the biggest name in animal protection, nowhere near it, and children make up only around a third of our members, not the majority, but we're growing fast.
+Interviewer: And do you rely on paid staff for your scientific work?
+Alice: Not yet, that's actually something we're working toward, we're hoping very soon to take on our first full-time biologist. Until then, nearly everything on the research and monitoring side is done by ordinary volunteers, people giving their time for observation work, office tasks, all sorts of things really.
+Interviewer: You recently won a Charity Commission award. Why did that matter so much to you?
+Alice: Honestly, the prize money itself was modest, that's not why I'm pleased. What mattered was that it got our name and our education work properly noticed by people who'd never heard of us before. I'm not sure it's brought in many new members yet, but I'd love it to in time.
+Interviewer: You campaign against oil exploration too.
+Alice: We do, and it's not really about oil spills, it's the constant underwater noise from the drilling and surveying that disturbs dolphins so badly, they can't rest or socialise properly with that racket going on.
+Interviewer: What first drew you to dolphins yourself?
+Alice: I read a story, years ago, about a family of dolphins forced from their home because of the oil industry, and a child who fought to save them. I'd never seen a dolphin myself at that point, it was the book that hooked me completely.
