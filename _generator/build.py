@@ -8,7 +8,8 @@
 #   ("^^" = joined to the cell before, " <br> " = new line); "!img file"; "?? " a note to the editor (left out).
 #
 # data/keys.json:  id -> {"answers": [one per question; "a / b" = alternatives, "(the) x" = optional word],
-#                         "any": [[1, 2], ...] typed answers right in either order, "original": {"url","name"}}
+#                         "any": [[1, 2], ...] typed answers right in either order}
+# data/originals.json:  id -> {"url", "name", "where", "site", "note"?}: the "Listen to the original" button.
 import html
 import json
 import pathlib
@@ -18,6 +19,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://ieltsharper.github.io/IELTS-Master-Listening/"
 KEYS = json.loads((ROOT / "data" / "keys.json").read_text(encoding="utf-8"))
+ORIGINALS = json.loads((ROOT / "data" / "originals.json").read_text(encoding="utf-8"))
 SECTIONS = [
     ("1.1", "Letters", "Letters and spelling"),
     ("1.2", "Numbers", "Numbers, dates, times and prices"),
@@ -321,7 +323,7 @@ def tapescript(xid):
 def exercise_page(xid, near, page, info):
     sec = next(s for s in SECTIONS if s[0] == section_of(xid))
     n = len(page.key)
-    original = info.get("original")
+    original = ORIGINALS.get(xid)
     data = {"id": xid, "exercise": "master-" + xid.replace(".", "-"), "key": page.key_data(info.get("any", []))}
     if n:
         data["tapescript"] = tapescript(xid)
@@ -355,9 +357,12 @@ def exercise_page(xid, near, page, info):
 """
     source = ("The book came without its recording, so this one was made by IELTS Harper with computer voices. "
               "It is a new conversation or talk written for these questions, not the original recording.")
+    button = ""
     if original:
-        source += (f' Original recording: <a href="{html.escape(original["url"])}" target="_blank" rel="noopener">'
-                   f'{e(original["name"])}</a>.')
+        note = " " + original["note"] if original.get("note") else ""
+        button = (f'\n    <p class="plain original"><a class="btn-original" href="{html.escape(original["url"])}" target="_blank" rel="noopener">'
+                  f'Listen to the original</a> <span class="hint">{e(original["name"])}, {e(original["where"])}. '
+                  f'Opens {e(original["site"])} in a new tab.{e(note)}</span></p>')
     return top + f"""
 <main class="container">
   <header>
@@ -371,7 +376,7 @@ def exercise_page(xid, near, page, info):
 
   <section class="card card-test" aria-labelledby="q-title">
     <h2 class="section-title" id="q-title">Listening and questions</h2>
-    <div class="track track-sticky"><audio controls preload="none" src="audio/{xid}.mp3" aria-label="Recording of exercise {xid}"></audio></div>
+    <div class="track track-sticky"><audio controls preload="none" src="audio/{xid}.mp3" aria-label="Recording of exercise {xid}"></audio></div>{button}
     <p class="plain hint audio-note">{source}</p>
     <div class="qbook" id="qbook">
 {book}

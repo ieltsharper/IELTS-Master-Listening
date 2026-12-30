@@ -20,6 +20,30 @@
   width: 100%;
 }
 
+/* the publisher's own recording, on the publisher's page */
+.original {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 0 0 12px;
+}
+
+.original .hint { flex: 1 1 240px; }
+
+.btn-original {
+  padding: 8px 16px;
+  border: 1px solid var(--brand);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--warning);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-original:hover { background: var(--brand-soft); }
+
 /* ---- Questions: pages of the question book. They stay on white in dark mode. ---- */
 .paper {
   display: block;
