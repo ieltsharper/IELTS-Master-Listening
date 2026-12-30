@@ -8,7 +8,9 @@ Anna: The fifteenth of March.
 Officer: And your address?
 Anna: Four Ellendale Street. Ellendale is spelled E, L, L, E, N, D, A, L, E.
 Officer: And the postcode there?
-Anna: W, S, 2, A, T.
+Anna: W, five. [pause 0.5] Two, A, T.
+Officer: Let me read that back. W, five. [pause 0.5] Two, A, T.
+Anna: Yes, that's right.
 Officer: Lastly, what's your nationality, for the report?
 Anna: I'm Grenadian, though I've lived in the States most of my life.
 Officer: Understood, thank you. Now, can you tell me exactly what was taken?
